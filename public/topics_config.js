@@ -7451,3 +7451,82 @@ addTopicDefs([
     picks: [{ youtube_id: "yjn_jgOkP48", t: 5627, label: "Would money still matter if AI made basic needs cheap to meet? The hosts argue that some goods would remain scarce even in an abundant economy, giving people a reason to keep using money to allocate those goods." }],
   },
 ]);
+
+// 2026-12-04 PBJ on bitcoin's post-quantum transition.
+addTopicDefs([
+  {
+    name: "AI and cryptography",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 68, label: "The hosts discuss reports of AI-assisted research into lattice-based cryptography and the NSA's call to migrate to post-quantum standards. They distinguish what was publicly disclosed from speculation about the implications for Bitcoin's current signatures." }],
+  },
+  {
+    name: "Bitcoin Security Consortium",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 390, label: "The hosts describe the consortium's response to the cryptography news. Its statement calls for continued work on alternative signatures and asks for Bitcoin developers and cryptographers to have access to relevant findings so they can assess the risk." }],
+  },
+  {
+    name: "Post-quantum readiness",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 828, label: "Nine Bitcoin developers set themselves a January target for work on post-quantum signatures. The hosts discuss what that commitment means and explain that other developers, wallet makers, and cryptographers can review the work in parallel." }],
+  },
+  {
+    name: "Hash-based signatures",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 1187, label: "The hosts discuss SHRINCS as a candidate for near-term post-quantum signatures. They ask product teams to assess how larger signatures and slower signing could affect hardware wallets, fees, and the number of transactions that fit in a block." }],
+  },
+  {
+    name: "Hardware wallet security",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 1430, label: "The hosts ask whether hardware wallets could support the new signatures through firmware updates. Memory and signing speed are constraints, and the acceptable delay depends on whether a wallet is used for everyday spending or occasional cold-storage transactions." }],
+  },
+  {
+    name: "Lightning Network",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 1748, label: "A post-quantum upgrade would require work in Lightning implementations, including LDK and LND. The hosts discuss what continued support for existing spending paths would mean for operators and how a new signature scheme might fit existing workflows." }],
+  },
+  {
+    name: "Post-quantum bitcoin forks",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 2034, label: "The hosts distinguish completing the signature implementation from activating it on the network. They compare the rapid response to the 2018 inflation bug with Taproot's slower activation and discuss how urgency would affect the time available for testing." }],
+  },
+  {
+    name: "AI and cryptography",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 2777, label: "The hosts propose working with frontier AI labs to develop and evaluate future cryptography. They discuss bringing Bitcoin developers and cryptographers into those conversations while the community prepares an upgrade using the signature schemes it already has." }],
+  },
+  {
+    name: "Legacy coin policy",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 3060, label: "The hosts debate whether coins that remain exposed after a migration should be frozen or left spendable. They point to the Presidio Bitcoin quantum report and consider how property rights, possible theft, and old holders' choices could affect consensus." }],
+  },
+  {
+    name: "Post-quantum bitcoin forks",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 3442, label: "The hosts explore how a fork over freezing vulnerable coins could be resolved. They discuss what individual holders might buy, sell, or keep, and how custody and governance obligations could limit the choices available to large institutions." }],
+  },
+  {
+    name: "Prediction markets",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 4094, label: "A prediction market could show how traders value competing versions of Bitcoin before a contentious fork. The hosts ask whether that early signal would help people coordinate and whether smaller holders could influence the outcome." }],
+  },
+  {
+    name: "Mining decentralization",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 4273, label: "The hosts explain why AI inference and bitcoin mining may compete for some electricity without serving the same sites. They discuss differences in hardware, connectivity, and power needs, and ask how a shift toward smaller miners could affect decentralization." }],
+  },
+  {
+    name: "Mesh-LLM",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 4875, label: "The hosts suggest that volunteers could contribute compute through Mesh LLM to open cryptography research. They also discuss Lightning payments as a way for people to support work on evaluating and developing signature schemes." }],
+  },
+  {
+    name: "Migration capacity",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 5170, label: "Asked whether Bitcoin can handle a mass migration, the hosts point to the quantum readiness report's block-space analysis. They distinguish moving most bitcoin by value from moving every individual output and discuss how an emergency would affect the timeline." }],
+  },
+  {
+    name: "Compute in space",
+    keywords: [],
+    picks: [{ youtube_id: "SV4f6N3eBqM", t: 5288, label: "The hosts preview a paper on the economics and engineering of orbital data centers. They discuss how the Type II Summit, Google's Project Suncatcher, and SpaceX's plans changed their expectations for compute in space." }],
+  },
+]);

@@ -1,0 +1,24 @@
+The PBJ hosts discuss what recent AI cryptography research and an NSA advisory could mean for Bitcoin. They trace a possible migration to hash-based signatures, from developer proposals and network activation to adoption by wallets, exchanges, and Lightning software. They also debate whether to freeze unmigrated coins, who could influence a fork, and how AI demand for electricity might change bitcoin mining.
+
+0:00 - Welcome to Presidio Bitcoin Jam
+0:38 - AI cryptography research, lattice-based signatures, and the NSA advisory
+6:30 - The Bitcoin Security Consortium's response and call for disclosure
+9:40 - Bitcoin developers respond to the cryptography news
+12:00 - Presidio Bitcoin's research and Blockstream's work on hash-based signatures
+13:48 - The developers' January target for proposals and code
+17:03 - Development, network activation, and migration
+19:47 - SHRINCS trade-offs for signing, block space, and fees
+23:50 - Hardware wallet firmware and memory constraints
+29:25 - What Lightning implementations would need to change
+32:52 - Bitcoin Optech's planned Nashville workshop
+33:54 - The 2018 inflation bug and Taproot as activation precedents
+39:25 - A possible timetable for testing, activation, and wallet adoption
+43:48 - Working with frontier AI labs on new cryptography
+50:50 - Whether to freeze old coins that have not migrated
+57:56 - How individuals and institutions might respond to a fork
+1:08:14 - Prediction markets as a signal before a fork
+1:10:47 - Bitcoin mining and competition for power from AI inference
+1:19:02 - Funding research and supporting it with Mesh LLM and Lightning
+1:24:20 - Satoshi's choice of secp256k1 and the case for hash-based signatures
+1:26:10 - Block-space capacity for a mass migration
+1:28:08 - SpaceX and the economics of orbital data centers

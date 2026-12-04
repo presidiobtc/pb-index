@@ -6,6 +6,7 @@ const test = require("node:test");
 
 const ROOT = path.join(__dirname, "..");
 const INGESTED_VIDEO_IDS = [
+  "SV4f6N3eBqM",
   "yjn_jgOkP48",
   "-0Kg1BQXDNE",
   "V_H6FNpsylg",
@@ -57,7 +58,7 @@ test("source files, curated timestamps, and generated search coverage validate",
   const result = validation();
   assert.equal(result.ok, true);
   assert.deepEqual(result.errors, []);
-  assert.equal(result.stats.catalog_videos, 209);
+  assert.equal(result.stats.catalog_videos, 210);
   assert.equal(result.stats.transcripts_with_entries, result.stats.catalog_videos);
   assert.equal(result.stats.canonical_topics, 902);
   assert.ok(result.stats.video_topic_picks > result.stats.canonical_topics);
@@ -117,6 +118,20 @@ test("new videos have saved transcript, description, and topic coverage", () => 
       `${youtubeId} has no named topic coverage in public/search_chunks.json`,
     );
   }
+});
+
+test("December 4 PBJ is indexed from the opening through the sign-off", () => {
+  const youtubeId = "SV4f6N3eBqM";
+  const entries = readPublicJson("index.json").filter(entry => entry.youtube_id === youtubeId);
+  const passages = readPublicJson("search_chunks.json").filter(chunk =>
+    chunk.youtube_id === youtubeId && chunk.type === "transcript");
+  assert.equal(entries.length, 5313);
+  assert.equal(entries[0].t, 1);
+  assert.equal(entries.at(-1).t, 5431);
+  assert.equal(passages[0].t, entries[0].t);
+  assert.equal(passages.at(-1).end_t, entries.at(-1).t);
+  assert.ok(passages.every(passage =>
+    passage.date === "2026-12-04" && passage.url === `https://www.youtube.com/watch?v=${youtubeId}&t=${passage.t}s`));
 });
 
 test("November 20 PBJ is indexed through the sign-off in both public search and Ask PB", () => {
