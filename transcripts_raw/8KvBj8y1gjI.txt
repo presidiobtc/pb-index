@@ -1,0 +1,6301 @@
+[00:00:02] Doing it
+[00:00:03] live. Welcome to another
+[00:00:04] edition of
+[00:00:05] the PBJ show. How
+[00:00:06] are you guys doing?
+[00:00:07] Woo-hoo. Good. Doing
+[00:00:08] well. I'm doing great. Yeah.
+[00:00:09] Never a dull
+[00:00:10] moment in
+[00:00:11] Bitcoin, so I think we're
+[00:00:12] actually gonna talk some Bitcoin
+[00:00:13] today. Well, I don't
+[00:00:14] know. Elray,
+[00:00:15] what do you think?
+[00:00:17] We sort of
+[00:00:18] like veered off. Well, first things first. I think we
+[00:00:19] could- Max, Max- Oh, okay. Go
+[00:00:20] ahead ... Max knows
+[00:00:21] why I'm in a great mood.
+[00:00:22] Well, actually, I mean, there,
+[00:00:23] there's probably many reasons,
+[00:00:24] but, uh, I, I
+[00:00:25] heard the Iowa
+[00:00:26] Hawkeyes won last night.
+[00:00:27] Hmm.
+[00:00:28] No.
+[00:00:29] Opposite.
+[00:00:30] Out of state. Iowa
+[00:00:31] State defeated our
+[00:00:32] instate rival-
+[00:00:33] Thank you for that correction ...
+[00:00:34] by double
+[00:00:35] digits on the road. It was
+[00:00:36] a convincing win, very
+[00:00:37] convincing win. Four
+[00:00:38] consecutive victories.
+[00:00:39] First time in Iowa State's
+[00:00:40] history to beat the Hawkeyes
+[00:00:41] four straight years.
+[00:00:43] Very happy I know that's what
+[00:00:44] you guys are all tuning
+[00:00:45] in for right now We can leave, we can leave, we can
+[00:00:46] leave it at that. Of
+[00:00:47] all the topics in the world,
+[00:00:48] you wanna hear
+[00:00:49] Iowa is
+[00:00:50] always losing. The most important things
+[00:00:51] first, yeah. That
+[00:00:52] puts me in a, that
+[00:00:53] puts me in a good mood,
+[00:00:54] uh, to talk
+[00:00:55] about
+[00:00:56] Bitcoin. Well, what do you, what would you actually-
+[00:00:57] Well, Steve, well, Steve was in a good mood,
+[00:00:58] I think, even after
+[00:00:59] last week, 'cause there's,
+[00:01:00] there's so much to talk about
+[00:01:01] now. And I've
+[00:01:02] always said for the show,
+[00:01:03] we should just, like,
+[00:01:04] "Hey, let's see what we
+[00:01:05] come across during the
+[00:01:06] week, and we'll not
+[00:01:07] prepare a lot and just see,
+[00:01:08] like, what would we normally talk
+[00:01:09] about." And it turns
+[00:01:10] out Steve's full-time
+[00:01:11] job is to
+[00:01:12] spend all of his time
+[00:01:13] doing this.
+[00:01:14] So he
+[00:01:15] knows a tremendous
+[00:01:16] amount about this, and we
+[00:01:17] actually just get to
+[00:01:18] listen and learn.
+[00:01:19] Well, and, and,
+[00:01:20] and maybe before we dive
+[00:01:21] into the sort
+[00:01:22] of like the actual topics, I
+[00:01:23] would actually be curious to
+[00:01:24] hear you guys, 'cause I think,
+[00:01:25] you know, obviously last
+[00:01:26] week, I think that a lot of people
+[00:01:27] listened. There was a lot of,
+[00:01:28] you know, chatter.
+[00:01:29] I, I'm curious, like, the
+[00:01:30] reactions to you guys last
+[00:01:31] week. And, and maybe I'll just start
+[00:01:32] off in sharing, 'cause I've
+[00:01:33] had, you
+[00:01:34] know... I, I've
+[00:01:35] actually had some surprise
+[00:01:36] reactions, which I thought
+[00:01:37] was
+[00:01:38] interesting and k- and sort of
+[00:01:39] hopeful. Yeah. Um,
+[00:01:40] a lot of
+[00:01:41] my sort of
+[00:01:42] friends or friends of
+[00:01:43] friends who, let's say, they're
+[00:01:44] interested in Bitcoin,
+[00:01:45] you know, maybe they even
+[00:01:46] own some.
+[00:01:47] They get the, you know,
+[00:01:48] value proposition enough,
+[00:01:49] but it's not, like, their
+[00:01:50] life, right? And it's certainly
+[00:01:51] not their life savings. It's
+[00:01:52] just like, "Oh, this is a cool
+[00:01:53] thing, and like
+[00:01:54] I probably want some exposure."
+[00:01:55] Um,
+[00:01:56] a lot of
+[00:01:57] people obviously reached
+[00:01:58] out. Um, I feel like
+[00:01:59] Steve now, I'm just like,
+[00:02:00] you know, "Watch
+[00:02:01] this." Um,
+[00:02:02] but,
+[00:02:03] but I think what's interesting
+[00:02:04] to me is, you
+[00:02:05] know, in sort of my
+[00:02:06] honest sort of
+[00:02:07] TLDR assessment, not financial
+[00:02:08] advice as always, but
+[00:02:09] like, you know, I said,
+[00:02:10] "Listen, I think the
+[00:02:11] reality of the
+[00:02:12] situation is,
+[00:02:13] um, you know,
+[00:02:14] I've never been
+[00:02:15] nervous about Bitcoin
+[00:02:16] once in the last
+[00:02:17] decade or so. Um,
+[00:02:18] this is the first time I am,
+[00:02:19] and these are
+[00:02:20] new and real attacks,"
+[00:02:21] which we obviously talked about
+[00:02:22] last time.
+[00:02:23] Um, and so, you
+[00:02:24] know, for someone that that's
+[00:02:25] their, e- everything
+[00:02:26] is levered in that,
+[00:02:27] probably a good time to
+[00:02:28] reassess, like we talked about.
+[00:02:29] On the other
+[00:02:30] hand, if
+[00:02:31] Bitcoin does manage to
+[00:02:32] survive and get
+[00:02:33] through
+[00:02:34] this sort of
+[00:02:35] transition period,
+[00:02:36] then, as we
+[00:02:37] also talked about,
+[00:02:38] in a world
+[00:02:39] where, and something I, I definitely,
+[00:02:40] I definitely want to mention much
+[00:02:41] more, ASI is
+[00:02:42] real and
+[00:02:43] RSI is real.
+[00:02:44] You know, value
+[00:02:45] accrues to
+[00:02:46] almost, uh,
+[00:02:47] basically very few
+[00:02:48] assets, and Bitcoin
+[00:02:49] is potentially one of the
+[00:02:50] absolute biggest
+[00:02:51] beneficiaries of that world.
+[00:02:52] And so what was
+[00:02:53] interesting to me is just hearing
+[00:02:54] people, you know, as I kind of
+[00:02:55] walk through that, they're kind of like,
+[00:02:56] "Interesting." You know,
+[00:02:57] given that we're
+[00:02:58] not perhaps in the,
+[00:02:59] you know,
+[00:03:00] 120%
+[00:03:01] all-in-
+[00:03:02] Yeah Saylor, whatever
+[00:03:03] he calls it, like mega-
+[00:03:04] Yeah ... super-duper
+[00:03:05] bull,
+[00:03:06] um, maybe now
+[00:03:07] is actually a good time to
+[00:03:08] consider building a little
+[00:03:09] bit more of a
+[00:03:10] position for the long
+[00:03:11] road ahead.
+[00:03:12] Um, so I just thought that was
+[00:03:13] very interesting to see, that people
+[00:03:14] that I think are
+[00:03:15] freaking out and panicking
+[00:03:16] probably,
+[00:03:17] you know, it's a good sort
+[00:03:18] of a self-assessment to
+[00:03:19] realize
+[00:03:20] conditions have changed, and you should
+[00:03:21] think about that.
+[00:03:22] But for other
+[00:03:23] people that were
+[00:03:24] already interested, they're
+[00:03:25] more
+[00:03:26] interested, more excited now,
+[00:03:27] which I thought was pretty cool.
+[00:03:28] Mm-hmm. Yeah. I, I've actually- Now I,
+[00:03:29] I'm going to... Yeah,
+[00:03:30] go ahead. No,
+[00:03:31] go ahead
+[00:03:32] I was gonna say, I also
+[00:03:33] have some
+[00:03:34] not financial
+[00:03:35] advice, though I think
+[00:03:36] worth pondering on this
+[00:03:37] Yeah, yeah. Please ... which
+[00:03:38] is, well,
+[00:03:39] well I think, I think it's
+[00:03:40] actually, like, I think you were
+[00:03:41] sort of
+[00:03:42] maybe intimating it
+[00:03:43] might be, like, a good
+[00:03:44] buying opportunity if you're
+[00:03:45] trying to sort of build a
+[00:03:46] position.
+[00:03:47] And, you know,
+[00:03:48] thinking about the
+[00:03:49] quantum stuff, it doesn't
+[00:03:50] give me a lot of
+[00:03:51] fear. I feel like we actually
+[00:03:52] have, you know, it's
+[00:03:53] almost like a galvanizing
+[00:03:54] moment, and everybody's coming
+[00:03:55] together around this.
+[00:03:56] Yeah, I agree. Al- But actually to,
+[00:03:57] like- Although, although to, to, to
+[00:03:58] be fair, I just wanna, like, be
+[00:03:59] super, super crystal clear on
+[00:04:00] this. Quantum
+[00:04:01] never worried me.
+[00:04:03] Right. It's
+[00:04:04] specifically recursive
+[00:04:05] self-improvement, ASI
+[00:04:06] breaking math.
+[00:04:07] Yep. Yep,
+[00:04:08] yep.
+[00:04:09] Which is why- But I think the- ... we need this
+[00:04:10] EFS quant, or what,
+[00:04:11] what do you call it now?
+[00:04:12] Future-proof cryptography. Future-proof
+[00:04:13] cryptography. Drop, drop the
+[00:04:14] quantum ...
+[00:04:15] FPC. Yeah. It's simpler.
+[00:04:18] Clean. It's cleaner.
+[00:04:19] It's cleaner. It's cleaner. It
+[00:04:20] is. Right. Yeah, 'cause the quantum
+[00:04:21] thing is like a red herring at this
+[00:04:22] point. Okay.
+[00:04:23] Yeah.
+[00:04:24] But, but I think there's sort of,
+[00:04:25] like, in a sense, two
+[00:04:26] moments that are sort of
+[00:04:27] coupled,
+[00:04:28] but they're not really
+[00:04:29] coupled, which is, like,
+[00:04:30] get to some sort
+[00:04:31] of future-proof
+[00:04:32] cryptography,
+[00:04:33] and then
+[00:04:34] separately, like,
+[00:04:35] maybe there's this huge
+[00:04:36] debate or maybe
+[00:04:37] it's a hugely
+[00:04:38] divisive issue around
+[00:04:39] freeze coins
+[00:04:40] or don't freeze coins,
+[00:04:41] and how does that all play
+[00:04:42] out? And it,
+[00:04:43] and it may be
+[00:04:44] that there, that
+[00:04:45] that, that the latter
+[00:04:46] one is the one that's
+[00:04:47] really
+[00:04:48] creates a lot of
+[00:04:49] volatility in the asset
+[00:04:50] price, you know,
+[00:04:51] relative to the
+[00:04:52] former. So that's just a
+[00:04:53] new thing that I
+[00:04:54] sort of, like, came
+[00:04:55] into focus over the
+[00:04:56] past week for me.
+[00:04:58] So,
+[00:04:59] um, I was just
+[00:05:00] gonna
+[00:05:01] concur with you,
+[00:05:02] Max. The kind of
+[00:05:03] conversations I've had from
+[00:05:04] people, it
+[00:05:05] spans
+[00:05:06] people who I haven't heard
+[00:05:07] from
+[00:05:08] in eight
+[00:05:09] years- ... in terms
+[00:05:10] of talking about
+[00:05:11] Bitcoin. Yeah. Like, Bitcoin's
+[00:05:12] not their life. They
+[00:05:13] own some Bitcoin, but
+[00:05:14] they- Exactly ... but
+[00:05:15] they, you know, so they
+[00:05:16] don't reach out to me
+[00:05:17] ever talking about Bitcoin. Yeah.
+[00:05:18] But this
+[00:05:19] moment
+[00:05:20] raised
+[00:05:21] concerns in
+[00:05:22] their mind, so they
+[00:05:23] reached out to see what I thought.
+[00:05:24] Yeah. Um,
+[00:05:25] as well as, like,
+[00:05:26] uh,
+[00:05:27] discussions with, like,
+[00:05:29] longtime
+[00:05:30] v- very, you know,
+[00:05:31] whales,
+[00:05:32] large investors.
+[00:05:33] Um,
+[00:05:35] and, uh, yeah, I
+[00:05:36] think you used the word
+[00:05:38] galvanizing, DK. That's
+[00:05:39] a good word. I,
+[00:05:40] I agree that that's
+[00:05:41] what I'm feeling in
+[00:05:42] this moment.
+[00:05:44] Um, one investor I
+[00:05:45] spoke with,
+[00:05:46] they were heartened
+[00:05:47] to hear what I had to
+[00:05:48] say about
+[00:05:49] what's happening in the
+[00:05:50] community, 'cause I think there's a-
+[00:05:51] Yeah a widespread
+[00:05:52] belief that, like- Bitcoin's- ...
+[00:05:53] Bitcoin can't
+[00:05:54] change. It was not gonna
+[00:05:55] adapt. It's not gonna
+[00:05:56] rise to the
+[00:05:57] occasion.
+[00:05:58] And,
+[00:05:59] um, I'm
+[00:06:00] actually optimistic and bullish
+[00:06:01] Bitcoin
+[00:06:02] will rise to the occasion,
+[00:06:03] and we'll talk about,
+[00:06:04] we'll talk about that
+[00:06:05] on, on this
+[00:06:06] entire show and probably
+[00:06:07] future episodes a
+[00:06:08] lot, too.
+[00:06:09] Um, as far as
+[00:06:10] like the,
+[00:06:11] you know, do I
+[00:06:12] sell, buy,
+[00:06:13] whatever,
+[00:06:14] um, again, not
+[00:06:15] financial advice. But
+[00:06:16] my general advice,
+[00:06:17] it, it, it depends
+[00:06:18] on, it depends on
+[00:06:19] where are you
+[00:06:20] at. Like- Exactly ... j-
+[00:06:21] i- if you are
+[00:06:22] all in on
+[00:06:23] Bitcoin,
+[00:06:24] I already
+[00:06:25] suggested on an
+[00:06:26] episode in September,
+[00:06:27] three months ago,
+[00:06:28] uh, you might
+[00:06:29] consider trimming
+[00:06:30] that exposure
+[00:06:31] if you're all in.
+[00:06:32] Um- ...
+[00:06:33] if you are on
+[00:06:34] zero,
+[00:06:35] then, uh,
+[00:06:36] I s- still,
+[00:06:37] I'm, I still
+[00:06:38] think everyone should have an
+[00:06:39] allocation in
+[00:06:40] Bitcoin.
+[00:06:41] Um, and then, you know, if
+[00:06:42] you have like a
+[00:06:44] you know,
+[00:06:45] somewhere in
+[00:06:46] between, then,
+[00:06:47] then I think
+[00:06:48] it's a matter of like
+[00:06:49] what, what allows
+[00:06:50] you to sleep well at night.
+[00:06:51] Yeah, totally. Like
+[00:06:52] if, if you
+[00:06:53] are s- so
+[00:06:54] exposed
+[00:06:55] and the price
+[00:06:56] drops
+[00:06:57] 50%,
+[00:06:58] 80%,
+[00:06:59] it's super volatile
+[00:07:00] the next 18
+[00:07:01] months, and you're
+[00:07:02] not sleeping well,
+[00:07:03] you might consider
+[00:07:04] trimming some. But
+[00:07:05] like dropping all the way to
+[00:07:06] zero seems like an
+[00:07:07] overreaction to
+[00:07:08] me. Yeah. Um,
+[00:07:09] whereas if you can sleep well
+[00:07:10] at night,
+[00:07:11] then okay, just
+[00:07:12] hold. And, and to be
+[00:07:13] clear, my point was less
+[00:07:14] like price action
+[00:07:15] specifically or speculating on
+[00:07:16] that. My point was
+[00:07:17] more it was
+[00:07:18] interesting when I gave an
+[00:07:19] honest take, including like
+[00:07:20] this is the first time I'm
+[00:07:21] legitimately nervous,
+[00:07:22] um,
+[00:07:23] people came to
+[00:07:24] their own
+[00:07:25] conclusion of like, okay, we get
+[00:07:26] that. That's like there's a real
+[00:07:27] risk. You know, things
+[00:07:28] could go to zero in a way that
+[00:07:29] like maybe you didn't think
+[00:07:30] that a year ago. On
+[00:07:31] the other hand,
+[00:07:32] you know, if we have
+[00:07:33] any hope that we can
+[00:07:34] rise to the occasion and
+[00:07:35] continue to adapt, and
+[00:07:36] clearly there are signs
+[00:07:37] that that is
+[00:07:38] happening, then like, oh
+[00:07:39] man, this thing on the
+[00:07:40] other side of that storm is
+[00:07:41] gonna be extremely
+[00:07:42] viable. So it was just
+[00:07:43] cool for me to see that
+[00:07:44] that was like some
+[00:07:45] independent
+[00:07:46] analysis from
+[00:07:47] people that are not
+[00:07:48] like in the cult. It
+[00:07:49] was, it was interesting to see.
+[00:07:50] Al- also a
+[00:07:51] couple spec- uh,
+[00:07:52] specific instances of
+[00:07:53] people who had
+[00:07:54] already told me
+[00:07:55] they sold all
+[00:07:56] their Bitcoin,
+[00:07:57] uh,
+[00:07:58] e-
+[00:07:59] either I
+[00:08:00] think a, a few months
+[00:08:01] ago, or even another person was
+[00:08:02] like a year ago.
+[00:08:03] Mm. Uh, both
+[00:08:04] are now
+[00:08:05] have turned
+[00:08:06] bullish in buying back
+[00:08:07] in. So I think that's a... I mean,
+[00:08:08] these are just
+[00:08:09] anecdotes, but in-
+[00:08:10] interesting data point. I definitely think- Do, do
+[00:08:11] you have any more color
+[00:08:12] on the anecdote of like
+[00:08:13] somebody
+[00:08:14] who was interested
+[00:08:15] in Bitcoin and they
+[00:08:16] sold not
+[00:08:17] related to any of the
+[00:08:18] ASI, SI,
+[00:08:19] math cryptography
+[00:08:20] breaks, but what,
+[00:08:21] what kind of might've
+[00:08:22] been in mind there?
+[00:08:25] Um, well j-
+[00:08:26] concerns
+[00:08:27] about... I, I
+[00:08:28] would, I
+[00:08:29] s- I think it's a
+[00:08:30] combination of
+[00:08:31] concerns about what's the,
+[00:08:32] the next bull
+[00:08:33] narrative, and then
+[00:08:34] also just,
+[00:08:35] uh,
+[00:08:36] the combination of
+[00:08:37] quantum
+[00:08:38] concerns,
+[00:08:39] and maybe
+[00:08:40] that person
+[00:08:41] was early
+[00:08:42] on thinking
+[00:08:43] about AI concerns. I
+[00:08:44] mean, I think it's- Yeah ... a little
+[00:08:45] hard to believe
+[00:08:46] that a year ago
+[00:08:47] someone
+[00:08:48] could've been
+[00:08:49] steeped in
+[00:08:50] everything that we've learned in the past
+[00:08:51] year, but certainly
+[00:08:52] it's reasonable that
+[00:08:53] someone who's been paying attention to
+[00:08:54] AI closely would
+[00:08:55] think that, you know,
+[00:08:56] stuff's coming, just
+[00:08:57] like right now. Yeah.
+[00:08:58] Like, I
+[00:08:59] think all three of us and
+[00:09:00] many other people are like,
+[00:09:01] wow, you know, we,
+[00:09:02] we really
+[00:09:03] wouldn't be surprised about what
+[00:09:04] is announced
+[00:09:05] tomorrow or next week or
+[00:09:06] next month with
+[00:09:07] AI. Um- It's hard to be
+[00:09:08] surprised these days. So, so like
+[00:09:09] one year from now- You almost expect it ...
+[00:09:10] one year, I mean, we can't
+[00:09:11] predict what one year
+[00:09:12] f- from now looks like.
+[00:09:13] Um, and then probably- I
+[00:09:14] mean, wasn't AI- ...
+[00:09:15] it'll sur- it'll
+[00:09:16] surprise- ... screwing up
+[00:09:17] basic math? Like,
+[00:09:18] if you asked it to add, like,
+[00:09:19] five plus
+[00:09:20] seven- Yeah ... it would mess that... Was
+[00:09:21] that a year ago or
+[00:09:22] 18 months ago? Or- It was a
+[00:09:23] year, a year ago. Yeah, a year ago.
+[00:09:24] Like, agentic
+[00:09:25] harnesses got much better,
+[00:09:26] tool calling got better.
+[00:09:27] So, uh, if a
+[00:09:28] model doesn't have
+[00:09:29] recent information or doesn't
+[00:09:30] have math
+[00:09:31] abilities, it can call out to
+[00:09:32] other things, and
+[00:09:33] that all
+[00:09:34] really came to
+[00:09:35] fruition
+[00:09:36] about a year ago. Well,
+[00:09:37] and, and I mean, the, the Claude
+[00:09:38] big jump was around
+[00:09:39] last December, and
+[00:09:40] then of course
+[00:09:41] agents really
+[00:09:42] had their moment, I would
+[00:09:43] argue, with
+[00:09:44] OpenClaude, which was
+[00:09:45] really took off, took...
+[00:09:46] I mean, it was in November I think
+[00:09:47] is when it was, like, the
+[00:09:48] repo created, but
+[00:09:49] February of this year. So I
+[00:09:50] mean, it's happened very
+[00:09:51] fast. And, and by the way, I
+[00:09:52] do just wanna pause,
+[00:09:53] 'cause I, I still think
+[00:09:54] the one thing
+[00:09:55] that is
+[00:09:56] important that I,
+[00:09:57] I caveat to everyone,
+[00:09:58] and something I've been
+[00:09:59] harping on for some,
+[00:10:00] some while,
+[00:10:01] um,
+[00:10:02] not to skip
+[00:10:03] all the way ahead and talk about
+[00:10:04] the Leopold letter. I'm sure,
+[00:10:05] I'm sure we'll get there later- ...
+[00:10:06] 'cause I know that's what you guys wanna
+[00:10:07] talk about. But,
+[00:10:08] but it
+[00:10:09] does-
+[00:10:11] One thing that gives me
+[00:10:12] more comfort
+[00:10:13] is also just
+[00:10:14] as a heuristic
+[00:10:15] understanding how
+[00:10:16] AI-pilled someone is
+[00:10:17] versus
+[00:10:18] ASI or
+[00:10:19] RSI-pilled. Like, do you
+[00:10:20] believe in recursive
+[00:10:21] self-improvement? And
+[00:10:22] w- specifically,
+[00:10:23] do you think that
+[00:10:24] there is validity
+[00:10:25] to what the
+[00:10:26] meter reports have
+[00:10:27] said to what
+[00:10:28] something like Leopold's
+[00:10:29] essay, the
+[00:10:30] second one says, 'cause
+[00:10:31] his first one was seen as crazy,
+[00:10:32] too.
+[00:10:33] And, uh, you know,
+[00:10:34] I will
+[00:10:35] say that's a very good litmus
+[00:10:36] test. I mean, I, I would actually be
+[00:10:37] very curious to see everyone
+[00:10:38] working, you know, in Bitcoin
+[00:10:39] just like
+[00:10:40] thumbs up, thumbs down. Do you
+[00:10:41] buy that that's even a
+[00:10:42] world? Because that to
+[00:10:43] me is very important.
+[00:10:44] Like, you can be
+[00:10:45] AI-pilled and
+[00:10:46] just be like, "Oh, this is baloney.
+[00:10:47] We're never gonna have this
+[00:10:48] next set of breakthroughs coming
+[00:10:49] through."
+[00:10:50] Or you can listen to the
+[00:10:51] people that have been following
+[00:10:52] very closely and be like,
+[00:10:53] "Mm, probably gonna have
+[00:10:54] some pretty
+[00:10:55] crazy breakthroughs." So the-
+[00:10:56] I- if, if you were
+[00:10:57] to- Yeah ... rate yourself,
+[00:10:58] I, I'm just trying to make
+[00:10:59] sure I understand,
+[00:11:00] like, for level setting.
+[00:11:01] Yeah. If you were to rate your
+[00:11:02] own kind of
+[00:11:04] ASI, SI,
+[00:11:05] RSI bullishness-
+[00:11:06] Yeah ... whatever you wanna call it-
+[00:11:07] Yeah. High ... are you like
+[00:11:08] 10 out of 10,
+[00:11:09] 11 out of 10, nine out of
+[00:11:10] 10?
+[00:11:11] Um,
+[00:11:12] you know-
+[00:11:13] You're not a two, right?
+[00:11:14] But- No, definitely
+[00:11:15] not. I mean, I would
+[00:11:16] say- All right ... I, I don't even
+[00:11:17] know exactly how to answer
+[00:11:18] that question.
+[00:11:19] But what I will say is
+[00:11:20] I, I
+[00:11:21] have
+[00:11:22] generally,
+[00:11:23] you know,
+[00:11:24] thought I was
+[00:11:25] bullish on this forever. I
+[00:11:26] mean, I read
+[00:11:27] Superintelligence in 2014 or
+[00:11:28] '15, whenever it came
+[00:11:29] out, was, like, pretty
+[00:11:30] terrified. Lived
+[00:11:31] with a bunch of early OpenAI
+[00:11:32] people,
+[00:11:33] was excited at that
+[00:11:34] point, but not
+[00:11:35] terrified,
+[00:11:36] and yet I w-
+[00:11:37] I still missed all
+[00:11:38] of this.
+[00:11:39] Like, I wasn't, I have
+[00:11:40] not been bullish enough at
+[00:11:41] any point on RSI,
+[00:11:42] not once.
+[00:11:43] And,
+[00:11:44] um, I, I don't intend to
+[00:11:45] continue making that
+[00:11:46] mistake. And so,
+[00:11:47] you know,
+[00:11:48] on your
+[00:11:49] just, like, kind of back of
+[00:11:50] the whatever, like, how
+[00:11:51] much credence do I give the
+[00:11:52] Leopold letter? A lot.
+[00:11:53] A whole lot.
+[00:11:54] Like- eight
+[00:11:55] to nine. I
+[00:11:56] think there's some things that
+[00:11:57] I disagree with, like I don't
+[00:11:58] think real estate goes to zero,
+[00:11:59] but I think a lot of the other
+[00:12:00] stuff is true.
+[00:12:01] Um, the good news is
+[00:12:02] what, you know, he
+[00:12:03] says the asset he wants to
+[00:12:04] own besides Anthropic
+[00:12:05] is, uh, is the
+[00:12:06] Mona Lisa
+[00:12:07] because checks and notes,
+[00:12:08] it's easy to move
+[00:12:09] from country to
+[00:12:10] country- ...
+[00:12:11] without easily being taxed.
+[00:12:12] Hmm. Uh, I, I
+[00:12:13] wonder if there's an asset he
+[00:12:14] might like on the other end of
+[00:12:15] that. But so, so
+[00:12:16] I, I don't think that
+[00:12:17] necessarily means I'm
+[00:12:18] b- bearish on
+[00:12:19] Bitcoin. I actually think if Bitcoin
+[00:12:20] survives, like I said, it's amazing.
+[00:12:21] But
+[00:12:22] I would be
+[00:12:24] concerned, and, and a concern that
+[00:12:25] I very openly do
+[00:12:26] have is that, you know,
+[00:12:27] we're still in the
+[00:12:28] dark as a
+[00:12:29] community on what's
+[00:12:30] actually happening
+[00:12:31] within OpenAI
+[00:12:32] and Anthropic and even
+[00:12:33] Google,
+[00:12:34] and I do think
+[00:12:35] it's just important to
+[00:12:36] recognize
+[00:12:37] that, you know, whenever we're
+[00:12:38] like, "Well, the
+[00:12:39] benchmarks are this," or like, y-
+[00:12:40] you know, even you guys were, like,
+[00:12:41] trying to dunk on me a little
+[00:12:42] bit point-blank. It's like, "Well,
+[00:12:43] Gemini's got this new model." It's like,
+[00:12:44] yeah, I get it. It's
+[00:12:45] cool. But, like, we
+[00:12:46] have no idea
+[00:12:47] where the frontier is right
+[00:12:48] now. Like, OpenAI, like,
+[00:12:49] we know Anthropic
+[00:12:50] is, has been
+[00:12:51] sandbagging at
+[00:12:52] least
+[00:12:53] since,
+[00:12:54] um, what, what was the,
+[00:12:55] the big one, the first one?
+[00:12:56] Mythos. And
+[00:12:57] we have no idea how
+[00:12:58] far that's gotten, and
+[00:12:59] probably very few people in
+[00:13:00] the world
+[00:13:01] do. And so I just think
+[00:13:02] it's very important to
+[00:13:03] take
+[00:13:04] seriously that
+[00:13:05] the limits
+[00:13:06] of math and
+[00:13:07] physics as we know it
+[00:13:08] are gonna get
+[00:13:09] stretched. Um,
+[00:13:10] again, the good
+[00:13:11] news though, and, and I
+[00:13:12] think the, the good answer
+[00:13:13] is, and I think you shared this in our
+[00:13:14] chat,
+[00:13:15] uh, you know, I, I kind of
+[00:13:16] intimated this in the last episode,
+[00:13:17] but generally
+[00:13:18] agree with,
+[00:13:19] with the homie,
+[00:13:20] uh, Miles,
+[00:13:21] uh, Suiter,
+[00:13:22] that like I, I,
+[00:13:23] I think the answer...
+[00:13:24] W- we have
+[00:13:25] short-term answers which we're gonna
+[00:13:26] talk about on this show is like what do
+[00:13:27] we do right now, and that's
+[00:13:28] very important tactically.
+[00:13:29] But to me the
+[00:13:30] long-term answer to
+[00:13:31] survive this is the
+[00:13:32] only way to
+[00:13:33] fight super intelligence is
+[00:13:34] with other super
+[00:13:35] intelligence. And so I think
+[00:13:36] either getting access
+[00:13:37] to the
+[00:13:38] frontier or figuring
+[00:13:39] out how to get
+[00:13:40] open source
+[00:13:41] itself recursively
+[00:13:42] self-improving
+[00:13:43] so that people on the
+[00:13:44] outside are not
+[00:13:45] outsiders,
+[00:13:46] that's important
+[00:13:48] Cool.
+[00:13:49] Um,
+[00:13:50] let's, let's
+[00:13:51] dive into,
+[00:13:52] um- Well, I, I should, but,
+[00:13:53] but- Let, let's dive into Bitcoin. Yeah ...
+[00:13:54] uh, we, we dive into Bit- But,
+[00:13:55] but, but I do j- I do just
+[00:13:56] wanna understand from both of you
+[00:13:57] guys, like you asked me that
+[00:13:58] question, where would you rate
+[00:13:59] yourself? 'Cause I th- I actually think this is very
+[00:14:00] important. I, I don't know
+[00:14:01] yet. I've not read the
+[00:14:02] letter. I
+[00:14:03] don't even know what
+[00:14:04] definitions you're using, so
+[00:14:05] I- What, what would
+[00:14:06] you rate? We'll talk about it in
+[00:14:07] another episode.
+[00:14:08] Well, I, I
+[00:14:09] asked you
+[00:14:10] because I wanted to just sort
+[00:14:11] of level set on
+[00:14:12] your beliefs
+[00:14:13] around super
+[00:14:14] intelligence. I'd
+[00:14:15] say- Yeah, same for you guys ... on
+[00:14:16] that I'm like...
+[00:14:17] B- but I'd say it's different than
+[00:14:18] the Leopold letter. I'd
+[00:14:19] say the Leopold letter-
+[00:14:20] Yeah ... reads to me like a
+[00:14:21] marketing document,
+[00:14:22] doesn't read to me like
+[00:14:23] some- Totally ...
+[00:14:24] vision of the future.
+[00:14:25] Whereas
+[00:14:26] the, you know, sort of
+[00:14:27] look at the tools and
+[00:14:28] use the tools,
+[00:14:29] even the ones that are
+[00:14:30] publicly available, right?
+[00:14:31] Um,
+[00:14:32] I, I, I
+[00:14:33] couldn't, I couldn't be
+[00:14:34] anything but a 10 out of
+[00:14:35] 10 on it,
+[00:14:36] on, on- Good
+[00:14:37] the future
+[00:14:38] of, you know, AI and-
+[00:14:39] That makes me hopeful.
+[00:14:40] That makes me hopeful. And to be clear,
+[00:14:41] it's not the Leopold essay
+[00:14:42] specifically that I wanted to
+[00:14:43] talk about, but like,
+[00:14:44] for all of us, and I, I wanna
+[00:14:45] hear from other Bitcoin
+[00:14:46] people as well, like
+[00:14:47] if you are sitting
+[00:14:48] there sandbagging,
+[00:14:49] being like,
+[00:14:50] "Nah, like it's gonna
+[00:14:51] level off this year," I,
+[00:14:52] I'm not sure
+[00:14:53] I really take your
+[00:14:54] opinion seriously at all.
+[00:14:55] So I, I just think
+[00:14:56] that's like an important like
+[00:14:57] level set for, for
+[00:14:58] everyone in this debate to
+[00:14:59] have.
+[00:15:00] Yeah. And that, that
+[00:15:01] is a good segue into the
+[00:15:02] Bitcoin topic. Um- ...
+[00:15:03] you guys were cri-
+[00:15:04] criticizing me
+[00:15:05] for not wanting to talk about
+[00:15:06] Bitcoin. I wanna talk about
+[00:15:07] Bitcoin. No,
+[00:15:08] no, I do enjoy- But, but it's- I,
+[00:15:09] I, I just think it's important to have that in the
+[00:15:10] back of your mind that like- Yeah if
+[00:15:11] you hear people-
+[00:15:12] But- ... you know- Whatever
+[00:15:13] your rating though i-
+[00:15:14] like I s-
+[00:15:15] I don't have a rating
+[00:15:16] yet f- 'cause I don't even know what
+[00:15:17] I'm answering,
+[00:15:18] but I- ... I
+[00:15:19] do believe- That's the best kind ...
+[00:15:20] I do believe
+[00:15:21] we are upon
+[00:15:22] super intelligence for
+[00:15:23] math and
+[00:15:24] cryptography. Right. So
+[00:15:25] nothing- Yeah ... will surprise
+[00:15:26] me over the next year
+[00:15:27] and coming
+[00:15:28] years. And
+[00:15:29] that actually sets
+[00:15:30] up... I mean, here's
+[00:15:31] how I'm hoping to talk about the
+[00:15:32] Bitcoin stuff. Yeah. One
+[00:15:33] is just setting the
+[00:15:34] stage for like, do,
+[00:15:35] do we need
+[00:15:36] to act? Do we
+[00:15:37] need to change
+[00:15:38] Bitcoin? 'Cause there's- Right ...
+[00:15:39] still some people pushing
+[00:15:40] back on that. So we'll start
+[00:15:41] with that,
+[00:15:42] then,
+[00:15:43] um, we'll talk about
+[00:15:44] different approaches.
+[00:15:45] I've
+[00:15:46] identified, um,
+[00:15:47] three different... I
+[00:15:48] mean, I,
+[00:15:49] uh, I'm not developing any of this
+[00:15:50] stuff, I've just
+[00:15:51] observed what
+[00:15:52] others are talking about and
+[00:15:53] developing this past
+[00:15:54] week. I've
+[00:15:55] noticed three different
+[00:15:56] approaches that could be
+[00:15:57] taken, so we can outline
+[00:15:58] those. We'll
+[00:15:59] look at the specific a-
+[00:16:00] uh, proposal
+[00:16:01] by a set of
+[00:16:02] protocol developers
+[00:16:04] and, um,
+[00:16:05] and, and
+[00:16:06] describe it-
+[00:16:07] And,
+[00:16:08] uh, it, you know, its
+[00:16:09] advantages, what it's
+[00:16:10] trying to do, and
+[00:16:11] then feedback
+[00:16:12] on that, including some
+[00:16:13] criticism.
+[00:16:14] Uh, and then we'll,
+[00:16:15] and then we, and then let's
+[00:16:16] talk at, at the end
+[00:16:17] of all this,
+[00:16:18] sort of the consensus
+[00:16:19] process and, like,
+[00:16:20] how all this could,
+[00:16:21] could unfold.
+[00:16:22] That sound like a plan?
+[00:16:23] Okay. Yeah. So
+[00:16:26] so let- Still got a lot.
+[00:16:27] Let's,
+[00:16:28] um, let's
+[00:16:29] start with,
+[00:16:30] um, the
+[00:16:31] impetus for this because there's
+[00:16:32] definitely some,
+[00:16:33] uh,
+[00:16:34] Bitcoiners who,
+[00:16:35] you know, have the
+[00:16:36] mentality, I think, of,
+[00:16:37] of trust don't,
+[00:16:39] um Or
+[00:16:40] verify don't, don't just
+[00:16:41] trust. There's both. There's both
+[00:16:42] in this video.
+[00:16:43] And, you know, you know,
+[00:16:44] people are saying, "Where's,
+[00:16:45] where's the evidence?
+[00:16:46] This could be a false
+[00:16:47] flag, a
+[00:16:48] PSYOP. Uh, what's
+[00:16:49] the evidence that
+[00:16:51] Secp256k1," that specific
+[00:16:52] curve that Bitcoin uses,
+[00:16:53] "is, uh,
+[00:16:54] weakened
+[00:16:55] or threatened
+[00:16:56] in some way?"
+[00:16:57] And well, the r-
+[00:16:58] the reality is,
+[00:16:59] you know, we don't have
+[00:17:00] concrete proof. Right.
+[00:17:01] Um, we, we are
+[00:17:02] operating
+[00:17:03] in,
+[00:17:04] uh, you know, an
+[00:17:05] unclear picture,
+[00:17:06] but that does
+[00:17:07] not mean
+[00:17:08] that we just don't
+[00:17:09] do anything.
+[00:17:10] Um- Right ...
+[00:17:11] and I, I,
+[00:17:12] I just sent out a
+[00:17:13] tweet thread sort of
+[00:17:14] outlining my
+[00:17:15] case
+[00:17:16] for it, 'cause someone
+[00:17:17] asked me,
+[00:17:18] "What evidence do
+[00:17:19] we have?"
+[00:17:20] Um, we don't have
+[00:17:21] concrete evidence.
+[00:17:22] Um, we have a bunch of
+[00:17:23] clues, though. The
+[00:17:24] NSA announcement is a
+[00:17:25] clue.
+[00:17:26] Mm-hmm. Uh, the, the
+[00:17:27] NSA reporting that Frontier
+[00:17:28] Labs came to
+[00:17:29] them with new
+[00:17:30] discoveries is a, is a
+[00:17:31] clue.
+[00:17:32] Um, the
+[00:17:33] NSA sort of
+[00:17:34] re-
+[00:17:35] reaffirming their
+[00:17:36] guidance to not use
+[00:17:37] 256-bit,
+[00:17:38] um,
+[00:17:39] elliptical curves,
+[00:17:40] which they have
+[00:17:41] been saying for a long
+[00:17:42] time. Right. So that's not
+[00:17:43] new. New.
+[00:17:44] But, uh,
+[00:17:45] then I think, you know,
+[00:17:46] look at Google's
+[00:17:47] reaction and other tech companies'
+[00:17:48] reactions.
+[00:17:49] Google's, like,
+[00:17:50] urgently
+[00:17:51] and immediately
+[00:17:52] eliminating
+[00:17:53] 256-bit
+[00:17:54] curves from
+[00:17:55] the Chrome browser
+[00:17:56] and
+[00:17:57] TLS.
+[00:17:58] Um- D- does that mean that,
+[00:17:59] like, SSL
+[00:18:00] certificates need to get
+[00:18:01] upgraded too? Y-
+[00:18:02] yeah, I think it's- Yeah ... like
+[00:18:03] March
+[00:18:04] 2027, Chrome will
+[00:18:05] refuse them. Wow.
+[00:18:06] So if
+[00:18:07] you're, if you have a
+[00:18:08] website that's
+[00:18:09] trying to serve
+[00:18:10] a
+[00:18:11] CA at
+[00:18:12] that, at that point you haven't
+[00:18:13] upgraded to some new
+[00:18:14] curve, do they have, like, some
+[00:18:15] new curve they've
+[00:18:16] recommended already?
+[00:18:18] Uh,
+[00:18:19] I assume one of
+[00:18:20] the NSA
+[00:18:21] recommended ones,
+[00:18:22] like
+[00:18:23] P384 or I think there's a
+[00:18:24] couple. Mm-hmm.
+[00:18:25] Maybe P-
+[00:18:26] P521.
+[00:18:27] Um, I- I didn't realize it was that
+[00:18:28] fast That's like, that's like a massive
+[00:18:29] internet infrastructure
+[00:18:30] project, right? That's a
+[00:18:31] big- And it's super fast by
+[00:18:32] March. So,
+[00:18:33] so, so,
+[00:18:34] um, it, it's
+[00:18:35] definitely, I think, a,
+[00:18:37] a,
+[00:18:39] uh, data point that
+[00:18:40] should be considered.
+[00:18:41] Right. Um,
+[00:18:42] now,
+[00:18:43] and then there's
+[00:18:44] a, you know, then the, like
+[00:18:45] the New York Times
+[00:18:46] reporting, which
+[00:18:47] I'm, you know, hey, I'm
+[00:18:48] as skeptical of the New York
+[00:18:49] Times as anyone.
+[00:18:50] Right. Uh, and when
+[00:18:51] they talk to anonymous
+[00:18:52] sources, who
+[00:18:53] knows? But
+[00:18:54] the anonymous
+[00:18:55] sources are telling them
+[00:18:56] a cost estimate
+[00:18:57] of hundreds of
+[00:18:58] millions of dollars or billions of
+[00:18:59] dollars to
+[00:19:00] crack, uh,
+[00:19:01] 200,
+[00:19:02] 256-bit ECC.
+[00:19:03] And I think
+[00:19:04] there's another way to mention- For like a single
+[00:19:05] key, like if you have a
+[00:19:06] public key- Well, it
+[00:19:07] wasn't, I'm just- ... it's $100 million to-
+[00:19:08] It's, it's, it's vague,
+[00:19:09] right? So you could interpret
+[00:19:10] that many ways. Okay. You could
+[00:19:11] interpret that in the
+[00:19:12] worst case
+[00:19:13] scenario for
+[00:19:14] it's true,
+[00:19:15] uh,
+[00:19:16] hun- it's
+[00:19:17] $100 million, not billions.
+[00:19:18] Yeah.
+[00:19:19] Um, and most
+[00:19:20] of the $100 million
+[00:19:21] is
+[00:19:22] upfront one-time
+[00:19:23] costs to like
+[00:19:24] fab
+[00:19:25] an ASIC.
+[00:19:26] Mm-hmm. And then the
+[00:19:27] marginal cost per
+[00:19:28] key would almost be
+[00:19:29] negligible. Oh, I see. Interesting. That's the
+[00:19:30] worst case
+[00:19:31] interpretation. Right. And
+[00:19:32] then of course, over
+[00:19:33] time, those costs
+[00:19:34] come down even
+[00:19:35] more as
+[00:19:36] CPUs get more
+[00:19:37] performant, et cetera.
+[00:19:38] Um-
+[00:19:39] S- uh,
+[00:19:40] you know, it, or
+[00:19:41] it could be
+[00:19:42] billions per key,
+[00:19:43] or it could
+[00:19:44] be made up
+[00:19:45] nonsense. We don't know,
+[00:19:46] right? Yep, yep. It could be
+[00:19:47] any of those.
+[00:19:48] Um, but in any
+[00:19:49] case, there's a bunch of
+[00:19:50] data points that I
+[00:19:51] think you have to
+[00:19:52] take into account,
+[00:19:53] and each of us can
+[00:19:54] assign
+[00:19:55] probabilities and things like that.
+[00:19:56] Um- Mm-hmm
+[00:19:57] but to me, the
+[00:19:58] most
+[00:19:59] important point
+[00:20:00] is that we are
+[00:20:01] upon math
+[00:20:02] superintelligence and
+[00:20:03] cryptography
+[00:20:04] superintelligence. Exactly. There is
+[00:20:05] factual evidence
+[00:20:06] from the, this
+[00:20:07] year
+[00:20:08] where mathematical
+[00:20:09] problems that the
+[00:20:10] brightest human
+[00:20:11] beings for
+[00:20:12] doz- dozens or
+[00:20:13] hundreds of years have not
+[00:20:14] been able to solve
+[00:20:15] despite dedicating their
+[00:20:16] life, they're, like,
+[00:20:17] literal
+[00:20:18] geniuses, and they can't
+[00:20:19] solve it, and
+[00:20:20] now, like, AI
+[00:20:21] solves these, like,
+[00:20:22] 100 in a day kind of a,
+[00:20:23] like- A- and, and I think, I think
+[00:20:24] there's two important things to
+[00:20:25] pause on with that.
+[00:20:26] One, the majority
+[00:20:27] of those, there have been some from
+[00:20:28] open source, but the majority of
+[00:20:29] those are from the secret
+[00:20:30] models we don't know about.
+[00:20:31] And I just can't keep
+[00:20:32] hitting this point
+[00:20:33] heavy enough
+[00:20:34] because it's super
+[00:20:35] important when everyone's like,
+[00:20:36] "Well, you know, I've
+[00:20:37] played with these models." Like, it...
+[00:20:38] I, I think it's,
+[00:20:39] again, this is why I, I
+[00:20:40] almost wanna ask
+[00:20:41] everyone before they
+[00:20:42] weigh in their opinion in
+[00:20:43] Bitcoin, like, how
+[00:20:44] RSI pilled are you?
+[00:20:45] Because if you're super
+[00:20:46] skeptical, it's just really hard for me
+[00:20:47] to take you seriously
+[00:20:48] when
+[00:20:49] we see,
+[00:20:50] like, to your point,
+[00:20:51] um,
+[00:20:52] entire fields being
+[00:20:53] cracked in a
+[00:20:54] week. And, you
+[00:20:55] know, I have a, a very good
+[00:20:56] friend who's a, a hedge
+[00:20:57] fund guy. He's very skeptical
+[00:20:58] by nature. Uh,
+[00:20:59] I won't, I won't out
+[00:21:00] him. Um, and he
+[00:21:01] basically kept telling me, he's like, "Well, if it's
+[00:21:02] really gonna change the world, this
+[00:21:03] AI, as much as we think," and he,
+[00:21:04] he's actually pretty RSI
+[00:21:05] pilled. He's like,
+[00:21:06] "Why haven't we seen evidence of
+[00:21:07] it yet?" I was like, "Well, what
+[00:21:08] exactly do you want
+[00:21:09] beyond
+[00:21:10] mathematicians
+[00:21:11] all rallying up saying their
+[00:21:12] jobs are, are done?"
+[00:21:13] And he's like, "That's a good point."
+[00:21:14] A- a- and
+[00:21:15] actually, so many
+[00:21:16] points to talk about here. Yeah. But o-
+[00:21:17] one there is, like, people
+[00:21:18] are like, "Hey,
+[00:21:19] hey, we should be
+[00:21:20] briefed."
+[00:21:21] Um, like,
+[00:21:22] Brian Armstrong or Coinbase should
+[00:21:23] be briefed, or Block
+[00:21:24] should be, or the core
+[00:21:25] devs or cryptographers or
+[00:21:26] whatever.
+[00:21:27] Um, n- number
+[00:21:28] one, I think it's highly
+[00:21:29] unlikely that's going to
+[00:21:30] happen. It
+[00:21:31] just, like, what's the
+[00:21:32] motivation for a
+[00:21:33] frontier lab to do that?
+[00:21:34] Also, I suspect the
+[00:21:35] NSA has told the frontier
+[00:21:36] lab- You can't you
+[00:21:37] can't. Exactly.
+[00:21:38] They're locked down.
+[00:21:39] penalized.
+[00:21:41] Right. Unless they don't. What's their
+[00:21:42] incentive?
+[00:21:43] Um, and then what's
+[00:21:44] the NSA's incentive to
+[00:21:45] do that?
+[00:21:46] Also, it could be
+[00:21:47] the case if it
+[00:21:48] were, um...
+[00:21:49] Also, if it, it, let's
+[00:21:50] say it was disclosed to,
+[00:21:51] like, Brian
+[00:21:52] or some one
+[00:21:53] person. What do you
+[00:21:54] think- ... the Bitcoin reaction's gonna
+[00:21:55] be when, when Brian
+[00:21:56] says, "Hey,
+[00:21:57] I've been- Yes briefed.
+[00:21:58] This is the
+[00:21:59] curve that should be
+[00:22:00] merged- Right ... into the core
+[00:22:01] based on my briefing."
+[00:22:02] We're up- But I can't- Yeah.
+[00:22:03] But I can't share the
+[00:22:04] details. We're upgrading
+[00:22:05] Ethereum and Base,
+[00:22:06] don't worry. Yeah. That's
+[00:22:07] all. The Bitcoin community-
+[00:22:08] Done ... wouldn't puke
+[00:22:09] on that. Ultrasauna. It,
+[00:22:10] they- Yeah, yeah. Ultra- Bitcoin community would
+[00:22:11] puke on that. In fact,
+[00:22:12] actually, it, it would
+[00:22:13] probably be, uh, to our
+[00:22:14] detriment because
+[00:22:15] let's say that
+[00:22:16] happened and he was correct.
+[00:22:17] Yeah, yeah. There'd be
+[00:22:18] resistance to
+[00:22:19] do it- Right ...
+[00:22:20] because of that. So I
+[00:22:21] don't think that works. And
+[00:22:22] then if it
+[00:22:23] were publicly
+[00:22:24] disclosed, which some
+[00:22:25] people are
+[00:22:26] demanding, um,
+[00:22:27] what if that
+[00:22:28] puts things at risk?
+[00:22:29] First of all, the entire- Right ...
+[00:22:30] world and
+[00:22:31] infrastructure. Totally. But, but
+[00:22:32] even just looking
+[00:22:33] at it from through the Bitcoin
+[00:22:34] lens, what if
+[00:22:35] it puts Bitcoin
+[00:22:36] at risk? What if it
+[00:22:37] really is something where
+[00:22:38] if you give away the
+[00:22:39] clues, someone
+[00:22:40] does build, you
+[00:22:41] know, invests $100
+[00:22:42] million and destroys
+[00:22:43] Bitcoin, right, you know, within
+[00:22:44] mon- you know, three
+[00:22:45] months or whatever as fast as
+[00:22:46] they- Mm-hmm can f- fab
+[00:22:47] that chip.
+[00:22:48] Um, so
+[00:22:49] I, I don't,
+[00:22:50] we, we cannot count on
+[00:22:51] that happening, and I don't
+[00:22:52] think it's going to
+[00:22:53] happen.
+[00:22:54] Um,
+[00:22:55] and, uh,
+[00:22:56] someone asked the
+[00:22:57] question if, uh,
+[00:22:58] if a flaw was found in the math
+[00:22:59] by an ECC, how is
+[00:23:00] NIST recommending
+[00:23:02] P-384? Well, uh,
+[00:23:03] again, we don't know,
+[00:23:04] but there's a
+[00:23:05] plausible answer to
+[00:23:06] this which
+[00:23:07] is there,
+[00:23:08] there's been a
+[00:23:09] discovery which
+[00:23:10] weakens
+[00:23:11] 256-bit,
+[00:23:13] uh,
+[00:23:14] keys,
+[00:23:15] in which case
+[00:23:16] does not apply to
+[00:23:17] 384
+[00:23:18] or greater size
+[00:23:19] keys.
+[00:23:20] And there have been
+[00:23:21] cryptographers who have
+[00:23:22] hypothesized that
+[00:23:23] could be an
+[00:23:24] end to the
+[00:23:25] third power
+[00:23:26] algorithm being
+[00:23:27] discovered, which
+[00:23:28] previously the
+[00:23:29] algorithm, the best known
+[00:23:30] algorithm was
+[00:23:31] N to the half
+[00:23:32] power, which is
+[00:23:33] why
+[00:23:34] 256-bit keys only
+[00:23:35] give you
+[00:23:36] 128-bit security.
+[00:23:37] But
+[00:23:38] 128-bit security still
+[00:23:39] requires, like, all the
+[00:23:40] energy of the universe, like- Yeah
+[00:23:41] forever or whatever.
+[00:23:42] Um, but
+[00:23:43] 85-bit security
+[00:23:44] is absolutely
+[00:23:45] weakened to a point
+[00:23:46] where we're in that
+[00:23:47] 100 million
+[00:23:48] to billions of
+[00:23:49] dollars type of
+[00:23:50] range and
+[00:23:51] declining over
+[00:23:52] time.
+[00:23:53] Um, so if
+[00:23:54] that were the case,
+[00:23:55] then that
+[00:23:56] is why
+[00:23:57] NIST would still recommend these
+[00:23:58] higher key
+[00:23:59] sizes. I, I, I think
+[00:24:00] it's interesting, so the
+[00:24:01] follow-ups there, and I
+[00:24:02] wanna say, like, all of
+[00:24:03] my points, I
+[00:24:04] am sympathetic to the
+[00:24:05] Bitcoiners being
+[00:24:06] skeptical here too
+[00:24:07] because, you know,
+[00:24:08] as, uh, I think that's,
+[00:24:09] and that might be Verus
+[00:24:10] or Botchy Ballstar, I'm not
+[00:24:11] sure who that is. It's a,
+[00:24:12] it's a bit sad as
+[00:24:13] NSA has a checkered history of
+[00:24:14] jadeness. So when
+[00:24:15] they are being
+[00:24:16] trustworthy, it's a problem.
+[00:24:17] And then Steve
+[00:24:18] responded to you, Steve,
+[00:24:19] saying, uh, above that,
+[00:24:20] if it was dangerous to release,
+[00:24:21] the details would be
+[00:24:22] classified, uh,
+[00:24:23] TechCS wouldn't be tweeting about it.
+[00:24:24] How would you,
+[00:24:25] uh, how would you respond to
+[00:24:26] that point?
+[00:24:27] Sorry, let me-
+[00:24:30] that, that it,
+[00:24:31] that it was classified,
+[00:24:32] that we wouldn't have
+[00:24:33] Matthew Prince out here tweeting.
+[00:24:34] I mean, I, I think that's a, that's a
+[00:24:35] reasonable,
+[00:24:36] a reasonable
+[00:24:37] response.
+[00:24:38] Um,
+[00:24:39] and I do
+[00:24:40] think Barris is also right. So, well,
+[00:24:41] I, I guess I don't,
+[00:24:42] I don't really understand.
+[00:24:43] So if,
+[00:24:44] uh,
+[00:24:45] we're saying if,
+[00:24:46] if Matthew Prince is
+[00:24:47] tweeting,
+[00:24:48] then,
+[00:24:49] uh, and it's
+[00:24:50] classified, the, th-
+[00:24:51] is the conclusion there
+[00:24:52] are no security
+[00:24:53] concerns? W- what
+[00:24:54] explains Google's
+[00:24:55] actions? Well, so to
+[00:24:56] be clear, I, I
+[00:24:57] clearly am in the camp of like,
+[00:24:58] fuck Google. But, but I don't under-
+[00:24:59] like Steele man,
+[00:25:00] I, I don't understand Steele.
+[00:25:01] Well, I'll, I'll let Steve speak for
+[00:25:02] himself, but my, my
+[00:25:03] assumption is Matthew
+[00:25:04] Prince would not be allowed to tweet
+[00:25:05] about that, and if he did,
+[00:25:06] he would be facing
+[00:25:07] some severe penalties. Tweet about
+[00:25:08] what? Tweet about
+[00:25:09] something that's classified. Like, if
+[00:25:10] there was actually a
+[00:25:11] break,
+[00:25:12] that he's not
+[00:25:13] supposed to be out there tweeting about it.
+[00:25:14] Okay. But he,
+[00:25:15] but he, it was... I
+[00:25:16] mean, it was decidedly
+[00:25:17] vagueposting, right? Yeah.
+[00:25:18] So he didn't, like, tweet
+[00:25:19] the details. Yeah,
+[00:25:20] and he- He's just saying, like, he's
+[00:25:21] saying, like,
+[00:25:22] Cloudflare is upda-
+[00:25:23] they're, they're
+[00:25:24] accelerating their
+[00:25:25] development ti- the
+[00:25:26] roadmap and timelines,
+[00:25:27] just like Google and other tech
+[00:25:28] companies have. Well, he specifically
+[00:25:29] mentioned
+[00:25:30] ECSEA, ECC and
+[00:25:31] RSA could be broken. Yeah. Like,
+[00:25:32] specifically said that.
+[00:25:33] Well, I mean,
+[00:25:34] that- And if that's
+[00:25:35] classified, like-
+[00:25:36] That's-
+[00:25:37] Exactly. That would seem like,
+[00:25:38] you know... I don't know what the
+[00:25:39] penalty is, but. Okay. But
+[00:25:40] I mean, like,
+[00:25:41] it's still, we can't, we
+[00:25:42] can't ass- like, he,
+[00:25:43] maybe he was,
+[00:25:44] like, being- Acting out of
+[00:25:45] turn. Yeah,
+[00:25:46] acting out of turn.
+[00:25:47] Flippant. I, who knows?
+[00:25:48] I mean, he deleted some of
+[00:25:49] the tweets too, right? Yeah,
+[00:25:50] fair. Maybe he got a
+[00:25:51] slap on the wrist.
+[00:25:52] Um- Well, when we talk
+[00:25:53] about the- Maybe, maybe, maybe his,
+[00:25:54] maybe his lawyers told him
+[00:25:55] that there's,
+[00:25:56] uh- ... it, it was
+[00:25:57] illegal. Like, there's
+[00:25:58] commodity
+[00:25:59] laws. Yeah. You, there, like,
+[00:26:00] regulations and
+[00:26:01] laws where you can't,
+[00:26:02] um,
+[00:26:03] provide fraudulent
+[00:26:04] information against
+[00:26:05] commodities, and by
+[00:26:06] certain,
+[00:26:07] uh,
+[00:26:08] bodies in Washington
+[00:26:09] DC, that- Bitcoin's
+[00:26:10] considered a commodity. Commodity,
+[00:26:11] right. Right? Yeah.
+[00:26:12] So anyway,
+[00:26:13] um- But when we talk
+[00:26:14] about 384
+[00:26:15] versus
+[00:26:16] 256, is it
+[00:26:17] just different in
+[00:26:18] number of
+[00:26:19] bits, or is it actually different
+[00:26:20] in structure or
+[00:26:21] character that it's, like,
+[00:26:22] more
+[00:26:23] defensible against some of
+[00:26:24] these potential
+[00:26:25] attacks?
+[00:26:27] Um, well, we're
+[00:26:28] gonna go
+[00:26:29] beyond my depth of
+[00:26:30] understanding cryptography, but
+[00:26:31] I
+[00:26:32] believe the
+[00:26:33] high level is that it's
+[00:26:34] just number
+[00:26:35] of bits. Um-
+[00:26:36] Just more bits. Ev- every,
+[00:26:37] every cur- e-
+[00:26:38] every- Every curve is different ... every
+[00:26:39] curve is different, though that's where I'm,
+[00:26:40] I'm not an
+[00:26:41] expert. Like, for
+[00:26:42] example, we'll,
+[00:26:43] we'll be talking about
+[00:26:45] P521 in a bit,
+[00:26:46] and
+[00:26:47] n-
+[00:26:48] notice that that's,
+[00:26:49] that that's a,
+[00:26:50] a peculiar number. It's not
+[00:26:51] a power of two,
+[00:26:52] right?
+[00:26:53] 128, 256,
+[00:26:55] 512. Mm-hmm. Even
+[00:26:56] 384 is, like,
+[00:26:57] a, like a
+[00:26:58] pattern, but
+[00:26:59] 521- Yeah ... seems very
+[00:27:00] odd.
+[00:27:01] Um,
+[00:27:02] and it has to
+[00:27:03] do with, you know,
+[00:27:04] some kind of prime
+[00:27:05] number. Like, it, it
+[00:27:06] gets into the weeds of-
+[00:27:07] Hmm ... math why
+[00:27:08] it's not
+[00:27:09] P512, it's...
+[00:27:10] The,
+[00:27:11] the key size is
+[00:27:12] 521, that's
+[00:27:13] not 512.
+[00:27:14] Um- Mm-hmm ...
+[00:27:15] so
+[00:27:16] if you're
+[00:27:17] a total
+[00:27:18] layman and think it should just
+[00:27:19] be 512, well, it's
+[00:27:20] not, and there's a bunch of
+[00:27:21] reasons why.
+[00:27:22] So I don't wanna,
+[00:27:23] like,
+[00:27:24] mislead people
+[00:27:25] 'cause I don't know
+[00:27:26] of, you know, is
+[00:27:27] 384 simply just a
+[00:27:28] bigger key size? Are there
+[00:27:29] other characteristics of the
+[00:27:30] curve and
+[00:27:31] security stuff? I, I don't
+[00:27:32] really know, but I, I
+[00:27:33] mean, it
+[00:27:34] certainly is
+[00:27:35] the larger key
+[00:27:36] size is harder
+[00:27:37] to brute force
+[00:27:38] attack. Yeah. And
+[00:27:39] I mean- Mm-hmm ... it's been a long
+[00:27:40] time since I've gone deep on
+[00:27:41] ECC. I do
+[00:27:42] think, like you said, every
+[00:27:43] curve is different, so
+[00:27:44] there probably are different
+[00:27:45] assumptions in there. I don't know
+[00:27:46] specifically what they are.
+[00:27:47] However, I
+[00:27:48] think the broader point
+[00:27:49] is any elliptic
+[00:27:50] curve potentially has
+[00:27:51] structure, and I'm sure we'll
+[00:27:52] talk more about this, whereas
+[00:27:53] hashes don't have structure. So
+[00:27:54] I, I think
+[00:27:55] increasingly my mental
+[00:27:56] model is maybe
+[00:27:57] a
+[00:27:58] larger curve buys
+[00:27:59] you time,
+[00:28:00] but if it has
+[00:28:01] structure,
+[00:28:02] that seems,
+[00:28:03] in the long run, pretty
+[00:28:04] dangerous to me.
+[00:28:05] Yeah, I, I mean,
+[00:28:06] let's, uh, double-click
+[00:28:07] on that really quick.
+[00:28:08] Um, we, we
+[00:28:09] simply don't know. It, it
+[00:28:10] could be the
+[00:28:11] case that,
+[00:28:12] um,
+[00:28:13] P384
+[00:28:14] or
+[00:28:15] P521
+[00:28:16] will be
+[00:28:17] proven,
+[00:28:19] uh, to be
+[00:28:20] s-
+[00:28:21] secure forever
+[00:28:23] By AI.
+[00:28:24] Mm-hmm. In the next year
+[00:28:25] or in five years, that
+[00:28:26] is possible. Yeah, it's
+[00:28:27] possible. Right? And
+[00:28:28] then, and, and
+[00:28:29] simultaneously
+[00:28:30] proven that
+[00:28:31] 256 bit
+[00:28:32] is vulnerable. Mm-hmm.
+[00:28:33] That is a possible
+[00:28:34] outcome, in which
+[00:28:35] case, uh,
+[00:28:36] upgrading
+[00:28:37] to, say,
+[00:28:38] P521
+[00:28:39] would be
+[00:28:40] future proof.
+[00:28:41] That is a possible outcome.
+[00:28:42] Or of course it could be the
+[00:28:43] case that not
+[00:28:44] only 256
+[00:28:45] bit, maybe
+[00:28:46] today it's
+[00:28:47] weakened,
+[00:28:48] 521 is
+[00:28:49] fine, but then
+[00:28:50] there's a
+[00:28:51] overall ECC
+[00:28:52] break. Right. Like,
+[00:28:53] the disclate-
+[00:28:54] discrete log problem
+[00:28:55] being
+[00:28:56] hard that we've assumed
+[00:28:57] all this time is
+[00:28:58] not true, it's m-
+[00:28:59] and now it's
+[00:29:00] proven, and there's
+[00:29:01] a algorithm
+[00:29:02] for
+[00:29:03] completely obliterating it.
+[00:29:04] That's, that's
+[00:29:05] also possible.
+[00:29:06] So- Yeah. I mean, it, it just
+[00:29:07] feels- We, like, we just
+[00:29:08] simply don't know, so I
+[00:29:09] think we need to be
+[00:29:10] thoughtful about these
+[00:29:11] different outcomes- Yeah
+[00:29:12] and how do we,
+[00:29:13] we all want
+[00:29:14] Bitcoin to be
+[00:29:15] long-term
+[00:29:16] safe and secure and a
+[00:29:17] strong foundation,
+[00:29:18] so how do we achieve that?
+[00:29:19] Yeah. A- and I mean, to be
+[00:29:20] clear, I mean, we
+[00:29:21] don't know, but it just, it
+[00:29:22] does seem intuitively
+[00:29:23] to me that there's
+[00:29:24] more
+[00:29:25] difference in a
+[00:29:26] structure of a
+[00:29:27] curve, like, a curve has
+[00:29:28] structure versus it doesn't
+[00:29:29] have structure. So
+[00:29:30] increasingly, that's where my
+[00:29:31] thinking has gone.
+[00:29:32] Um,
+[00:29:34] so I, I
+[00:29:35] also, an- another,
+[00:29:36] another really important
+[00:29:37] point I think to help
+[00:29:38] persuade people
+[00:29:39] that, hey,
+[00:29:40] we need
+[00:29:41] to-
+[00:29:42] act
+[00:29:43] and upgrade Bitcoin
+[00:29:44] is that,
+[00:29:45] okay, we have all
+[00:29:46] this uncertain
+[00:29:47] information. None of
+[00:29:48] us can say with
+[00:29:49] certainty what's the
+[00:29:50] probability of
+[00:29:51] the current
+[00:29:52] curve
+[00:29:53] breaking.
+[00:29:54] Um, I
+[00:29:55] hold the view
+[00:29:56] that,
+[00:29:57] uh, you know... I,
+[00:29:58] I, I challenged someone
+[00:29:59] on, on Twitter,
+[00:30:00] like over the next
+[00:30:01] 25 years,
+[00:30:02] 25 years- Mm-hmm ...
+[00:30:03] what's the
+[00:30:04] probability of it
+[00:30:05] breaking? And the person said
+[00:30:06] 0%.
+[00:30:07] I think that's
+[00:30:08] absolute
+[00:30:09] nonsensical.
+[00:30:10] Right. Yeah. With the
+[00:30:11] information we
+[00:30:12] have, assigning a
+[00:30:13] 0% probability
+[00:30:14] over 25 years
+[00:30:15] is nonsensical. I
+[00:30:16] suspect most
+[00:30:17] people would
+[00:30:18] agree that's
+[00:30:19] nonsensical. So then it gets
+[00:30:20] into debate. Well, okay,
+[00:30:21] what's your probability
+[00:30:22] over, you know,
+[00:30:23] three months, over
+[00:30:24] one year, over
+[00:30:25] five years, over 10
+[00:30:26] years? And we're,
+[00:30:27] we're gonna get all kinds of
+[00:30:28] smart people
+[00:30:29] who are thoughtful and care
+[00:30:30] about Bitcoin giving
+[00:30:31] different answers there.
+[00:30:32] But I
+[00:30:33] think,
+[00:30:34] you know, as-
+[00:30:35] assigning a probability
+[00:30:36] in the,
+[00:30:37] um,
+[00:30:38] you know,
+[00:30:39] low single digit
+[00:30:40] percentage over the next
+[00:30:41] year seems
+[00:30:42] completely
+[00:30:43] conservative and
+[00:30:44] reasonable. And then
+[00:30:45] if you extend that out
+[00:30:46] to like three, four,
+[00:30:47] five years, it
+[00:30:48] being like
+[00:30:49] low double digit
+[00:30:50] percentage,
+[00:30:51] 10, 20%. Mm-hmm. Yeah. And
+[00:30:52] then over 10
+[00:30:53] years it being
+[00:30:54] higher, I think
+[00:30:55] that's,
+[00:30:56] I think that's c- a
+[00:30:57] conservative view. I
+[00:30:58] agree. And if you hold
+[00:30:59] that view,
+[00:31:00] how
+[00:31:01] can we be
+[00:31:02] content
+[00:31:03] with the Bitcoin
+[00:31:04] design we have today
+[00:31:05] and the cryptography, the
+[00:31:06] underpinnings, if you
+[00:31:07] hold, if you hold those,
+[00:31:08] what I would call
+[00:31:09] conservative
+[00:31:10] probabilities?
+[00:31:11] Yeah. So
+[00:31:12] that
+[00:31:13] means we should
+[00:31:14] act. And
+[00:31:15] even if you
+[00:31:16] think, eh, it's
+[00:31:17] more like five
+[00:31:18] plus years away,
+[00:31:19] it's gonna take
+[00:31:20] time to migrate.
+[00:31:21] And we'll, we're
+[00:31:22] gonna... we'll walk through
+[00:31:23] the whole process
+[00:31:24] again, uh,
+[00:31:25] today in more
+[00:31:26] detail. But,
+[00:31:27] um-
+[00:31:28] It, you know,
+[00:31:29] depending on
+[00:31:30] how we
+[00:31:31] come together on a
+[00:31:32] solution,
+[00:31:33] activating it, getting
+[00:31:34] consensus, and then
+[00:31:35] actual products adapt-
+[00:31:36] adapting, and
+[00:31:37] then people moving
+[00:31:38] their coins,
+[00:31:39] that's gonna take
+[00:31:40] time.
+[00:31:41] So if we
+[00:31:42] don't act
+[00:31:43] now in this moment,
+[00:31:44] and we wait for
+[00:31:45] a few years, it might
+[00:31:46] be too late.
+[00:31:47] Plus,
+[00:31:48] there ... I think
+[00:31:49] there's a, a
+[00:31:50] non-zero probability
+[00:31:51] in the next year
+[00:31:52] that shit
+[00:31:53] could hit the fan. A- and
+[00:31:54] I, I, I would say it's
+[00:31:55] probably a lot higher
+[00:31:56] than non-zero. It- And
+[00:31:57] again, one thing that I,
+[00:31:58] I would almost
+[00:31:59] like for anyone in this
+[00:32:00] sort of debate... And
+[00:32:01] I wanna be clear,
+[00:32:02] because I think there's many things we're
+[00:32:03] gonna talk about. There's
+[00:32:04] the, the sort
+[00:32:05] of technical feasibility
+[00:32:06] of breaking
+[00:32:07] signatures,
+[00:32:08] um, what you wanna do about
+[00:32:09] that, and then there's also
+[00:32:10] just, like, how
+[00:32:11] do you sort of
+[00:32:12] marry that with
+[00:32:13] Bitcoin's free markets and
+[00:32:14] property rights? And I wanna be
+[00:32:15] clear, even though I'm
+[00:32:16] probably on this
+[00:32:17] podcast and
+[00:32:18] more generally in the world
+[00:32:19] much more on the, like,
+[00:32:20] no, like, it's gonna
+[00:32:21] happen way faster than
+[00:32:22] people can even imagine
+[00:32:23] right now, I
+[00:32:24] also
+[00:32:25] fundamentally believe,
+[00:32:26] you know, and we'll get into
+[00:32:27] this, but, like, very
+[00:32:28] deeply, and the
+[00:32:29] whole point of
+[00:32:30] Bitcoin is still property
+[00:32:31] rights. And so
+[00:32:32] I very much would
+[00:32:33] advocate for
+[00:32:34] someone who
+[00:32:35] has the exact opposite of
+[00:32:36] my view to be able
+[00:32:37] to, you
+[00:32:38] know, even
+[00:32:39] if... To,
+[00:32:40] to, to be able to be
+[00:32:41] wrong in my worldview. Like,
+[00:32:42] I would, I would say that's
+[00:32:43] 100% their right,
+[00:32:44] and I'm sure we'll talk more about
+[00:32:45] that, and that's very...
+[00:32:46] That's more important to
+[00:32:47] Bitcoin to me than the technicals.
+[00:32:48] But I do think,
+[00:32:49] again, like anyone in
+[00:32:50] this debate, I almost
+[00:32:51] just wish there
+[00:32:52] was, like, a little
+[00:32:53] column you could add to
+[00:32:54] all of your opinions
+[00:32:55] that's like, you
+[00:32:56] know-
+[00:32:57] What is your
+[00:32:58] view on what
+[00:32:59] recursive self-improvement looks
+[00:33:00] like in 12 months?
+[00:33:01] Because again, if
+[00:33:02] you're s- if you're bearish on that,
+[00:33:03] then that's fine, we can put you
+[00:33:04] in a different bucket.
+[00:33:05] But I would be curious
+[00:33:06] to see someone on that
+[00:33:07] conservative
+[00:33:08] timeline who is
+[00:33:09] also,
+[00:33:10] let's say,
+[00:33:11] moderately to
+[00:33:12] extremely bullish on
+[00:33:13] RSI.
+[00:33:14] I doubt that person
+[00:33:15] exists, but if they do, I'd be
+[00:33:16] very curious to hear from them.
+[00:33:17] So
+[00:33:18] okay, I think we've
+[00:33:19] set up, uh,
+[00:33:20] why at least we
+[00:33:21] believe and, and,
+[00:33:22] and I,
+[00:33:23] uh, you know,
+[00:33:24] that we, we do
+[00:33:25] need to act.
+[00:33:26] Uh, one more thing I'll
+[00:33:27] say,
+[00:33:28] may- maybe many of us
+[00:33:29] listening,
+[00:33:30] we are on
+[00:33:31] X
+[00:33:32] social media, and we
+[00:33:33] see the banter- Or
+[00:33:34] not ... there.
+[00:33:35] Or not. But- ...
+[00:33:36] I, I think
+[00:33:37] one, one
+[00:33:38] caution I have, I mean, that's a,
+[00:33:39] um... I mean,
+[00:33:40] I'm on X, I read
+[00:33:41] X. I think
+[00:33:42] it's a good
+[00:33:43] input.
+[00:33:44] Um, yeah, you can
+[00:33:45] get sucked in, and it can be
+[00:33:46] bad for your life.
+[00:33:47] Uh, but it, but it can
+[00:33:48] be a very good
+[00:33:49] data point and
+[00:33:50] input, but people
+[00:33:51] shouldn't... That shouldn't
+[00:33:52] be your only input.
+[00:33:53] That does not
+[00:33:54] represent all of
+[00:33:55] Bitcoin.
+[00:33:56] Um, there's
+[00:33:57] many stakeholders in
+[00:33:58] Bitcoin.
+[00:33:59] There's, you
+[00:34:00] know, economic
+[00:34:01] nodes and
+[00:34:02] big companies and
+[00:34:03] medium-sized companies
+[00:34:04] running economic nodes.
+[00:34:05] There's miners.
+[00:34:06] There's
+[00:34:07] investors,
+[00:34:08] large and small.
+[00:34:09] Um,
+[00:34:10] and
+[00:34:11] a lot
+[00:34:12] of those people
+[00:34:13] are not
+[00:34:14] on Twitter
+[00:34:15] or X
+[00:34:16] constantly,
+[00:34:17] uh, or maybe they're- The, the
+[00:34:18] majority or, or maybe
+[00:34:19] the majority probably are not on
+[00:34:20] X. And then actually,
+[00:34:21] they might be on X
+[00:34:22] lurking, but they aren't
+[00:34:23] engaging 'cause they
+[00:34:24] just simply don't wanna
+[00:34:25] get, you know,
+[00:34:26] r- riled up
+[00:34:27] and worked up- Yeah ... in these
+[00:34:28] debates. So it's a s-
+[00:34:29] small segment of
+[00:34:30] people doing that.
+[00:34:31] So just bear
+[00:34:32] in mind there's a lot of different
+[00:34:33] views. So one thing I
+[00:34:34] try to do
+[00:34:35] is
+[00:34:36] privately reach out to
+[00:34:37] people in
+[00:34:38] all kinds of different
+[00:34:39] walks of life and
+[00:34:40] different types of
+[00:34:41] stakeholders and,
+[00:34:42] um,
+[00:34:43] perspectives on
+[00:34:44] why they're into Bitcoin. All the miners.
+[00:34:46] All the,
+[00:34:47] all the miners.
+[00:34:48] Um, but you know, yeah,
+[00:34:49] yeah, uh,
+[00:34:50] ranging from people I haven't
+[00:34:51] heard from for
+[00:34:52] eight years, and I have no
+[00:34:53] idea how much Bitcoin they
+[00:34:54] hold, but probably, you
+[00:34:55] know, a
+[00:34:56] nice amount but nothing
+[00:34:57] crazy, to
+[00:34:58] whales,
+[00:34:59] to
+[00:35:00] Coinbase, to Block,
+[00:35:01] to, you know, to
+[00:35:02] River,
+[00:35:03] um, et cetera.
+[00:35:04] And of course,
+[00:35:05] the rabid
+[00:35:06] Bitcoin
+[00:35:07] community, uh, that
+[00:35:08] I'm a part of, and I,
+[00:35:09] I listen to. So I mean,
+[00:35:10] getting all these
+[00:35:11] perspectives is valuable
+[00:35:12] and,
+[00:35:13] um,
+[00:35:14] uh, and,
+[00:35:15] and, and again,
+[00:35:16] don't over
+[00:35:17] skew
+[00:35:18] where people's heads are
+[00:35:19] at just based on
+[00:35:20] X. Right.
+[00:35:21] So having said
+[00:35:22] all of that- Always a good
+[00:35:23] reminder. Okay, let's,
+[00:35:24] um, so let's
+[00:35:25] say that, uh,
+[00:35:26] okay, people are
+[00:35:27] convinced we
+[00:35:28] need to act. What are the
+[00:35:29] different approaches we
+[00:35:30] can take?
+[00:35:31] I've read through,
+[00:35:32] uh, you know, I've, I've...
+[00:35:33] There's been, there's a,
+[00:35:34] a small
+[00:35:35] set of protocol
+[00:35:36] developers that
+[00:35:37] announced
+[00:35:38] a design
+[00:35:39] on Monday.
+[00:35:40] They've
+[00:35:41] iterated on that
+[00:35:42] design throughout the week
+[00:35:43] based on feedback.
+[00:35:44] We're definitely gonna show
+[00:35:45] that design and speak
+[00:35:46] to its details.
+[00:35:47] Um-
+[00:35:48] That's
+[00:35:49] one approach. But
+[00:35:50] then based on the
+[00:35:51] feedback, I saw a
+[00:35:52] couple other
+[00:35:53] approaches
+[00:35:54] that, um, that
+[00:35:55] could be taken. So I
+[00:35:56] thought I'd just highlight the
+[00:35:57] three approaches- Cool ... I've
+[00:35:58] observed,
+[00:35:59] because I think it's important to
+[00:36:00] start there. Because before
+[00:36:01] you get into the,
+[00:36:02] the nitty-gritty of the
+[00:36:03] details,
+[00:36:04] um, if you don't know what
+[00:36:05] the requirements are- Yeah
+[00:36:06] like, what's our go-
+[00:36:07] or what's our goal? If
+[00:36:08] you don't know the goal,
+[00:36:09] then we- Yeah ... might
+[00:36:10] be
+[00:36:11] arguing over a design- Totally ...
+[00:36:12] and it's like, "Oh, you have
+[00:36:13] different goals than I have," right? Exactly.
+[00:36:14] Yep. Mm-hmm. So what are the, what,
+[00:36:15] what are the three approaches that
+[00:36:16] I, I see?
+[00:36:17] One
+[00:36:18] is what I describe as
+[00:36:19] a
+[00:36:20] comprehensive,
+[00:36:22] opinionated,
+[00:36:23] long-term
+[00:36:24] solution. Mm-hmm. And
+[00:36:25] the, and that is
+[00:36:26] consistent with
+[00:36:27] what this, uh,
+[00:36:28] set of protocol
+[00:36:29] developers proposed
+[00:36:30] in their design on
+[00:36:31] Monday. That's the goal,
+[00:36:32] this is the goal they're
+[00:36:33] trying to achieve.
+[00:36:34] Um,
+[00:36:36] and again, we're gonna
+[00:36:37] go into the details,
+[00:36:38] but at a super high
+[00:36:39] level, it's
+[00:36:40] comprehensive
+[00:36:41] in that it's trying to
+[00:36:42] not only
+[00:36:43] address
+[00:36:45] possible
+[00:36:46] near-term threats,
+[00:36:47] but also
+[00:36:48] medium-term and
+[00:36:49] long-term.
+[00:36:50] Uh,
+[00:36:51] obviously we don't know what we
+[00:36:52] don't know, but n-
+[00:36:53] taking into account
+[00:36:54] everything we know
+[00:36:55] or could plausibly
+[00:36:56] expect to
+[00:36:57] happen, this
+[00:36:58] solution aims
+[00:36:59] to work
+[00:37:00] long-term
+[00:37:01] and give assurances
+[00:37:02] to people, if
+[00:37:03] you store your Bitcoin
+[00:37:04] in this
+[00:37:05] address type, this
+[00:37:06] output type,
+[00:37:07] you, you're good to
+[00:37:08] go, like,
+[00:37:09] moving forward.
+[00:37:11] Um, so that's- Mm ...
+[00:37:12] that's one
+[00:37:13] approach. Uh, a
+[00:37:14] second approach,
+[00:37:15] and some of the feedback
+[00:37:16] on, on the first
+[00:37:17] approach, is that,
+[00:37:18] uh, developers
+[00:37:19] in particular
+[00:37:20] want,
+[00:37:21] uh, the,
+[00:37:22] the, uh, they want
+[00:37:23] the
+[00:37:24] ingredients so that they can come
+[00:37:25] up with their own
+[00:37:26] recipes. Mm. Because I, I
+[00:37:27] mentioned the first
+[00:37:28] solution, the first approach
+[00:37:29] is
+[00:37:30] opinionated. It's
+[00:37:31] like, it's like a
+[00:37:32] specific recipe, and
+[00:37:33] again, we're gonna go through it.
+[00:37:34] Um, so
+[00:37:35] the second
+[00:37:36] approach is, like,
+[00:37:37] let's,
+[00:37:38] maybe that recipe's
+[00:37:39] wrong. Yeah.
+[00:37:40] Or maybe it's
+[00:37:41] right for
+[00:37:42] some users of
+[00:37:43] Bitcoin, but it's
+[00:37:44] not right for
+[00:37:45] other users of
+[00:37:46] Bitcoin.
+[00:37:47] So there's a lot of
+[00:37:48] wallet developers, and then
+[00:37:49] some of the strongest
+[00:37:50] feedback so
+[00:37:51] far that's
+[00:37:52] been critical or
+[00:37:53] negative or, you know,
+[00:37:54] wanting something different
+[00:37:55] has been from
+[00:37:56] wallet developers
+[00:37:57] or hardcore
+[00:37:58] users who are
+[00:37:59] like, "I want it
+[00:38:00] my way," or, "I, I want
+[00:38:02] flexibility so that I get it
+[00:38:03] my way."
+[00:38:04] Um, so that would be the
+[00:38:05] second approach. Mm-hmm.
+[00:38:06] Uh, to
+[00:38:07] provide,
+[00:38:08] you know, op codes
+[00:38:09] or whatever the,
+[00:38:10] the lower level
+[00:38:11] ingredients are so
+[00:38:12] that you as a wallet
+[00:38:13] developer can create your
+[00:38:14] own concoction, your
+[00:38:15] own recipe. The
+[00:38:16] third
+[00:38:17] approach
+[00:38:18] is, um,
+[00:38:19] similar to the first one,
+[00:38:20] um, but
+[00:38:21] it's staged.
+[00:38:22] So it takes
+[00:38:23] the, the view of, like,
+[00:38:25] doing a comprehensive
+[00:38:26] long-term solution
+[00:38:28] results in a
+[00:38:29] more
+[00:38:30] sophisticated, complex
+[00:38:31] design,
+[00:38:32] um, which might
+[00:38:33] take longer
+[00:38:34] to
+[00:38:35] develop,
+[00:38:36] have confidence
+[00:38:37] in, and
+[00:38:38] perhaps get
+[00:38:39] consensus. So, hey,
+[00:38:40] let's just do the
+[00:38:41] most simple,
+[00:38:42] basic
+[00:38:43] change that's needed
+[00:38:44] today for
+[00:38:45] i- in case there's,
+[00:38:46] like, an oh shit
+[00:38:47] moment in
+[00:38:48] 2027- Yeah, good ... or, or
+[00:38:49] near term. Yeah,
+[00:38:50] good. And then a
+[00:38:51] second
+[00:38:52] phase
+[00:38:53] if and when
+[00:38:54] needed,
+[00:38:55] if other things
+[00:38:56] start breaking down and we
+[00:38:57] learn new, new
+[00:38:58] information. And
+[00:38:59] then so that
+[00:39:00] multi-stage, that would be
+[00:39:01] two, two
+[00:39:02] or more
+[00:39:03] migrations of
+[00:39:04] everyone's
+[00:39:05] coins.
+[00:39:06] Um, so that's
+[00:39:07] the third approach.
+[00:39:08] So I, I think,
+[00:39:09] I think that's,
+[00:39:10] like, the three
+[00:39:12] legitimate or
+[00:39:13] approaches
+[00:39:14] that I've heard that,
+[00:39:15] that could,
+[00:39:16] that have some substance.
+[00:39:17] The, the, the third
+[00:39:18] one I haven't
+[00:39:19] heard that
+[00:39:20] much support
+[00:39:21] for. Um,
+[00:39:22] whereas,
+[00:39:23] uh,
+[00:39:24] the, the first two I've
+[00:39:25] heard more, more
+[00:39:26] support. The second one, the,
+[00:39:27] you know, giving
+[00:39:28] wallet developers more
+[00:39:29] flexibility,
+[00:39:30] that's where if you go
+[00:39:31] read Twitter, the Delving
+[00:39:32] post, or if you,
+[00:39:33] you know, pro-
+[00:39:34] you know, prominent people
+[00:39:35] in, in the, and
+[00:39:36] respected people in the
+[00:39:37] community, you'll
+[00:39:38] definitely hear that from them.
+[00:39:39] Mm-hmm. And then
+[00:39:40] the first approach,
+[00:39:41] obviously it's
+[00:39:42] what, uh, at least
+[00:39:43] so far
+[00:39:44] the core set
+[00:39:45] of protocol developers who
+[00:39:46] came up with the
+[00:39:47] design, it's what they think is
+[00:39:48] best.
+[00:39:49] Um, through
+[00:39:50] my back channeling
+[00:39:51] to,
+[00:39:52] um,
+[00:39:53] like,
+[00:39:54] you know,
+[00:39:55] institutions,
+[00:39:56] to
+[00:39:57] investors, to a lot
+[00:39:58] of other stakeholder
+[00:39:59] groups,
+[00:40:00] um, even
+[00:40:01] some users, they
+[00:40:02] like, they like
+[00:40:03] approach one.
+[00:40:04] They, they
+[00:40:05] like the
+[00:40:06] long-term
+[00:40:07] assurances provided by
+[00:40:08] that.
+[00:40:09] Um, so
+[00:40:10] that's sort
+[00:40:11] of- When, when figuring out
+[00:40:12] one versus
+[00:40:13] three, I think an
+[00:40:14] important part, if you were
+[00:40:15] presenting them to me
+[00:40:16] raw like that, an
+[00:40:17] important part would be what do we
+[00:40:18] expect is the
+[00:40:19] timeframe to get-
+[00:40:20] Yeah, I was gonna say the
+[00:40:21] same thing one done
+[00:40:22] versus three? Like, if,
+[00:40:23] if it's gonna take
+[00:40:24] three years to get
+[00:40:25] number one, then
+[00:40:26] maybe, like, a
+[00:40:27] stop gap. Like, I'd
+[00:40:28] be more in support of,
+[00:40:29] of direction three,
+[00:40:30] but if it's actually we can
+[00:40:31] do this all within
+[00:40:32] six months,
+[00:40:33] you know, number one
+[00:40:34] sounds more attractive.
+[00:40:35] So,
+[00:40:36] um, uh,
+[00:40:37] we'll,
+[00:40:38] we'll go into the
+[00:40:39] details maybe later
+[00:40:40] on- Okay but my quick
+[00:40:41] response to that,
+[00:40:42] this is,
+[00:40:43] this is
+[00:40:44] my, my
+[00:40:45] opinion, um,
+[00:40:46] I... Well, I think there's a
+[00:40:47] lot more details that are
+[00:40:48] needed before
+[00:40:49] we'd really know, so
+[00:40:50] take this- Mm-hmm ... with a grain of salt.
+[00:40:51] But I actually
+[00:40:52] think,
+[00:40:53] um, I... First
+[00:40:54] of all, I think one,
+[00:40:55] uh, can be
+[00:40:56] done ex-
+[00:40:57] like,
+[00:40:58] expeditiously.
+[00:40:59] Um, not
+[00:41:00] three years,
+[00:41:01] but
+[00:41:02] 2027.
+[00:41:03] Um,
+[00:41:04] and I
+[00:41:05] think the
+[00:41:06] others, I
+[00:41:07] definitely have heard
+[00:41:08] from advocates
+[00:41:09] of two and three
+[00:41:10] saying it will be
+[00:41:11] faster.
+[00:41:12] I'm not so sure.
+[00:41:13] Um, and maybe I'll...
+[00:41:14] When we, when we
+[00:41:15] talk about consensus,
+[00:41:16] we'll get
+[00:41:17] into why I
+[00:41:18] hold the opinion that
+[00:41:19] two and three might
+[00:41:20] not actually be faster. A- and
+[00:41:21] I think, you know, again,
+[00:41:22] as an addendum,
+[00:41:23] uh, perhaps
+[00:41:24] a clarification what I was
+[00:41:25] saying earlier,
+[00:41:26] which is what DK is
+[00:41:27] getting at, I think almost,
+[00:41:28] like, when people
+[00:41:29] are
+[00:41:30] stating their
+[00:41:31] opinions about where things
+[00:41:32] they should go, I think it would be
+[00:41:33] valuable for them to
+[00:41:34] say, "This is the
+[00:41:35] date by which
+[00:41:36] I, in my mental model
+[00:41:37] of the world,
+[00:41:38] think the option to
+[00:41:39] move needs to begin,
+[00:41:40] and the move should be
+[00:41:41] ideally completed." Yeah.
+[00:41:42] Because-
+[00:41:43] Yeah. So- ... to, to be clear
+[00:41:44] to me, like, when you were saying
+[00:41:45] like, "Oh, like, there's some people
+[00:41:46] think maybe there's a
+[00:41:47] break in 2027," it's like,
+[00:41:48] dude, if
+[00:41:49] Google is moving by
+[00:41:50] March-
+[00:41:51] Yeah ... and we're not
+[00:41:52] along with Google's
+[00:41:53] timeframe, like, that's a
+[00:41:54] problem in my mind, very
+[00:41:55] clearly. So,
+[00:41:56] um, Alex, can
+[00:41:57] we bring up that
+[00:41:58] diagram now, please?
+[00:41:59] Um, what, what we're
+[00:42:00] gonna show here...
+[00:42:01] Oh, great.
+[00:42:02] Our
+[00:42:03] producer is on
+[00:42:04] top of it.
+[00:42:05] Um-
+[00:42:07] So what we're looking
+[00:42:08] at here
+[00:42:09] is a
+[00:42:10] diagram that
+[00:42:11] summarizes
+[00:42:12] the,
+[00:42:13] uh, what I've
+[00:42:14] described as
+[00:42:15] approach one,
+[00:42:16] and it's the
+[00:42:17] proposal
+[00:42:18] by the set of 9 or
+[00:42:19] 10 developers who
+[00:42:20] raised their
+[00:42:21] hand, uh,
+[00:42:22] what, eight days
+[00:42:23] ago saying they're
+[00:42:24] gonna dedicate
+[00:42:25] and focus
+[00:42:26] all of their
+[00:42:27] time
+[00:42:28] from this point
+[00:42:29] forward
+[00:42:30] on coming up with a
+[00:42:31] solution.
+[00:42:32] Ag-
+[00:42:33] they
+[00:42:34] proposed a variant
+[00:42:35] of what you're
+[00:42:36] seeing, uh,
+[00:42:37] on Monday,
+[00:42:38] and then they
+[00:42:39] updated this to what it looks
+[00:42:40] like here on, I
+[00:42:41] think, Wednesday
+[00:42:42] based on
+[00:42:43] early community
+[00:42:44] feedback.
+[00:42:45] My understanding
+[00:42:46] is that they're,
+[00:42:47] you know, they're
+[00:42:48] continuing to
+[00:42:49] read all the feedback,
+[00:42:50] having a lot of
+[00:42:51] discussions,
+[00:42:52] may iterate
+[00:42:53] more. So,
+[00:42:54] uh,
+[00:42:55] I, I'd like to give a
+[00:42:56] quick shout-out
+[00:42:57] to those
+[00:42:58] developers. Number one,
+[00:42:59] raising their hand.
+[00:43:00] Two, they're working
+[00:43:01] 24/7
+[00:43:02] on this.
+[00:43:03] Uh, they're working very
+[00:43:04] hard.
+[00:43:05] Three,
+[00:43:06] they
+[00:43:07] very quickly came
+[00:43:08] out with a,
+[00:43:09] a
+[00:43:10] proposal that could be
+[00:43:11] discussed. Yep.
+[00:43:12] Mm-hmm. Um, 'cause a lot of people
+[00:43:13] tweet with an
+[00:43:14] opinion or whatever.
+[00:43:15] It's easy to tweet
+[00:43:16] an opinion. Yeah, it's hard to
+[00:43:17] do the work. It's har-
+[00:43:18] it's harder to come up with
+[00:43:19] the detail they
+[00:43:20] delivered in four
+[00:43:21] days- Yep. Yeah ... including the
+[00:43:22] weekend. Agreed. Agreed. And
+[00:43:23] then y- they're also
+[00:43:24] working on a BIP,
+[00:43:25] a complete
+[00:43:26] specification, which is
+[00:43:27] much more harder
+[00:43:28] than what they've even produced
+[00:43:29] so far.
+[00:43:30] But so
+[00:43:31] shout out to them
+[00:43:32] for doing that- Yeah ... 'cause it
+[00:43:33] gives all of us- Agreed. 100% ...
+[00:43:34] something to react
+[00:43:35] to. Totally. Even
+[00:43:36] if the first
+[00:43:37] proposal
+[00:43:38] isn't perfect or what we
+[00:43:39] wanna move forward with. And,
+[00:43:40] and also shout out to
+[00:43:41] them for
+[00:43:42] listening
+[00:43:43] and
+[00:43:44] being able to adjust. They've
+[00:43:45] already- Yeah ... adjusted it.
+[00:43:46] I'll point out to what they
+[00:43:47] adjusted, and we'll see if
+[00:43:48] they adjust more.
+[00:43:49] Um,
+[00:43:50] so thank you
+[00:43:51] to them.
+[00:43:52] Yes. And, uh- Big thanks.
+[00:43:53] Great. 100%. They, they also,
+[00:43:54] the last thing, they
+[00:43:55] face a lot of
+[00:43:56] vitriol, and people
+[00:43:57] saying they're
+[00:43:58] coerced, and they're
+[00:43:59] horrible, and no one should
+[00:44:00] listen to them.
+[00:44:01] Like, come on.
+[00:44:02] Um, let's
+[00:44:03] do- let's be better,
+[00:44:04] people. Let's provide,
+[00:44:05] let's be
+[00:44:06] respectful when we're
+[00:44:07] providing
+[00:44:08] feedback.
+[00:44:09] In any
+[00:44:10] case,
+[00:44:11] um,
+[00:44:12] okay, what is
+[00:44:13] all of this information
+[00:44:14] on this slide?
+[00:44:16] Um,
+[00:44:18] so if
+[00:44:19] you're not
+[00:44:20] familiar with
+[00:44:21] Taproot
+[00:44:22] or
+[00:44:23] Merkle trees in
+[00:44:24] general, let me
+[00:44:25] just try to... This
+[00:44:26] already ex- this
+[00:44:27] notion, this
+[00:44:28] architecture already
+[00:44:29] exists in Bitcoin
+[00:44:30] in the Taproot
+[00:44:31] change, which was done five or
+[00:44:32] six years ago.
+[00:44:33] In
+[00:44:34] layman's terms, it
+[00:44:35] simply just means
+[00:44:36] when, if you
+[00:44:37] use a construct
+[00:44:38] like this
+[00:44:39] for
+[00:44:40] receiving your Bitcoin,
+[00:44:41] you have
+[00:44:42] multiple
+[00:44:43] ways that you can spend your
+[00:44:44] Bitcoin.
+[00:44:45] Mult- different types
+[00:44:46] of scripts,
+[00:44:47] key
+[00:44:48] structures, uh, it
+[00:44:49] gives you
+[00:44:50] flexibility. And the nice
+[00:44:51] thing about the
+[00:44:52] tree is that when
+[00:44:53] you do go to
+[00:44:54] spend, you only
+[00:44:55] need to choose
+[00:44:56] one of the scripts
+[00:44:57] to spend. You
+[00:44:58] don't need to reveal
+[00:44:59] the others,
+[00:45:00] and that
+[00:45:01] both helps with
+[00:45:02] privacy, but
+[00:45:03] also it
+[00:45:04] reduces the size of
+[00:45:05] your transaction,
+[00:45:06] so it's
+[00:45:07] cheaper,
+[00:45:08] um, to, to
+[00:45:09] spend your Bitcoin.
+[00:45:10] So
+[00:45:11] that's the,
+[00:45:12] the,
+[00:45:13] the rationale
+[00:45:14] and explanation
+[00:45:15] for
+[00:45:16] a tree
+[00:45:17] structure. Now, what they've
+[00:45:18] proposed in this
+[00:45:19] new output type,
+[00:45:20] it would,
+[00:45:21] it would be a new
+[00:45:22] output type.
+[00:45:24] Um, and there's
+[00:45:25] a couple
+[00:45:26] types of
+[00:45:27] leaves
+[00:45:28] that you could
+[00:45:29] choose,
+[00:45:30] uh, when you,
+[00:45:31] y- you meaning a
+[00:45:32] wallet developer and then of
+[00:45:33] course, ultimately a
+[00:45:34] user, the way that their
+[00:45:35] Bitcoin is
+[00:45:36] secured. Let's
+[00:45:37] start with the,
+[00:45:38] let's start actually with
+[00:45:39] th- leaf version
+[00:45:40] B, which is on the right
+[00:45:41] side.
+[00:45:42] Um,
+[00:45:43] this
+[00:45:44] one,
+[00:45:45] the, the
+[00:45:46] rationale behind it
+[00:45:47] is it's
+[00:45:48] based on
+[00:45:49] ECC still.
+[00:45:50] Mm-hmm. Um,
+[00:45:51] why does it
+[00:45:52] exist as an option
+[00:45:53] in case there's
+[00:45:54] a quantum
+[00:45:55] computer or some- or
+[00:45:56] AI
+[00:45:57] breaks
+[00:45:58] ECC? Well,
+[00:45:59] because
+[00:46:00] it
+[00:46:01] remains
+[00:46:02] efficient to use.
+[00:46:03] It remai- it
+[00:46:04] keeps the nice
+[00:46:05] features we have in
+[00:46:06] cryptography and
+[00:46:07] Bitcoin. It
+[00:46:08] still is
+[00:46:09] performant,
+[00:46:10] um,
+[00:46:11] whereas
+[00:46:12] Shrinks, which we'll get
+[00:46:13] to, is
+[00:46:14] not. Mm-hmm.
+[00:46:15] There's real
+[00:46:16] drawbacks
+[00:46:17] to the
+[00:46:18] quantum proof
+[00:46:19] cryptography of Shrinks.
+[00:46:20] Mostly size
+[00:46:21] uh,
+[00:46:22] computation to
+[00:46:23] create signatures,
+[00:46:24] the s- the size
+[00:46:25] of the transaction and the
+[00:46:26] blockchain, uh,
+[00:46:27] impact, um,
+[00:46:28] and the, there's
+[00:46:29] no algebraic structure-
+[00:46:30] Yeah. Okay ... so you lose a lot of
+[00:46:31] features. Yeah. So there's
+[00:46:32] a lot of drawbacks.
+[00:46:33] Yeah. Right. So
+[00:46:34] because of that,
+[00:46:35] let's again
+[00:46:36] focus on Leaf Version
+[00:46:37] B, the,
+[00:46:38] the expectation,
+[00:46:39] a lot of
+[00:46:40] wallets,
+[00:46:41] particularly spending
+[00:46:42] wallets, hot
+[00:46:43] wallets, warm
+[00:46:44] wallets, meaning not
+[00:46:45] cold storage,
+[00:46:46] probably would
+[00:46:47] choose
+[00:46:48] Leaf Version
+[00:46:49] B to be
+[00:46:50] the way the Bitcoin
+[00:46:51] is spent
+[00:46:52] for as
+[00:46:53] long as
+[00:46:54] those two
+[00:46:55] ECC curves
+[00:46:56] are
+[00:46:57] viable. And I, I'll explain,
+[00:46:58] what is the
+[00:46:59] difference? So one
+[00:47:00] says you move to the new
+[00:47:01] 521 P-
+[00:47:02] 521 curve.
+[00:47:03] The other one said you, you
+[00:47:04] have to use both an
+[00:47:05] old
+[00:47:06] Secp256k1- Yeah ...
+[00:47:07] and
+[00:47:08] P521?
+[00:47:09] A- and. So
+[00:47:10] think of it as like a two
+[00:47:11] of two
+[00:47:12] multisig. Okay. So, you know,
+[00:47:13] what, so the,
+[00:47:14] the or part
+[00:47:15] there, 521
+[00:47:16] and,
+[00:47:17] uh, 256k1,
+[00:47:18] that was one of
+[00:47:19] the additions
+[00:47:20] that was added to this
+[00:47:21] proposal on Wednesday
+[00:47:22] based on community
+[00:47:23] feedback. Yeah. And it's
+[00:47:24] because there was
+[00:47:25] feedback saying,
+[00:47:26] "Hey,
+[00:47:27] for we,
+[00:47:28] as longtime Bitcoiners,
+[00:47:29] we
+[00:47:30] liked the k1
+[00:47:31] curve not coming
+[00:47:32] from NIST." Yes. Agreed.
+[00:47:33] Satoshi
+[00:47:34] clearly choose, chose that
+[00:47:35] curve for a reason,
+[00:47:36] 'cause it was an, kind of an
+[00:47:37] oddball
+[00:47:38] choice. Mm-hmm. We
+[00:47:39] don't know why.
+[00:47:40] Probably
+[00:47:41] Satoshi chose
+[00:47:42] it, uh, 'cause
+[00:47:43] he didn't trust- He doesn't
+[00:47:44] trust in it the, the, the
+[00:47:45] NIST curves,
+[00:47:46] because at the time, the
+[00:47:47] NIST curves were
+[00:47:48] con- the concern was
+[00:47:49] they could be
+[00:47:50] backdoored, 'cause no one
+[00:47:51] knew the origin
+[00:47:52] of- ...
+[00:47:53] the, uh,
+[00:47:54] parameters. But OpenAI
+[00:47:55] just proved
+[00:47:56] the origin of the
+[00:47:57] parameters- And how? ... a couple months
+[00:47:58] ago I
+[00:47:59] think it was O-
+[00:48:00] I think it was OpenAI,
+[00:48:01] but we'll check. Yeah.
+[00:48:02] It doesn't really, it doesn't
+[00:48:03] really matter. A Frontier
+[00:48:04] lab proved them
+[00:48:05] a couple months ago.
+[00:48:06] Um,
+[00:48:07] uh,
+[00:48:08] I did a little bit of
+[00:48:09] AI sleuthing
+[00:48:10] myself to, 'cause I,
+[00:48:11] I, I,
+[00:48:12] count me in the camp
+[00:48:13] of me, I
+[00:48:14] liked K1 for that
+[00:48:15] reason. Yeah, me too.
+[00:48:16] I, I
+[00:48:17] honestly had never heard of
+[00:48:18] P521 until
+[00:48:19] Monday. Mm-hmm.
+[00:48:20] Um,
+[00:48:21] uh, or maybe last
+[00:48:22] week when the
+[00:48:23] NSA, you know, announcement.
+[00:48:24] Um, but I
+[00:48:25] did a little bit of AI
+[00:48:26] sleuthing and
+[00:48:27] research because
+[00:48:28] I, I don't
+[00:48:29] wanna be
+[00:48:30] backdoored by the NSA
+[00:48:31] either.
+[00:48:32] Um,
+[00:48:33] and
+[00:48:34] I didn't vet this
+[00:48:35] with
+[00:48:36] anyone who actually
+[00:48:37] knows what they're doing with
+[00:48:38] cryptography- ... but
+[00:48:39] it, it did seem
+[00:48:40] like
+[00:48:41] most of the backdoor
+[00:48:42] potential of
+[00:48:43] P521 has
+[00:48:44] been closed, meaning
+[00:48:45] it's because of the
+[00:48:46] proofs that were put out a
+[00:48:47] couple months
+[00:48:48] ago- Okay by the
+[00:48:49] Frontier labs.
+[00:48:50] But there did seem to
+[00:48:51] be, the AI
+[00:48:52] discussion I had
+[00:48:53] seems that
+[00:48:54] there's still
+[00:48:55] some small
+[00:48:56] window,
+[00:48:57] um,
+[00:48:58] that seems
+[00:48:59] very remote. Do,
+[00:49:00] do we know,
+[00:49:01] are there
+[00:49:02] similar
+[00:49:03] curves to
+[00:49:04] P521 or
+[00:49:05] larger curves
+[00:49:06] that are
+[00:49:07] not NIST
+[00:49:08] certified? There,
+[00:49:09] there are not, is my
+[00:49:10] understanding. The
+[00:49:11] K1,
+[00:49:12] the 256
+[00:49:13] bit is the largest
+[00:49:14] defined.
+[00:49:15] So to
+[00:49:16] define a
+[00:49:17] non-NIST curve that's
+[00:49:18] greater than 256
+[00:49:19] bits, I think
+[00:49:20] it would have to be developed.
+[00:49:21] So that- And it's not, it's
+[00:49:22] not like,
+[00:49:23] I mean, we
+[00:49:24] have people in the Bitcoin
+[00:49:25] community who could do that
+[00:49:26] work, but it's the kind of thing that
+[00:49:27] would historically
+[00:49:28] take years
+[00:49:29] to do. Well, this,
+[00:49:30] th- this sounds to me like a
+[00:49:31] great project for our
+[00:49:32] proposal last week- And, and- which
+[00:49:33] is AI do it ...
+[00:49:34] AI could do it too,
+[00:49:35] but, like, I
+[00:49:36] am highly
+[00:49:37] skeptical, even
+[00:49:38] if we apply AI
+[00:49:39] to it, that we're
+[00:49:40] going to get a
+[00:49:41] result which we
+[00:49:42] have confidence
+[00:49:43] in
+[00:49:44] by March.
+[00:49:45] So I- Like, right. So,
+[00:49:46] so I think that's
+[00:49:47] very, I think we should be
+[00:49:48] doing that,
+[00:49:49] um, as an R&D
+[00:49:50] exercise. Yes.
+[00:49:51] But I, I, I'm
+[00:49:52] very skeptical of that
+[00:49:53] being
+[00:49:54] on the fast track
+[00:49:55] for acting
+[00:49:56] quickly. A, a
+[00:49:57] related topic,
+[00:49:58] um, Matt
+[00:49:59] Velez, who I see
+[00:50:00] is, is listening in,
+[00:50:01] he
+[00:50:02] mentioned, um, the,
+[00:50:03] uh, so actually,
+[00:50:04] so based on
+[00:50:05] our idea last week of
+[00:50:06] like- Yeah ... hey, SETI at
+[00:50:07] home will use Mesh
+[00:50:08] LLM. Well, there's a
+[00:50:09] project called Yukon
+[00:50:10] that, um, that
+[00:50:11] is doing- Oh ... similar
+[00:50:12] things. Yukon. Yeah.
+[00:50:13] Like
+[00:50:14] Y-U-K-O-N? Yeah. Okay.
+[00:50:15] Um, I haven't
+[00:50:16] studied it deeply, but in
+[00:50:17] any case,
+[00:50:18] um,
+[00:50:19] their,
+[00:50:20] their people,
+[00:50:21] Bitcoiners,
+[00:50:22] um, like Bram
+[00:50:23] Cohen and other people in
+[00:50:24] Bitcoin, are
+[00:50:25] using that
+[00:50:26] to try to
+[00:50:27] shrink the size
+[00:50:28] of
+[00:50:29] shrink's
+[00:50:30] signatures. I, I saw some
+[00:50:31] synchronicity. That's cool. And, and, and it
+[00:50:32] seems like, you know, they've
+[00:50:33] halved the size or
+[00:50:34] whatever. So I, I sent
+[00:50:35] that to,
+[00:50:36] um- I'm gonna look this up right now.
+[00:50:37] Yukon ... uh, well, I don't want
+[00:50:38] to out him, but I sent, I
+[00:50:39] sent that information to
+[00:50:40] someone who knows a lot
+[00:50:41] about shrinks.
+[00:50:42] Um,
+[00:50:43] and his reaction
+[00:50:44] was, you know,
+[00:50:45] awesome
+[00:50:46] R&D, but
+[00:50:47] there's
+[00:50:48] no way we're gonna have the
+[00:50:49] confidence from
+[00:50:50] that exercise
+[00:50:51] to use it in the
+[00:50:52] short term. So, so I mean,
+[00:50:53] I guess a couple of things I would just
+[00:50:54] push on a little bit. So
+[00:50:55] one,
+[00:50:56] um, I do think
+[00:50:57] this is a, the
+[00:50:58] perfect example
+[00:50:59] of something that
+[00:51:00] if we had
+[00:51:01] the proposed
+[00:51:02] system we talked about
+[00:51:03] last week where you could just like
+[00:51:04] pay
+[00:51:05] Bitcoin, like scan
+[00:51:06] a, a u- you know,
+[00:51:07] scan a QR code
+[00:51:08] and contribute 10,
+[00:51:09] $100, whatever
+[00:51:10] to just do this,
+[00:51:11] like these are the kinds
+[00:51:12] of R&Ds we should be
+[00:51:13] working on today.
+[00:51:14] The other thing I would just
+[00:51:15] push a little bit on
+[00:51:16] is,
+[00:51:17] um,
+[00:51:18] I agree with you
+[00:51:19] probably right now we're
+[00:51:20] not gonna get confidence in
+[00:51:21] time for like a March
+[00:51:22] shift.
+[00:51:23] However, moving
+[00:51:24] forward, I think this is maybe
+[00:51:25] one of the big
+[00:51:26] adjustments that the community is gonna
+[00:51:27] have to make, is
+[00:51:28] we're used to a world where
+[00:51:29] we're like, listen,
+[00:51:30] the humans
+[00:51:31] still have to verify it,
+[00:51:32] and I just think
+[00:51:33] sometime
+[00:51:34] next year we're gonna get to a
+[00:51:35] point where I think about it as like
+[00:51:36] the greatest,
+[00:51:37] you know, Bitcoin developers
+[00:51:38] have ever lived, and they're
+[00:51:39] amazing and I, I, you know,
+[00:51:40] I'm very
+[00:51:41] grateful for them,
+[00:51:42] but it's almost like
+[00:51:43] if they are the
+[00:51:44] greatest stick
+[00:51:45] fighters and then someone
+[00:51:46] develops, you know,
+[00:51:47] I mean, it's, it's like the,
+[00:51:48] the, the history of,
+[00:51:49] um, you
+[00:51:50] know, knights
+[00:51:51] whenever all of a sudden you come in on a
+[00:51:52] horse with a sword
+[00:51:53] or you have a machine
+[00:51:54] gun, it doesn't matter
+[00:51:55] if you were the greatest stick
+[00:51:56] fighter ever. And so,
+[00:51:57] uh-
+[00:51:58] I do
+[00:51:59] think
+[00:52:00] we're maybe starting that
+[00:52:01] R&D work
+[00:52:02] now, but
+[00:52:03] mentally preparing
+[00:52:04] ourselves to
+[00:52:05] realize we're probably gonna
+[00:52:06] transition to a
+[00:52:07] world very quickly
+[00:52:08] where
+[00:52:09] AI
+[00:52:10] did both the
+[00:52:11] design and the
+[00:52:12] checking because the
+[00:52:13] humans just can't anymore. Like,
+[00:52:14] that, I think that's gonna happen next year.
+[00:52:15] Yeah. I,
+[00:52:16] I, I agree. I
+[00:52:17] just view it as, like, an
+[00:52:18] important R&D
+[00:52:19] track and culture
+[00:52:20] shift, but it,
+[00:52:21] in parallel to
+[00:52:22] this. Um,
+[00:52:23] I think we still wanna
+[00:52:24] show the dir-
+[00:52:25] yeah, thanks. Um,
+[00:52:26] and actually, yeah, Matt,
+[00:52:27] Matt
+[00:52:28] fact-checked. Max is
+[00:52:29] right. It was Anthropic,
+[00:52:30] not OpenAI, but
+[00:52:31] we'll move on. I f-
+[00:52:32] I, I'm following my
+[00:52:33] labs- Yeah ... closely.
+[00:52:34] Um, and now that
+[00:52:35] I- Which is why I'm so worried now that I think about
+[00:52:36] it more, I, I
+[00:52:37] also recall it was Anthropic.
+[00:52:38] Anyway, okay, let's
+[00:52:39] get back to focusing
+[00:52:40] on Leaf version
+[00:52:41] B. So,
+[00:52:42] uh,
+[00:52:43] why was the
+[00:52:44] second c- uh,
+[00:52:45] option added,
+[00:52:46] the 521
+[00:52:47] and 256K1?
+[00:52:48] It is
+[00:52:49] for
+[00:52:50] People who
+[00:52:51] are paranoid
+[00:52:52] or
+[00:52:53] concerned, and again, I
+[00:52:54] think leg- you know,
+[00:52:55] there's some legitimacy
+[00:52:56] to the concern to
+[00:52:57] not trust
+[00:52:58] a NIST
+[00:52:59] curve, um,
+[00:53:01] and, and also
+[00:53:02] just frankly,
+[00:53:03] well, it may be a new
+[00:53:04] curve to
+[00:53:05] us Bitcoiners,
+[00:53:06] although I think it's
+[00:53:07] widespread in a
+[00:53:08] lot of other products. Mm-hmm. But,
+[00:53:09] you know, if you're
+[00:53:10] simply not comfortable
+[00:53:11] with that, you
+[00:53:12] can lock up your
+[00:53:13] coins in
+[00:53:14] 521 and
+[00:53:15] Secp256k1. So if
+[00:53:16] there's a backdoor,
+[00:53:17] a break,
+[00:53:18] whatever in
+[00:53:19] 521, you're still
+[00:53:20] protected
+[00:53:21] as long
+[00:53:22] as
+[00:53:23] 256k1 is still secure.
+[00:53:24] Yeah. So
+[00:53:25] that, that's
+[00:53:26] why there's that
+[00:53:27] optionality. Um,
+[00:53:28] but again, and then the, the
+[00:53:29] rationale for this
+[00:53:30] Leaf Version B,
+[00:53:32] um,
+[00:53:33] is for
+[00:53:35] relatively speaking
+[00:53:36] economical
+[00:53:37] spends
+[00:53:38] and
+[00:53:39] more
+[00:53:40] feature-rich
+[00:53:41] cryptography.
+[00:53:42] And if the
+[00:53:43] outcome
+[00:53:44] is where
+[00:53:45] ECC
+[00:53:47] is
+[00:53:48] forever trustworthy
+[00:53:49] and sound
+[00:53:50] and hard,
+[00:53:51] possibly even
+[00:53:52] proven by super
+[00:53:53] intelligence that it is
+[00:53:54] hard,
+[00:53:55] then this can be
+[00:53:56] used
+[00:53:57] for all
+[00:53:58] eternity,
+[00:53:59] um, and be
+[00:54:00] sound. Mm-hmm. And then
+[00:54:01] that's great. So
+[00:54:02] that, that's the hope
+[00:54:04] with Leaf Version B
+[00:54:05] and the rationale.
+[00:54:06] Um, there's also
+[00:54:07] the Tripwire. I'll get to
+[00:54:08] that in a second.
+[00:54:09] Let's
+[00:54:10] first talk about Leaf
+[00:54:11] Version A. What is
+[00:54:12] this? Well,
+[00:54:13] this, as you can see,
+[00:54:14] it's the same
+[00:54:15] as B except
+[00:54:16] it adds
+[00:54:17] shrinks.
+[00:54:18] Um, and,
+[00:54:19] uh, I think we talked about
+[00:54:20] shrinks several
+[00:54:21] times on the show in the
+[00:54:22] past,
+[00:54:23] um, because it's been in
+[00:54:24] development for over a year
+[00:54:25] and a half. Uh,
+[00:54:26] Jonas Nick and
+[00:54:27] Blockstream Research,
+[00:54:28] um,
+[00:54:29] started working on this
+[00:54:30] something like
+[00:54:31] early to
+[00:54:32] summer
+[00:54:33] 2025, I believe,
+[00:54:34] uh, and it's
+[00:54:35] made
+[00:54:36] significant progress
+[00:54:37] since then. It
+[00:54:38] is a hash-based
+[00:54:39] signature
+[00:54:40] which is,
+[00:54:41] uh, quantum
+[00:54:42] resistant, quantum
+[00:54:43] proof,
+[00:54:44] um,
+[00:54:45] and,
+[00:54:46] um, and, and, and our...
+[00:54:47] It's the
+[00:54:48] most,
+[00:54:49] uh,
+[00:54:50] it's the highest
+[00:54:51] confidence,
+[00:54:52] most
+[00:54:53] ready
+[00:54:55] solution that we have
+[00:54:56] for Bitcoin,
+[00:54:57] uh,
+[00:54:58] to defeat
+[00:54:59] a quantum
+[00:55:00] computer and algorithm
+[00:55:01] if one
+[00:55:02] exists.
+[00:55:03] Mm-hmm. Uh, and there is
+[00:55:04] just more news from
+[00:55:05] Google on
+[00:55:06] the algorithm
+[00:55:07] side of
+[00:55:08] quantum
+[00:55:09] where they
+[00:55:10] are saying that
+[00:55:11] their algorithm,
+[00:55:12] um,
+[00:55:13] can
+[00:55:14] break,
+[00:55:15] um,
+[00:55:16] Bitcoin's
+[00:55:17] curve in five
+[00:55:18] minutes, and if
+[00:55:19] done in parallel
+[00:55:20] com- quantum
+[00:55:21] computers, in like
+[00:55:22] seconds. So
+[00:55:23] could be done in real
+[00:55:24] time. So even if you're trying
+[00:55:25] to spend your
+[00:55:26] coins, they could be
+[00:55:27] scooped up. That's theoretical, like on, on a quantum
+[00:55:28] computer that doesn't yet
+[00:55:29] exist. Correct. Yeah.
+[00:55:30] It's, it's
+[00:55:31] the software
+[00:55:32] side, the
+[00:55:33] algorithm side, not the hardware
+[00:55:34] side. So we're still left in
+[00:55:35] this like there's been
+[00:55:36] like rapid
+[00:55:37] progress on the algorithm
+[00:55:38] and theory- Right and
+[00:55:39] software side,
+[00:55:40] and hardware
+[00:55:41] side I think
+[00:55:42] less so.
+[00:55:43] Um,
+[00:55:44] in any case,
+[00:55:46] um-
+[00:55:48] Th- th- this is getting
+[00:55:49] back to
+[00:55:50] approach one. If
+[00:55:51] a- approach
+[00:55:52] one I'm defining as
+[00:55:53] some- we wanna
+[00:55:55] introduce a
+[00:55:56] solution that is,
+[00:55:57] uh,
+[00:55:58] you know,
+[00:55:59] future-proof, or, like, the,
+[00:56:00] the most strongest,
+[00:56:01] durable
+[00:56:02] solution we possibly
+[00:56:03] can imagine long
+[00:56:04] term. Yep. So
+[00:56:05] even if it's
+[00:56:06] 15 years
+[00:56:07] from now that a
+[00:56:08] quantum computer exists that
+[00:56:09] can break Bitcoin,
+[00:56:10] well,
+[00:56:11] the
+[00:56:12] migration that occurred in
+[00:56:13] 2027 for people's
+[00:56:14] coins, they're
+[00:56:15] good to go
+[00:56:16] in the
+[00:56:17] year 2040 or
+[00:56:18] 2050 or
+[00:56:19] whatever, and we don't have
+[00:56:20] to go through this
+[00:56:21] chaos
+[00:56:22] again, right?
+[00:56:23] So that's the
+[00:56:24] rationale for Li version
+[00:56:25] A.
+[00:56:26] Um, so
+[00:56:27] again, uh,
+[00:56:28] oh, okay. So what
+[00:56:29] are the drawbacks to shrinks? I
+[00:56:30] already mentioned them, but
+[00:56:31] the
+[00:56:32] computational time
+[00:56:33] to,
+[00:56:34] uh, produce a
+[00:56:35] signature is
+[00:56:36] high.
+[00:56:37] Um, there's
+[00:56:38] two versions of
+[00:56:39] shrinks. There's
+[00:56:40] stateful and
+[00:56:41] stateless
+[00:56:43] What does stateless
+[00:56:44] mean? That's,
+[00:56:45] stateless is
+[00:56:46] like the on-chain
+[00:56:47] Bitcoin we're used
+[00:56:48] to. As long as you have your
+[00:56:49] private key, that's
+[00:56:50] all you need to have.
+[00:56:51] Right.
+[00:56:52] Um, now if you're a
+[00:56:53] multisig, you need a
+[00:56:54] little bit more
+[00:56:55] information. But if
+[00:56:56] anyone is familiar with like
+[00:56:57] Lightning or any kind of
+[00:56:58] layer two protocol, all of a
+[00:56:59] sudden there's way more
+[00:57:00] information. You need to
+[00:57:01] maintain state. Right. And
+[00:57:02] if you lose your
+[00:57:03] state, you
+[00:57:04] are in a
+[00:57:05] vulnerable position.
+[00:57:06] Um,
+[00:57:07] so with
+[00:57:08] shrinks it's not quite...
+[00:57:09] Okay, so
+[00:57:10] shrinks has a
+[00:57:11] stateless version
+[00:57:12] in which it has
+[00:57:13] that
+[00:57:14] simplicity, um,
+[00:57:15] but the signature
+[00:57:16] sizes are on the order of
+[00:57:17] like
+[00:57:18] 5,000 plus bytes, like
+[00:57:19] 5,700 I
+[00:57:20] think. Mm-hmm.
+[00:57:21] That, that's very large. So
+[00:57:23] current Schnorr
+[00:57:24] signatures are 64
+[00:57:25] bytes. Mm-hmm. So
+[00:57:27] 5,700- It's huge ...
+[00:57:28] dramatically larger. Right?
+[00:57:29] So, so in, in that world, I
+[00:57:30] mean, like does the lighting network
+[00:57:31] even exist anymore?
+[00:57:32] If shrinks-
+[00:57:33] Yeah ... is now the new dominant
+[00:57:34] signature scheme. Well, but
+[00:57:35] it's not, because leaf
+[00:57:36] version B.
+[00:57:37] So, so- And,
+[00:57:38] and with this
+[00:57:39] design, leaf
+[00:57:40] version A is, is a
+[00:57:41] fallback.
+[00:57:42] So to, to be
+[00:57:43] clear,
+[00:57:44] you could, the
+[00:57:45] user would
+[00:57:46] have the choice
+[00:57:47] whether to use leaf version
+[00:57:48] A- Sure ... or leaf version B,
+[00:57:49] and within leaf
+[00:57:50] version A and leaf version
+[00:57:51] B, there's still
+[00:57:52] potentially three
+[00:57:53] and two options. So you
+[00:57:54] could have
+[00:57:55] six... You could have five different
+[00:57:56] options- Yeah ... if you
+[00:57:57] wanted. Right.
+[00:57:58] So, so- Is that right?
+[00:57:59] Yes. Okay.
+[00:58:00] So
+[00:58:01] when you,
+[00:58:02] uh,
+[00:58:03] create an address and
+[00:58:04] have Bitcoin sent to it,
+[00:58:05] you've made
+[00:58:06] choices. Mm-hmm. You or your
+[00:58:07] wallet have made choices
+[00:58:08] to,
+[00:58:09] uh, how many
+[00:58:10] leaves you're gonna have, how
+[00:58:11] many of these options you
+[00:58:12] have. Yep. But you can
+[00:58:13] come up with as
+[00:58:14] many leaves and
+[00:58:15] options as you possibly
+[00:58:16] want. So you could have a
+[00:58:17] 521 leaf,
+[00:58:18] a 521
+[00:58:19] plus 256
+[00:58:20] leaf, a
+[00:58:21] shrinks leaf, a shrinks
+[00:58:22] plus 521 leaf. I mean, you can
+[00:58:23] have as many leaves as you want.
+[00:58:24] Um, I
+[00:58:25] think the,
+[00:58:26] the, the
+[00:58:27] common scenario will
+[00:58:28] be you'll
+[00:58:29] have one
+[00:58:30] A leaf
+[00:58:31] and one B leaf,
+[00:58:32] and
+[00:58:33] choose one of the
+[00:58:34] options in each of
+[00:58:35] those buckets.
+[00:58:36] So- That's what you... That'll be
+[00:58:37] the common case.
+[00:58:38] Wait, so, so may-
+[00:58:39] maybe I'm not understanding this
+[00:58:40] correctly. I guess what I'm trying to
+[00:58:41] get at is, as a
+[00:58:42] user,
+[00:58:43] can I choose
+[00:58:44] any of these
+[00:58:45] five individual
+[00:58:46] signature, signature
+[00:58:47] schemes to store my
+[00:58:48] Bitcoin? Well, there, there's
+[00:58:49] two decision points. Yeah.
+[00:58:50] There's when you
+[00:58:51] create the output and have
+[00:58:52] coin sent to it- Yeah and then
+[00:58:53] there's when you go to spend.
+[00:58:54] Mm-hmm.
+[00:58:55] Oh, okay Right?
+[00:58:56] So when
+[00:58:57] you create,
+[00:58:58] when your wallet creates
+[00:58:59] the address, you send Bitcoin to
+[00:59:00] it, you're making
+[00:59:01] choices. How many leaves
+[00:59:02] are there? What's the
+[00:59:03] structure of each leaf? And
+[00:59:04] that's where you can mix and
+[00:59:05] match these things. Got it.
+[00:59:06] Once you've made that
+[00:59:07] decision to have coins sent to it,
+[00:59:08] then it's locked
+[00:59:09] up, right? Right.
+[00:59:10] Um, and then
+[00:59:11] whatever choices you
+[00:59:12] made, let's say
+[00:59:13] you chose two
+[00:59:14] different leaves,
+[00:59:15] then when you go to
+[00:59:16] spend, yes, you can
+[00:59:17] choose which of those leaves
+[00:59:18] to spend. Got it.
+[00:59:19] And, and, and- But, but, but to
+[00:59:20] be clear, like,
+[00:59:21] let's say I was super
+[00:59:22] paranoid, I could choose
+[00:59:23] just one of these
+[00:59:24] five options
+[00:59:25] or up to
+[00:59:26] five or, or
+[00:59:27] So there, okay, I get, I
+[00:59:28] get what you're saying. So you could
+[00:59:29] have one
+[00:59:30] or two leaves,
+[00:59:31] and within those- Or
+[00:59:32] three or four
+[00:59:33] or- Okay, the- ... 100 ...
+[00:59:34] N
+[00:59:35] leaves, and within
+[00:59:36] those N leaves I can
+[00:59:37] use any of the different
+[00:59:38] combinations I
+[00:59:39] said. Yes. So, yeah. Okay.
+[00:59:40] All right. And, and so a
+[00:59:41] couple, like, concrete
+[00:59:42] examples. If you
+[00:59:43] have cold
+[00:59:44] storage- Mm-hmm
+[00:59:45] you know, where you
+[00:59:46] don't plan to touch
+[00:59:47] for years,
+[00:59:48] very
+[00:59:49] infrequent spend,
+[00:59:50] you might just
+[00:59:51] choose
+[00:59:52] leaf version A,
+[00:59:53] 'cause that's the
+[00:59:54] conservative,
+[00:59:55] that's the most conservative
+[00:59:56] choice, and you
+[00:59:57] do the triple
+[00:59:58] bag. Yeah.
+[00:59:59] So, so I've
+[01:00:00] seen people refer to the,
+[01:00:01] if you choose- The triple bag ...
+[01:00:02] shrinks 521 and
+[01:00:03] 256. Mm-hmm.
+[01:00:04] Saying all, saying all those
+[01:00:05] letters is a mouthful-
+[01:00:06] Yeah ... so just call it the triple
+[01:00:07] bag, right?
+[01:00:08] And then-
+[01:00:09] Your words, Steven. I'll, I'll
+[01:00:10] go with that. I'm just going with,
+[01:00:11] I'm just going with what
+[01:00:12] the Twitter, the Twitter
+[01:00:13] vibes are. There's
+[01:00:14] nothing intended, you know,
+[01:00:15] there's no
+[01:00:16] insinuations in that other than- All right
+[01:00:17] three. And
+[01:00:18] then two, a double
+[01:00:19] bag. Triple bag your
+[01:00:20] coins. Got it. So, so if you
+[01:00:21] are doing
+[01:00:22] cold storage, I
+[01:00:23] suspect a very
+[01:00:24] common choice
+[01:00:25] will be only
+[01:00:26] one leaf,
+[01:00:27] and it'll be the triple
+[01:00:28] bagger. Yeah.
+[01:00:29] Whereas if you're doing
+[01:00:30] lightning,
+[01:00:31] or even if it's an on-chain
+[01:00:32] wallet but you're doing,
+[01:00:33] like at the hot wallet-
+[01:00:34] Yeah as a
+[01:00:35] custodian, then you'd
+[01:00:36] do
+[01:00:37] two leaves.
+[01:00:38] The triple
+[01:00:39] bagger for A.
+[01:00:41] Sorry, continue,
+[01:00:42] continue.
+[01:00:44] We're gonna have some good video
+[01:00:45] clips here. This
+[01:00:46] reminds me of my, uh,
+[01:00:47] my, like, a, an
+[01:00:48] early high
+[01:00:49] school, like, health
+[01:00:50] ed, uh,
+[01:00:51] conversation they- Or- ... they had the whole
+[01:00:52] school attend, so- Or like- ... please
+[01:00:53] continue There's some
+[01:00:54] comedic
+[01:00:55] NFL clips where the
+[01:00:56] announcers are talking about the
+[01:00:57] NFL game- Sure that
+[01:00:58] people interpreted different
+[01:00:59] ways. Yeah. But come on,
+[01:01:00] people. Yeah. Keep your
+[01:01:01] mind out of the gutter. Yeah.
+[01:01:02] Okay. Mm-hmm. Um,
+[01:01:03] so a, a, like, a,
+[01:01:04] a hot wallet,
+[01:01:05] a hot wallet on
+[01:01:06] chain or lightning or
+[01:01:07] whatever would
+[01:01:08] have
+[01:01:09] A as a
+[01:01:10] backup plan. Mm-hmm. The
+[01:01:11] triple bagger A,
+[01:01:12] and then they'd have
+[01:01:13] either
+[01:01:14] 521 or
+[01:01:15] 521 plus
+[01:01:16] 256
+[01:01:17] K1
+[01:01:18] for their-
+[01:01:19] Every day
+[01:01:20] spend. Yeah. And they would keep
+[01:01:21] doing that
+[01:01:22] forever
+[01:01:23] until there's
+[01:01:24] information that
+[01:01:25] demonstrates
+[01:01:26] that
+[01:01:27] ETC has been weakened.
+[01:01:28] Yeah. So
+[01:01:30] wh-
+[01:01:31] Oh, boy. Now we're,
+[01:01:32] now we're there. I can, I can see you,
+[01:01:33] you, you, you've really
+[01:01:34] raised the, uh- ...
+[01:01:35] the level of discourse in
+[01:01:36] the chat. Um,
+[01:01:37] th- thank you to Bearse- Mm ...
+[01:01:38] and Vinny. Um,
+[01:01:39] one
+[01:01:40] thought, and I'm sure this is gonna
+[01:01:41] set off, uh,
+[01:01:42] a bit of a
+[01:01:43] firestorm, but what about the
+[01:01:44] third option of just
+[01:01:45] people that wanna leave it
+[01:01:46] as is at
+[01:01:48] P256K1 have that option?
+[01:01:49] Yeah.
+[01:01:50] Well, and that's been
+[01:01:51] some of the loudest
+[01:01:52] feedback. There's, there's
+[01:01:53] a couple,
+[01:01:54] there's a, a few
+[01:01:55] things that have been a lot of
+[01:01:56] loud feedback. That
+[01:01:57] is, um, or,
+[01:01:58] you know, vocal
+[01:01:59] feedback. That's
+[01:02:00] one. Another is
+[01:02:01] this Tripwire, which we'll
+[01:02:02] get to the rationale
+[01:02:03] and, and the
+[01:02:04] concerns around
+[01:02:05] Tripwire. But,
+[01:02:06] um, the, the
+[01:02:07] rationale for not
+[01:02:08] including
+[01:02:09] the
+[01:02:10] 256K1 by
+[01:02:11] itself
+[01:02:12] is
+[01:02:13] i-
+[01:02:14] whether you
+[01:02:15] like that design
+[01:02:16] decision or not is a
+[01:02:17] function of,
+[01:02:18] uh,
+[01:02:19] the
+[01:02:20] probability of it
+[01:02:21] breaking short to
+[01:02:22] medium
+[01:02:23] well, so-
+[01:02:24] Or, or really even
+[01:02:25] ever Well, well, I mean,
+[01:02:26] I, I
+[01:02:27] want to push
+[01:02:28] back on that a little bit and, and
+[01:02:29] I'm open-minded on
+[01:02:30] this. But
+[01:02:31] what I will say is
+[01:02:32] I
+[01:02:33] obviously
+[01:02:34] have revealed
+[01:02:35] that my belief is
+[01:02:36] that it's going to break
+[01:02:37] way faster than people
+[01:02:38] realize, and that
+[01:02:39] math and cryptography- So then you
+[01:02:40] should not want it Well, not
+[01:02:41] necessarily, but
+[01:02:42] I, I want to be clear on
+[01:02:43] this. Something that I'm
+[01:02:44] willing to defend even
+[01:02:45] more, though, than my
+[01:02:46] belief is that, you know, as
+[01:02:47] Matt said, Bitcoin is
+[01:02:48] not a system of
+[01:02:49] math, Bitcoin
+[01:02:50] is a system of
+[01:02:51] incentives and-
+[01:02:52] Mm-hmm social
+[01:02:53] consensus. And so
+[01:02:54] I, I do
+[01:02:55] think even
+[01:02:56] though I may
+[01:02:57] radically disagree with
+[01:02:58] other people that
+[01:02:59] disagree with me or whatever
+[01:03:00] about, you know,
+[01:03:01] AI and math,
+[01:03:02] I think
+[01:03:03] free markets
+[01:03:04] above all,
+[01:03:05] and letting individual
+[01:03:06] choice above
+[01:03:07] all. And so- Do you think
+[01:03:08] people should
+[01:03:09] be able to keep
+[01:03:11] secp256k1 only? I mean, this is
+[01:03:12] like someone saying, if someone
+[01:03:13] wants- Well- I think I saw, I
+[01:03:14] saw on the Internet somewhere, if
+[01:03:15] someone wants to shoot their own
+[01:03:16] foot off, that's their
+[01:03:17] business, not mine. I,
+[01:03:18] I d- I, I think
+[01:03:19] that is the ethos of
+[01:03:20] Bitcoin, is you, you can make
+[01:03:21] that choice. Now, the thing
+[01:03:22] I want to be super clear
+[01:03:23] on is
+[01:03:24] if you
+[01:03:25] include
+[01:03:26] secp256k1
+[01:03:27] in all of these
+[01:03:28] options, in these leaves,
+[01:03:29] then is
+[01:03:30] there any world
+[01:03:31] in which
+[01:03:32] you're at
+[01:03:33] risk? Is there any
+[01:03:34] new risk created
+[01:03:35] from the
+[01:03:36] combo of, say,
+[01:03:37] the sec
+[01:03:38] plus
+[01:03:39] p521
+[01:03:40] or sec
+[01:03:41] plus shrinks,
+[01:03:42] um,
+[01:03:43] versus
+[01:03:44] just leaving your
+[01:03:45] coins as is? Does
+[01:03:46] that create...
+[01:03:47] Like, if someone, if
+[01:03:48] someone were arguing with you
+[01:03:49] and they said, "No, I
+[01:03:50] want to leave my
+[01:03:51] coins,"
+[01:03:52] whether or not it
+[01:03:53] breaks, are
+[01:03:54] there, besides them
+[01:03:55] saying, "I don't believe it's going to
+[01:03:56] break and so I just, I'm going to be
+[01:03:57] stubborn,"
+[01:03:58] is
+[01:03:59] there any new
+[01:04:00] risk it creates for
+[01:04:01] them? Well, a- any new so- If
+[01:04:02] you were still mining any new
+[01:04:03] software, there's any
+[01:04:04] change, there's a risk.
+[01:04:05] Yeah. Any new software,
+[01:04:06] there's a risk.
+[01:04:07] The more
+[01:04:08] requirements
+[01:04:09] and complexity of
+[01:04:10] the code, it creates
+[01:04:11] risk. So I mean,
+[01:04:12] obviously the
+[01:04:13] answer is to that is yes,
+[01:04:14] you just have to
+[01:04:15] dive into, like, to what
+[01:04:16] degree and what are you getting.
+[01:04:17] Now, but I, I, I
+[01:04:18] want to clarify many things-
+[01:04:19] Yeah because I'm not sure-
+[01:04:20] Yeah ... I'm not
+[01:04:21] sure you and, and
+[01:04:22] many others even
+[01:04:23] understand... I,
+[01:04:24] I just want to clear up
+[01:04:25] misconceptions.
+[01:04:26] Please.
+[01:04:27] So
+[01:04:28] first of all,
+[01:04:29] this proposal
+[01:04:30] does not
+[01:04:31] freeze any
+[01:04:32] coins. Mm-hmm.
+[01:04:33] Peop- everyone
+[01:04:34] right now who's using,
+[01:04:35] or everyone,
+[01:04:36] all of us are using
+[01:04:38] 256k1 right
+[01:04:39] now. It,
+[01:04:40] we,
+[01:04:41] we, our coins are not
+[01:04:42] frozen with this
+[01:04:43] proposal. We
+[01:04:44] can keep using our
+[01:04:45] coins. We don't
+[01:04:46] have to, to
+[01:04:47] move to this proposal.
+[01:04:48] Mm-hmm. And there, there's
+[01:04:49] no banning of it,
+[01:04:50] so you can keep
+[01:04:51] using
+[01:04:52] that curve.
+[01:04:53] Secondly, if you...
+[01:04:54] But then the
+[01:04:55] response is, well, I want
+[01:04:56] the
+[01:04:57] protection for quantum
+[01:04:58] proof, right? Mm-hmm.
+[01:04:59] I want
+[01:05:00] shrinks
+[01:05:01] Okay.
+[01:05:02] So you can
+[01:05:03] move to this
+[01:05:04] output type. You get
+[01:05:05] shrinks, you get the
+[01:05:06] quantum proof.
+[01:05:07] Um, you
+[01:05:08] can still
+[01:05:09] get the guarantees
+[01:05:10] of 256
+[01:05:11] K1 'cause it's
+[01:05:12] offered in both leaf
+[01:05:13] versions. Mm-hmm.
+[01:05:14] And
+[01:05:15] so
+[01:05:16] ev- so if,
+[01:05:17] one rationale
+[01:05:18] might be,
+[01:05:19] "Hey,
+[01:05:20] 256 K1, it's
+[01:05:21] tried and
+[01:05:22] true. It's tested."
+[01:05:23] Mm-hmm. "I've used it
+[01:05:24] forever, uh, others
+[01:05:25] have.
+[01:05:26] I think it's a
+[01:05:27] low probability that it
+[01:05:28] breaks anytime soon
+[01:05:29] or ever." Mm-hmm. "
+[01:05:31] And
+[01:05:32] I
+[01:05:33] am distrustful
+[01:05:34] of
+[01:05:35] 521. Never heard of it
+[01:05:36] before. It could
+[01:05:37] be backdoored, what-
+[01:05:38] whatever."
+[01:05:39] Even if you,
+[01:05:40] uh, fit in
+[01:05:41] that bucket,
+[01:05:42] there's a solution
+[01:05:43] here, which is the double
+[01:05:44] bagger and the triple
+[01:05:45] bagger.
+[01:05:46] Because even if 521
+[01:05:47] is backdoored,
+[01:05:48] broken, whatever, you
+[01:05:49] have the security of
+[01:05:50] 256
+[01:05:51] K1. So the- So,
+[01:05:52] so I, I guess
+[01:05:53] I... That all
+[01:05:54] makes sense to me, but I,
+[01:05:55] if I were asking you to
+[01:05:56] steelman
+[01:05:57] from the
+[01:05:58] perspective of someone
+[01:05:59] that wants to keep
+[01:06:00] it in
+[01:06:01] just
+[01:06:02] sec
+[01:06:03] p256
+[01:06:04] and is still
+[01:06:05] open to the idea
+[01:06:06] that quantum
+[01:06:07] comp- or whatever,
+[01:06:08] AI could potentially
+[01:06:09] break that, w-
+[01:06:10] what would be their best
+[01:06:11] argument? Is it
+[01:06:12] purely that, "Hey, moving
+[01:06:13] to any new address
+[01:06:14] type-" Fees. Well, well,
+[01:06:15] for- forget fees for a
+[01:06:16] minute. Let's say, like,
+[01:06:17] existential risk.
+[01:06:18] Is the
+[01:06:19] only existential
+[01:06:20] risk that faces
+[01:06:21] them, "Hey,
+[01:06:22] moving to
+[01:06:23] anything
+[01:06:24] introduces complexity that we
+[01:06:25] don't understand, and so it's
+[01:06:26] possible something messes
+[01:06:27] up"? So steelman,
+[01:06:28] uh, number
+[01:06:29] one
+[01:06:31] Introducing any new
+[01:06:32] change- Right ... is
+[01:06:33] a risk. Yep.
+[01:06:34] Uh,
+[01:06:35] number two,
+[01:06:36] um,
+[01:06:37] anytime
+[01:06:38] you mo- you touch your
+[01:06:39] own private key
+[01:06:40] material or,
+[01:06:41] um,
+[01:06:42] uh, m-
+[01:06:43] move your coins- There's a
+[01:06:44] risk ... is a risk. Yep.
+[01:06:46] And then
+[01:06:47] three, uh,
+[01:06:48] is when
+[01:06:49] you
+[01:06:50] spend from then on,
+[01:06:51] it will be
+[01:06:52] more costly
+[01:06:53] because
+[01:06:54] you have to
+[01:06:55] include, it's like, it's, you're
+[01:06:56] introducing a,
+[01:06:57] effectively a two of
+[01:06:58] two. Yeah. So you're
+[01:06:59] including a sig- a
+[01:07:00] 521
+[01:07:01] signature, which is twice
+[01:07:02] as big. Yep.
+[01:07:03] Uh,
+[01:07:04] and a 256
+[01:07:05] K1 signature,
+[01:07:06] so roughly
+[01:07:07] three times bigger
+[01:07:08] signature size.
+[01:07:09] I didn't do the math
+[01:07:10] yet, but
+[01:07:11] given the signature is
+[01:07:12] discounted with
+[01:07:13] SegWit, and
+[01:07:14] there's other stuff in a
+[01:07:15] transaction, I would
+[01:07:16] estimate the,
+[01:07:17] the overall
+[01:07:18] transaction size is something
+[01:07:19] like twice as big.
+[01:07:20] Yeah. So
+[01:07:21] to, if you get
+[01:07:22] past the
+[01:07:23] cost
+[01:07:24] of,
+[01:07:25] um, the risk of the
+[01:07:26] change, the risk of you
+[01:07:27] moving your coins, which I think
+[01:07:28] are, you know, they're both
+[01:07:29] valid
+[01:07:30] things.
+[01:07:31] Um, but I think most people
+[01:07:32] will think we
+[01:07:33] need to change something so
+[01:07:34] that we're already
+[01:07:35] accepting
+[01:07:36] that cost,
+[01:07:37] and then
+[01:07:38] most people are going to
+[01:07:39] migrate their coins, too.
+[01:07:40] But, but- So you're already accepting the
+[01:07:41] first two. So it
+[01:07:42] boils down to,
+[01:07:43] um,
+[01:07:44] the
+[01:07:45] increased fees is the
+[01:07:46] only drawback. So, so
+[01:07:47] to be clear, and DK,
+[01:07:48] please chime in if you see
+[01:07:49] something I don't, 'cause I think this is-
+[01:07:50] Mm-hmm an extremely,
+[01:07:51] extremely important point that I-
+[01:07:52] Right ... wanna make sure we, we
+[01:07:53] get correct.
+[01:07:54] Um,
+[01:07:55] if I look
+[01:07:56] at all of this and I
+[01:07:57] say, I wanna keep
+[01:07:58] my keys
+[01:07:59] as is,
+[01:08:00] they will
+[01:08:01] still, they're not
+[01:08:02] frozen, and I can still
+[01:08:03] spend them in the future.
+[01:08:04] Is that correct?
+[01:08:05] Yes.
+[01:08:08] The only
+[01:08:09] change is that now in the
+[01:08:10] future I can no longer
+[01:08:11] spend only
+[01:08:12] to a SegWit
+[01:08:13] address.
+[01:08:15] No. You, you
+[01:08:16] could y-
+[01:08:17] so you can
+[01:08:18] still spend
+[01:08:19] your Bitcoin that you already
+[01:08:20] have- Mm-hmm ... not
+[01:08:21] frozen. You can
+[01:08:22] also spend
+[01:08:23] it to a new
+[01:08:24] wallet of yours that
+[01:08:25] uses the
+[01:08:26] legacy
+[01:08:27] address types.
+[01:08:28] So, s- s- They're
+[01:08:29] not, they're not ba- So is- They're
+[01:08:30] in no way banned.
+[01:08:31] Oh, then, then,
+[01:08:32] then what's the issue? The
+[01:08:33] only, the only drawback is
+[01:08:34] that you're just,
+[01:08:35] you're exposing
+[01:08:36] yourself to some risk.
+[01:08:37] Totally. But, but,
+[01:08:38] but, but that's- But that's fine.
+[01:08:39] That's just the market ... my, my point is
+[01:08:40] that's your
+[01:08:41] choice. And, like- Yeah ... the
+[01:08:42] market ultimately will
+[01:08:43] recycle from, like,
+[01:08:44] frankly, like,
+[01:08:45] intelligent actors and non-intelligent
+[01:08:46] actors or however you wanna do
+[01:08:47] that. But, like,
+[01:08:48] my point is no one is
+[01:08:49] being paternalistic
+[01:08:50] and restricting- Right them from
+[01:08:51] doing that. Sure. Is that,
+[01:08:52] that's all true? Sure. And,
+[01:08:53] and I think it's, it- Yeah ...
+[01:08:54] I mean, I think just
+[01:08:55] practically
+[01:08:56] everybody w- you know,
+[01:08:57] almost everybody will
+[01:08:58] be not the
+[01:08:59] first one
+[01:09:00] to- To- ...
+[01:09:01] migrate, right? So
+[01:09:02] I don't wanna do the
+[01:09:03] first transaction in
+[01:09:04] this new system. I wanna
+[01:09:05] sit around and see
+[01:09:06] somebody else do it. See what happens.
+[01:09:07] Yeah. Right? And I,
+[01:09:08] so, so,
+[01:09:09] uh, I, I
+[01:09:10] think the
+[01:09:11] reaction, first of
+[01:09:12] all, the original
+[01:09:13] proposal on Monday didn't
+[01:09:14] have these two,
+[01:09:15] the triple bagger
+[01:09:16] and the double bagger with
+[01:09:17] 256k1.
+[01:09:18] So there was no
+[01:09:19] 256k1, so there
+[01:09:20] was, like, this sort of
+[01:09:21] violent- Mm ... reaction-
+[01:09:22] Yeah ... to that.
+[01:09:23] Um- So leap version eight was
+[01:09:24] just shrinks
+[01:09:25] alone?
+[01:09:26] And 521.
+[01:09:27] Yeah.
+[01:09:28] Okay. So, so- Leap, yeah ... so there was
+[01:09:29] this initial
+[01:09:30] violent
+[01:09:31] reaction, uh,
+[01:09:32] for both, I think,
+[01:09:33] good and
+[01:09:34] valid and invalid
+[01:09:35] reasons. Yeah. Then
+[01:09:36] there was this adjustment to
+[01:09:37] what we see here-
+[01:09:38] Cool ... which I
+[01:09:39] think addresses-
+[01:09:40] Seems super reasonable ... the
+[01:09:41] valid concerns.
+[01:09:42] Yeah.
+[01:09:43] There's, but there's
+[01:09:44] still, uh, there's
+[01:09:45] still,
+[01:09:46] um, you
+[01:09:47] know, voices
+[01:09:48] who
+[01:09:49] want only
+[01:09:51] 256k1-
+[01:09:53] But they can still do
+[01:09:54] that And, well, no, you
+[01:09:55] can't do only
+[01:09:56] Tiffany6k1 and
+[01:09:57] shrinks.
+[01:09:58] Like, there are
+[01:09:59] people who want-
+[01:10:00] Oh ...
+[01:10:01] eliminate
+[01:10:02] 521 from this di- this
+[01:10:03] whole diagram.
+[01:10:05] Delete
+[01:10:06] 521. There are people
+[01:10:07] who want that
+[01:10:08] combination. Why don't
+[01:10:09] they offer that as
+[01:10:10] an additional option in
+[01:10:11] leaf version A, shrinks
+[01:10:12] plus SecP?
+[01:10:13] That's why it gets
+[01:10:14] back to,
+[01:10:15] do you,
+[01:10:16] what's... That- that's why
+[01:10:17] the first thing I said
+[01:10:18] was-
+[01:10:19] Right uh, it- it's a
+[01:10:20] function of what's the
+[01:10:21] probability in your
+[01:10:22] head that
+[01:10:23] Tiffany6k1
+[01:10:24] will be
+[01:10:25] weakened or become
+[01:10:26] vulnerable
+[01:10:27] in the future? Well, well even
+[01:10:28] if you think it's gonna
+[01:10:29] die, if you still have
+[01:10:30] shrinks as part of it, who
+[01:10:31] cares?
+[01:10:33] Right? Because shrinks,
+[01:10:34] like, it- if-
+[01:10:35] if it's, if it's
+[01:10:36] shrinks plus
+[01:10:37] SecP
+[01:10:38] and SecP
+[01:10:39] falls, shrinks
+[01:10:40] is still there.
+[01:10:41] But,
+[01:10:42] well, it's
+[01:10:43] also,
+[01:10:44] uh,
+[01:10:45] I think it has
+[01:10:46] to do with the tripwire. There's,
+[01:10:47] if there's no trip,
+[01:10:48] people want no
+[01:10:49] tripwire and
+[01:10:50] just
+[01:10:51] Tiffany6k1.
+[01:10:52] In
+[01:10:53] leaf B. Well-
+[01:10:54] In which, in which case,
+[01:10:55] it could all be
+[01:10:56] stolen
+[01:10:57] bef-
+[01:10:58] Right.
+[01:10:59] 'Cause even if you have
+[01:11:00] the shrinks
+[01:11:01] option, the thief will
+[01:11:02] use leaf version
+[01:11:03] B. Well, I don't even, I, we
+[01:11:04] haven't even really talked about the tripwire
+[01:11:05] yet. I wanna, I wanna learn
+[01:11:06] more about that first. But, but, but hold on. E-
+[01:11:07] just because you have
+[01:11:08] shrinks. Yeah. So, so
+[01:11:09] again, it's a
+[01:11:10] multisig in leaf
+[01:11:11] version A- Yeah ... it's a
+[01:11:12] multisig, in leaf version
+[01:11:13] B it's a multisig. Okay. But it's not
+[01:11:14] a multisig between
+[01:11:15] A and B. I get
+[01:11:16] that. Right. But, but my point
+[01:11:17] is
+[01:11:18] if leaf version
+[01:11:19] A offers
+[01:11:20] the option of- Oh
+[01:11:21] shrinks plus
+[01:11:22] SecP,
+[01:11:23] why don't you just offer that? You're, you're,
+[01:11:24] yeah, you're saying
+[01:11:25] why doesn't someone lock
+[01:11:26] up their coins
+[01:11:27] with the o- one
+[01:11:28] leaf- Mm-hmm ... and
+[01:11:29] it shrinks
+[01:11:30] plus
+[01:11:31] Tiffany6k1. Yeah, like why don't you just offer
+[01:11:32] that as an option too?
+[01:11:33] Because it's
+[01:11:35] 5,700
+[01:11:36] bytes. Yeah, but whatever. I mean, if
+[01:11:37] someone wants to do that, like
+[01:11:38] why not give that as an
+[01:11:39] option? Well, but,
+[01:11:41] well, um- ' Cause you're
+[01:11:42] already giving the option of
+[01:11:43] shrinks plus
+[01:11:44] P521
+[01:11:45] plus SecP. But
+[01:11:46] that can, uh, so there
+[01:11:47] are drawbacks on
+[01:11:48] the migration then.
+[01:11:49] Right. 'Cause it, that,
+[01:11:50] that massively
+[01:11:51] bloats block size.
+[01:11:52] So
+[01:11:53] we, we're, we're gonna go
+[01:11:54] what- whatever
+[01:11:55] design is chosen. But, but to
+[01:11:56] be clear, it's still less
+[01:11:57] than shrinks plus
+[01:11:58] P521 plus
+[01:11:59] SecP, no? But,
+[01:12:00] right,
+[01:12:01] okay.
+[01:12:02] Um-
+[01:12:03] Mm-hmm ... but that's not
+[01:12:04] expected to be used for
+[01:12:05] spending. So, so there's a
+[01:12:06] world where
+[01:12:08] wallets
+[01:12:09] Let's call
+[01:12:10] it, um,
+[01:12:11] spending wallets. Mm-hmm.
+[01:12:12] So the ones that are
+[01:12:13] actually doing
+[01:12:14] transactions today
+[01:12:15] on the blockchain.
+[01:12:16] Yeah.
+[01:12:17] The
+[01:12:18] proponents of this
+[01:12:19] design that we're
+[01:12:20] showing would
+[01:12:21] imagine
+[01:12:23] those wallets, those spending
+[01:12:24] wallets, would have at
+[01:12:25] least two leaves-
+[01:12:26] Yeah and
+[01:12:27] including a leaf version
+[01:12:28] B. Mm-hmm. And their
+[01:12:29] daily spends, their, or
+[01:12:30] their regular spends,
+[01:12:31] use leaf version
+[01:12:32] B. That's without
+[01:12:33] shrinks, right?
+[01:12:34] In a
+[01:12:35] world where there's
+[01:12:36] wallets that are
+[01:12:37] only
+[01:12:38] leaf version
+[01:12:39] A- Mm-hmm ... and it
+[01:12:40] shrinks plus
+[01:12:41] 256k1,
+[01:12:42] those daily
+[01:12:43] spending wallets
+[01:12:44] will be very
+[01:12:45] large signatures. I guess
+[01:12:46] I just don't really see the problem
+[01:12:47] with that. Like- Well, be-
+[01:12:48] because it fills up the block
+[01:12:49] space. Yeah, I mean, so what? I mean, I
+[01:12:50] think, I, I mean, I
+[01:12:51] guess th- this is a
+[01:12:52] philosophical debate, but- Hold on. No, it's
+[01:12:53] not a philo- no, it's, like,
+[01:12:54] mathematical. Like,
+[01:12:55] it's a fact. I think
+[01:12:56] it's philosophical because, like-
+[01:12:57] No, it's mathematical.
+[01:12:59] Max.
+[01:13:00] We are going,
+[01:13:01] whatever
+[01:13:02] direction we choose,
+[01:13:03] assuming we change
+[01:13:04] Bitcoin and people
+[01:13:05] migrate their coins-
+[01:13:06] Mm-hmm
+[01:13:07] that's going to take
+[01:13:08] time. Yeah. There's
+[01:13:09] 160 million
+[01:13:10] UTXOs. Mm-hmm.
+[01:13:12] And
+[01:13:13] if we're filling up
+[01:13:14] the block space
+[01:13:15] with
+[01:13:16] signatures that
+[01:13:17] are
+[01:13:18] 50 times
+[01:13:19] larger- Mm-hmm ... it's
+[01:13:20] gonna take 50
+[01:13:21] times l-
+[01:13:22] longer to upgrade.
+[01:13:23] Mm. So instead of a
+[01:13:24] year, it could take 50
+[01:13:25] years. So
+[01:13:26] you just said you wanna
+[01:13:27] act with
+[01:13:28] expediency,
+[01:13:29] but then you're arguing for
+[01:13:30] a design that could
+[01:13:31] take 50 years. Well, okay,
+[01:13:32] so l- l- let's talk about
+[01:13:33] that in, in, in two ways. I
+[01:13:34] mean, I s- I still think the
+[01:13:35] vast majority of value
+[01:13:36] would move, like,
+[01:13:37] immediately, and, like, then it
+[01:13:38] says, well, the people on the long end-
+[01:13:39] But not, but n-
+[01:13:40] okay. Yeah. So, so I guess,
+[01:13:41] y- y- sorry. If
+[01:13:42] it's the lo- if it's
+[01:13:43] a small
+[01:13:44] percentage of wallets
+[01:13:45] and users that
+[01:13:46] use that construct,
+[01:13:47] then I agree. It's not gonna be 50
+[01:13:48] years. Because I think, I think- It's gonna
+[01:13:49] be largely
+[01:13:50] negligible. Yes. So, so I
+[01:13:51] do ... Okay. I think if we're
+[01:13:52] increasing these, Bitcoin is, like, fed
+[01:13:53] wire. But, okay, now
+[01:13:54] look, the
+[01:13:55] point though that I, I don't
+[01:13:56] understand is,
+[01:13:57] even in the world you're
+[01:13:58] talking about, I understand
+[01:13:59] your argument now better,
+[01:14:00] but, like,
+[01:14:01] isn't that shrinks
+[01:14:02] plus SecP
+[01:14:03] less than
+[01:14:04] shrinks plus
+[01:14:05] P 521
+[01:14:06] plus SecP? Like, if we're
+[01:14:07] gonna offer people that
+[01:14:08] third option, why not
+[01:14:09] just offer the other one
+[01:14:10] too?
+[01:14:11] Uh,
+[01:14:12] actually, I think
+[01:14:13] Nick answers it
+[01:14:14] right there in his comment. It
+[01:14:15] is-
+[01:14:16] Oh, Nick?
+[01:14:17] Yeah. Haven't heard from you in
+[01:14:18] a while. S-
+[01:14:19] s- Yeah.
+[01:14:20] So, so
+[01:14:21] the
+[01:14:22] rationale for both
+[01:14:23] the tripwire and also
+[01:14:24] not having
+[01:14:25] TVTSK1 by itself
+[01:14:26] is so that
+[01:14:27] if it does
+[01:14:28] break, and again, that's why I
+[01:14:29] think y- your
+[01:14:30] propensity to like
+[01:14:31] or dislike this
+[01:14:32] design choice-
+[01:14:33] Mm-hmm is a function
+[01:14:34] of what the
+[01:14:35] probability of it breaking.
+[01:14:36] Mm-hmm. And if,
+[01:14:37] if it breaks
+[01:14:38] and you don't have the
+[01:14:39] tripwire, and you have
+[01:14:40] all these coins
+[01:14:41] locked up with S-
+[01:14:42] even if it's a small
+[01:14:43] percentage, but it's a vocal
+[01:14:44] group of
+[01:14:45] hardcore Bitcoiners
+[01:14:46] who we know and love,
+[01:14:47] um,
+[01:14:48] there's gonna be a
+[01:14:49] crazy
+[01:14:50] debate
+[01:14:51] on do we freeze those
+[01:14:52] coins or, or are
+[01:14:53] they stolen or
+[01:14:54] whatever. It's the, it'll be,
+[01:14:55] basically
+[01:14:56] a
+[01:14:57] design
+[01:14:58] consideration in this particular
+[01:14:59] design is
+[01:15:01] the debate we're
+[01:15:02] going to have about
+[01:15:03] Satoshi coins, do we
+[01:15:04] want to have that same
+[01:15:05] debate
+[01:15:06] again
+[01:15:07] if
+[01:15:08] any of these other,
+[01:15:09] uh,
+[01:15:10] cryptography breaks in the
+[01:15:11] future? And s- this
+[01:15:12] design is saying,
+[01:15:13] "No, let's not
+[01:15:14] have that debate."
+[01:15:15] Yeah. Let's
+[01:15:16] set ourselves up to
+[01:15:17] avoid that
+[01:15:18] debate and
+[01:15:19] migration in the future. So, so I
+[01:15:20] have a couple thoughts. I mean,
+[01:15:21] the first thing I'll say is I
+[01:15:22] think unfortunately and
+[01:15:23] sadly
+[01:15:24] that's, like, a naive view
+[01:15:25] that's just impossible.
+[01:15:26] And so
+[01:15:27] my view is
+[01:15:28] that there is
+[01:15:29] no
+[01:15:30] future-proof answer. The answer is
+[01:15:31] being nimble and
+[01:15:32] agile. Like, the new world in
+[01:15:33] which we live is we have
+[01:15:34] no idea, even
+[01:15:35] on hash-based
+[01:15:36] signatures, right? Like, we
+[01:15:37] don't know if P equals NP or
+[01:15:38] not. So
+[01:15:39] I think
+[01:15:40] my, my
+[01:15:41] guess is we're gonna have
+[01:15:42] to get used to
+[01:15:43] doing migrations in the
+[01:15:44] future, and w- we can
+[01:15:45] try, and we can certainly
+[01:15:46] hope for the best, but, like,
+[01:15:47] I, I
+[01:15:48] think if you really want
+[01:15:49] Bitcoin to survive in the
+[01:15:50] long run,
+[01:15:51] agility is gonna be part of the game.
+[01:15:52] My,
+[01:15:53] my opinion. Other
+[01:15:54] people will disagree.
+[01:15:55] But again, coming
+[01:15:56] back to what you
+[01:15:57] said, I just
+[01:15:58] still don't
+[01:15:59] understand
+[01:16:00] why
+[01:16:01] you can't offer
+[01:16:02] people all the
+[01:16:03] options they want and
+[01:16:04] then just let the market
+[01:16:05] decide. And,
+[01:16:06] like, even in that
+[01:16:07] world, if you do
+[01:16:08] shrinks plus SecP and
+[01:16:09] SecP breaks- Let's, let- ...
+[01:16:10] shrinks is still protecting
+[01:16:11] it, right? Let, let me, let
+[01:16:12] me ask a question.
+[01:16:13] Yeah. So let's
+[01:16:14] follow through with
+[01:16:15] what you just
+[01:16:16] said. Mm-hmm. Let's,
+[01:16:17] um, offer
+[01:16:18] everything and let people
+[01:16:19] decide. Right. Let's
+[01:16:20] offer people
+[01:16:21] SecP,
+[01:16:22] uh,
+[01:16:23] 128K1.
+[01:16:24] Because it has the
+[01:16:25] benefit of
+[01:16:26] cheaper fees,
+[01:16:27] 'cause it's a
+[01:16:28] smaller signature,
+[01:16:29] cheaper fees.
+[01:16:30] What, what's one of
+[01:16:31] the highest
+[01:16:32] demand
+[01:16:33] things in a financial
+[01:16:34] product? People want
+[01:16:35] cheap fees. So
+[01:16:36] let's offer a,
+[01:16:37] uh,
+[01:16:38] s- lower bit
+[01:16:39] so it's
+[01:16:40] cheaper fees. People
+[01:16:41] want cheap fees,
+[01:16:42] and also, uh,
+[01:16:43] people who want cheap fees
+[01:16:44] typically aren't
+[01:16:45] transacting billions of dollars or
+[01:16:46] millions of dollars, they're
+[01:16:47] doing, like, smaller
+[01:16:48] amounts. So you...
+[01:16:49] It's
+[01:16:50] arguably not an
+[01:16:51] attractive
+[01:16:52] target to
+[01:16:53] steal from
+[01:16:54] either. So why-
+[01:16:55] let's
+[01:16:56] introduce
+[01:16:57] 128-bit key.
+[01:16:58] Well, okay, so
+[01:16:59] I, I get where you're going with
+[01:17:00] that, and w- while that's
+[01:17:01] amazing- Meaning lines are
+[01:17:02] drawn. Yeah, but,
+[01:17:03] but I- Lines are drawn ... I, I
+[01:17:04] think there's a very clear
+[01:17:05] j- line with
+[01:17:06] SecP, and that
+[01:17:07] line is
+[01:17:08] it's the
+[01:17:09] standard already.
+[01:17:10] Okay. But
+[01:17:11] still, like,
+[01:17:12] it's,
+[01:17:13] it's...
+[01:17:14] I mean, I
+[01:17:15] agree it's, it, it's
+[01:17:16] debatable point,
+[01:17:17] but, like,
+[01:17:18] it- it's not
+[01:17:19] true that we
+[01:17:20] just give all
+[01:17:21] choices to all people. 'Cause if
+[01:17:22] we give all choices to all
+[01:17:23] people, then like- Well, I don't think we're saying all
+[01:17:24] choices ... here's, here's- I'm saying
+[01:17:25] we had, we had one
+[01:17:26] additional choice, which is
+[01:17:27] shrinks plus Secp. Sure. So
+[01:17:28] where do you draw the line though?
+[01:17:29] Like, the... 'Cause I could
+[01:17:30] come up with additional
+[01:17:31] choices too. Like,
+[01:17:32] what about
+[01:17:33] P-384? And
+[01:17:34] what about other curves?
+[01:17:35] Like- Well, may- may- maybe- So, so you
+[01:17:36] have to draw a line-
+[01:17:37] Maybe in the future we
+[01:17:38] will have to do
+[01:17:39] that ... and the more, the more you add, the more
+[01:17:40] complexity there is. Yeah, so, so I
+[01:17:41] agree with that. But, but
+[01:17:42] again, I guess what
+[01:17:43] I'm saying is... And I don't even
+[01:17:44] know, I don't even know
+[01:17:45] how big of a point this
+[01:17:46] is, right? Like, are
+[01:17:47] people even asking for
+[01:17:48] shrinks plus Secp, or
+[01:17:49] is this like a, a,
+[01:17:50] like there's no demand for
+[01:17:51] this? No, one, one of the
+[01:17:52] most vocal,
+[01:17:53] um,
+[01:17:54] feedback is,
+[01:17:55] uh,
+[01:17:56] people who want
+[01:17:58] the256k1
+[01:17:59] only, without the,
+[01:18:00] without
+[01:18:01] 521.
+[01:18:02] With shrinks or no?
+[01:18:03] Yeah, with the... I mean,
+[01:18:04] otherwise, they, you
+[01:18:05] already get- Yeah
+[01:18:06] ...256k1
+[01:18:07] without shrinks.
+[01:18:08] Yeah. So yeah, so obviously
+[01:18:09] with- Yeah, so it's exactly the thing Nick was
+[01:18:10] asking about ... obviously with shrinks. Yeah, so I,
+[01:18:11] I just don't understand why not just
+[01:18:12] give them that option. Right. Like
+[01:18:14] But the, I,
+[01:18:15] again, the
+[01:18:16] literally the first thing I said is, is
+[01:18:17] because if you
+[01:18:18] think it's going to break
+[01:18:19] soon, and
+[01:18:20] it's to Nick's point too, if
+[01:18:21] it's gonna break
+[01:18:22] soon, then
+[01:18:23] it's to avoid
+[01:18:24] another-
+[01:18:26] chaotic
+[01:18:27] situation that we could
+[01:18:28] have anticipated. Well,
+[01:18:29] but, but it, it won't be
+[01:18:30] chaotic because shrinks is
+[01:18:31] still protecting it, no?
+[01:18:32] No, they'll,
+[01:18:33] because they'll be, they'll
+[01:18:34] be... So
+[01:18:35] we're already going to
+[01:18:36] argue about
+[01:18:37] P2PK
+[01:18:38] coins, like Satoshi
+[01:18:39] coins. Mm-hmm.
+[01:18:40] If we set ourselves
+[01:18:41] up so that
+[01:18:42] we are
+[01:18:43] then arguing over
+[01:18:44] people's,
+[01:18:45] this new output
+[01:18:46] type, which, you know, we're
+[01:18:47] trying to
+[01:18:48] future-proof
+[01:18:49] cryptography and Bitcoin- Yeah
+[01:18:50] and people move to that
+[01:18:51] new type, but they
+[01:18:52] happen to choose only
+[01:18:54] 256k1- But plus
+[01:18:55] shrinks Well, no, but
+[01:18:56] what if they have two
+[01:18:57] leaf versions?
+[01:18:58] So, uh, maybe- Oh ... we didn't
+[01:18:59] complete that sol- or that-
+[01:19:00] Okay ... that discussion.
+[01:19:01] Okay. But, like, let's say
+[01:19:02] I have a spending wallet
+[01:19:04] and two leaves.
+[01:19:05] One has
+[01:19:06] shrinks and the other is
+[01:19:07] leaf version B, and
+[01:19:08] it's only
+[01:19:10] 256k1. Mm-hmm. And now
+[01:19:11] this
+[01:19:12] thief comes along
+[01:19:13] who has this new
+[01:19:14] computer that can
+[01:19:15] steal. Mm-hmm. My
+[01:19:16] Bitcoin's going to be
+[01:19:17] stolen, because it
+[01:19:18] doesn't
+[01:19:19] use leaf version A to
+[01:19:20] spend it, it uses leaf
+[01:19:21] version B. And,
+[01:19:22] sorry, so you're saying
+[01:19:23] in a world where
+[01:19:24] someone chose
+[01:19:25] shrinks plus
+[01:19:26] secp2561,
+[01:19:27] k1,
+[01:19:28] and then that's, that's
+[01:19:29] leaf version A,
+[01:19:30] and then leaf version B
+[01:19:31] was, what was leaf
+[01:19:32] version B? Just
+[01:19:33] 256k1.
+[01:19:34] Well, that's not
+[01:19:35] even listed on there, is it?
+[01:19:36] But you're, but
+[01:19:37] that's what you're arguing for. But that, that's like the
+[01:19:38] implication. No, I mean,
+[01:19:39] you're, uh, the,
+[01:19:40] the... Well, it's,
+[01:19:41] it's what others are arguing
+[01:19:42] for. I assume it's what you're
+[01:19:43] arguing for. Well, I, I'm,
+[01:19:44] I'm just trying to understand, 'cause I don't, I
+[01:19:45] don't see that listed as an option.
+[01:19:46] But you're saying because that's
+[01:19:47] already
+[01:19:48] there. But, but yeah, it's not in- That's just how
+[01:19:49] Bitcoin works today, right? It's, it's
+[01:19:50] not in... No.
+[01:19:51] Well, it's not
+[01:19:52] in this design
+[01:19:53] proposal. You are saying it
+[01:19:54] should be added.
+[01:19:55] I think you're
+[01:19:56] reflecting a lot of people's
+[01:19:57] feedback too. No, I, I, I, I
+[01:19:58] actually haven't even read Twitter. I,
+[01:19:59] I'm doing literally this all
+[01:20:00] from my own first principles. I- Okay,
+[01:20:01] but, but you're arguing for
+[01:20:02] 250- adding
+[01:20:04] 256k1
+[01:20:05] without 521.
+[01:20:06] No, I, that's actually
+[01:20:07] not what I was arguing. I was
+[01:20:08] arguing leaf version A,
+[01:20:09] shrinks plus
+[01:20:10] 2561.
+[01:20:11] And not a,
+[01:20:12] not adding a
+[01:20:13] B? I wasn't even touching
+[01:20:14] B. Yeah, I mean, I- But then
+[01:20:15] that gets back,
+[01:20:16] that gets back to,
+[01:20:17] like, w-
+[01:20:19] why...
+[01:20:21] Okay, so
+[01:20:22] then-
+[01:20:25] People who would choose that
+[01:20:26] would probably
+[01:20:27] only choose
+[01:20:28] one leaf
+[01:20:31] Maybe. I don't, I don't
+[01:20:32] know But why, why
+[01:20:33] would they ever... What,
+[01:20:34] what re- what
+[01:20:35] use case
+[01:20:36] where you'd
+[01:20:37] choose sh- leaf
+[01:20:38] version A shrinks
+[01:20:39] plus two if it is
+[01:20:40] k1- Mm-hmm ... and then you'd
+[01:20:41] also have a leaf
+[01:20:42] version B?
+[01:20:43] I
+[01:20:44] don't know. I mean, I, I, I
+[01:20:45] guess my, my point
+[01:20:46] is, in
+[01:20:47] general, this is like a
+[01:20:48] philosophical point that I
+[01:20:49] was getting at,
+[01:20:50] which is I don't presume to
+[01:20:51] know what other people are gonna
+[01:20:52] do or think. And
+[01:20:53] so my bias
+[01:20:54] is the
+[01:20:55] more choice ... I,
+[01:20:56] I don't know what, what
+[01:20:57] conditions they're gonna come up with.
+[01:20:58] But like, and, and
+[01:20:59] I'm not saying that's what I would
+[01:21:00] choose. Like, I, in
+[01:21:01] fact, I'm the most
+[01:21:02] paranoid one about this
+[01:21:03] breaking of the, all the three
+[01:21:04] of us. I'm just
+[01:21:05] saying that to
+[01:21:06] me, the whole
+[01:21:07] point of Bitcoin
+[01:21:08] is if they want to
+[01:21:09] do something,
+[01:21:10] and then, you know,
+[01:21:11] it breaks in the
+[01:21:12] future, that's
+[01:21:13] their right and their
+[01:21:14] decision, and
+[01:21:15] yes, there will be controversy,
+[01:21:16] like so be it.
+[01:21:17] But, but
+[01:21:18] okay, we already
+[01:21:19] know there's going to
+[01:21:20] be a
+[01:21:21] nasty debate
+[01:21:22] about Satoshi
+[01:21:23] coins freezing or not freezing. I
+[01:21:24] guess to me, I, like from
+[01:21:25] last week- Okay ... I just don't see it being
+[01:21:26] a nasty debate. Like, I think it's
+[01:21:27] already settled. I just think, I
+[01:21:28] mean,
+[01:21:29] aren't we talking about-
+[01:21:30] What? We, we had that whole
+[01:21:31] show, remember? Like- You
+[01:21:32] think it's settled? Wait,
+[01:21:33] what? I don't even know how it's
+[01:21:34] settled. Yeah. Which choice
+[01:21:35] is it? Well- Is it fr- are
+[01:21:36] we freezing or not
+[01:21:37] freezing guys? Well, remember we, we
+[01:21:38] already, we already discussed
+[01:21:39] that. If it's gonna be the whales
+[01:21:40] that decides,
+[01:21:41] non-freeze 31.
+[01:21:42] But we
+[01:21:43] don't, but, but we don't
+[01:21:44] know. I mean, I,
+[01:21:45] I, fine. We don't know what
+[01:21:46] the, we don't know what
+[01:21:47] the whales will do. Listen,
+[01:21:48] I, I, I- We don't know how they'll act.
+[01:21:49] I, uh- We don't know the outcome.
+[01:21:50] It's absolutely gonna be
+[01:21:51] nasty debate,
+[01:21:52] so- I,
+[01:21:53] I just mean- Do we, do we
+[01:21:54] wanna- ... if the institution scamper, does that answer
+[01:21:55] your science? Yeah ... do, do we as, do we
+[01:21:56] as the Bitcoin network
+[01:21:57] want
+[01:21:58] to
+[01:21:59] avoid, choose
+[01:22:00] now to avoid
+[01:22:01] doing that
+[01:22:02] again or do we
+[01:22:03] not? I think it's an
+[01:22:04] important consideration.
+[01:22:05] So that,
+[01:22:06] that is,
+[01:22:07] that is why
+[01:22:08] it's not
+[01:22:09] in this design proposal
+[01:22:10] right now. But
+[01:22:11] again, they're working on it.
+[01:22:12] They're iterating,
+[01:22:13] they're listening to
+[01:22:14] feed- the people behind
+[01:22:15] this proposal- Yeah ... are
+[01:22:16] listening to feedback.
+[01:22:17] They've already iterated
+[01:22:18] once. They may
+[01:22:19] iterate a- iterate again,
+[01:22:20] may be able to add that
+[01:22:21] choice. But if
+[01:22:22] they add that choice,
+[01:22:23] l- let's be
+[01:22:24] clear, there's pros and
+[01:22:25] cons. There are
+[01:22:26] cons to it. Totally.
+[01:22:27] Adding it. I, I,
+[01:22:28] I'm just like for as little
+[01:22:29] paternalism as
+[01:22:30] possible. Like, I, I think it's
+[01:22:31] great to be
+[01:22:32] able to even nudge
+[01:22:33] people and say, "We think this
+[01:22:34] is our best
+[01:22:35] decision," but ultimately
+[01:22:36] you as the
+[01:22:37] individual actor
+[01:22:38] decide. Okay,
+[01:22:39] so let's talk a
+[01:22:40] little bit about that.
+[01:22:41] Um, ul-
+[01:22:42] ultimately,
+[01:22:43] assuming whatever
+[01:22:44] design moves forward,
+[01:22:45] uh, produces a
+[01:22:46] new output type
+[01:22:47] and the
+[01:22:48] address will
+[01:22:49] probably be
+[01:22:50] distinctive, you know, like,
+[01:22:51] you know, native
+[01:22:52] SegWit and
+[01:22:53] all, all the
+[01:22:54] Taproot, they all, they start
+[01:22:55] with a certain
+[01:22:56] alphanumeric
+[01:22:57] sequence, right? Yeah. And so you can
+[01:22:58] like, look and like
+[01:22:59] y- you
+[01:23:00] know, P2SH starts
+[01:23:01] with a 3 or
+[01:23:02] whatever. Like, you can kind of, you
+[01:23:03] can look at the first
+[01:23:04] few characters of
+[01:23:05] an address and know,
+[01:23:06] know what type you're
+[01:23:07] using, and
+[01:23:08] you sort of
+[01:23:09] can learn
+[01:23:11] what you
+[01:23:12] can
+[01:23:13] expect from that. Mm-hmm. So
+[01:23:14] if there's a new
+[01:23:15] output type that has
+[01:23:16] a, a
+[01:23:17] distinctive
+[01:23:18] alphanumeric
+[01:23:19] scheme, it would be
+[01:23:20] a benefit
+[01:23:22] to it offering
+[01:23:23] a
+[01:23:24] minimum s-
+[01:23:25] uh,
+[01:23:26] long-term
+[01:23:27] soundness- Mm-hmm
+[01:23:28] would be of
+[01:23:29] benef- benefit to
+[01:23:30] users
+[01:23:31] understanding. Whereas if
+[01:23:32] each wallet
+[01:23:33] can
+[01:23:34] choose their own
+[01:23:35] adventure and choose their
+[01:23:36] own recipe-
+[01:23:38] And fall
+[01:23:39] below a
+[01:23:40] certain soundness
+[01:23:41] bar They'll go out of
+[01:23:42] business, and those keys will get recycled.
+[01:23:43] No. No, but then y-
+[01:23:44] normal human
+[01:23:45] beings who don't
+[01:23:46] know all these details,
+[01:23:47] they don't listen to this
+[01:23:48] show, and
+[01:23:49] they only,
+[01:23:50] like, they, they're,
+[01:23:51] they're busy people,
+[01:23:52] and all they know is, like,
+[01:23:53] this address type
+[01:23:54] means I'm good.
+[01:23:55] Yeah. And all of a
+[01:23:56] sudden, if they use
+[01:23:57] the, quote, "wrong
+[01:23:58] wallet,"
+[01:23:59] and they, they, that's
+[01:24:00] not, that no longer
+[01:24:01] holds. Yeah. I
+[01:24:02] mean, I, I, I hear
+[01:24:03] your point. I'm- So I'm just saying that's, that's, that's the
+[01:24:04] counter, that's the
+[01:24:05] counterargument to
+[01:24:06] the approach
+[01:24:07] two, which
+[01:24:08] is
+[01:24:09] offering many ingredients
+[01:24:10] 'cause, and it's a
+[01:24:11] slippery slope. You
+[01:24:12] can offer more and
+[01:24:13] more and more
+[01:24:14] ingredients, and then there's more and more
+[01:24:15] flexibility and
+[01:24:16] power. Mm-hmm. And then it
+[01:24:17] can get, you know,
+[01:24:18] then you get a much
+[01:24:19] more wider
+[01:24:20] variety of
+[01:24:21] options- Mm-hmm ...
+[01:24:22] but it can be much more
+[01:24:23] confusing for users.
+[01:24:24] Yeah, and I, I, listen, I, I- And
+[01:24:25] powerful for users ... I, I
+[01:24:26] hear you in all of that. I
+[01:24:27] guess what I would just
+[01:24:28] say is the
+[01:24:29] reason, a-
+[01:24:30] and I don't even know what
+[01:24:31] these other people are arguing for.
+[01:24:32] Again, I was talk, saying
+[01:24:33] Shrinks plus Secp.
+[01:24:34] I think more about
+[01:24:35] the other case,
+[01:24:36] but j- just
+[01:24:37] play for a minute the,
+[01:24:38] the reverse of that.
+[01:24:39] Again, I happen to agree
+[01:24:40] with you very strongly,
+[01:24:41] and probably
+[01:24:42] even more so. I'm
+[01:24:43] more scared than you are,
+[01:24:44] I guarantee it,
+[01:24:45] of,
+[01:24:46] of, uh,
+[01:24:47] ECSA and all
+[01:24:48] forms of cryptography
+[01:24:49] potentially falling. I
+[01:24:50] guarantee it.
+[01:24:51] And yet, I
+[01:24:52] see that for
+[01:24:53] Bitcoin to win in the
+[01:24:54] very, very long
+[01:24:55] run, it,
+[01:24:56] the, it's
+[01:24:57] not about specific pieces
+[01:24:58] of math. It's about as
+[01:24:59] much freedom
+[01:25:00] as possible, in my mind.
+[01:25:01] Like, that's the only way it survives.
+[01:25:02] And so just to
+[01:25:03] play devil's advocate
+[01:25:04] and steel man from the other
+[01:25:05] side, imagine
+[01:25:06] someone listening to this were to be like,
+[01:25:07] "Well, you
+[01:25:08] know, um,
+[01:25:10] the reason I stick
+[01:25:11] with Secp
+[01:25:12] or I want Secp
+[01:25:13] as part of my leaf," like,
+[01:25:14] what if their leaf they chose
+[01:25:15] is Shrinks plus Secp
+[01:25:16] and
+[01:25:17] P521 plus Secp?
+[01:25:18] Those are their two leaves.
+[01:25:19] I don't know. Like, s- let's
+[01:25:20] say, but they say, "I
+[01:25:21] want that to be some
+[01:25:22] part of this
+[01:25:23] because I
+[01:25:24] don't trust
+[01:25:25] any NSA curve,
+[01:25:26] and
+[01:25:27] Satoshi picked this one
+[01:25:28] for a reason."
+[01:25:29] And then, on the
+[01:25:30] other hand, we say, "Well, there's
+[01:25:31] all this stuff that's happening.
+[01:25:32] Things are moving very quickly,"
+[01:25:33] which is probably
+[01:25:34] true, but then you
+[01:25:35] move off, and there's
+[01:25:36] now
+[01:25:37] two,
+[01:25:38] um
+[01:25:39] NSA
+[01:25:40] curves or whatever that are
+[01:25:41] chosen,
+[01:25:42] and
+[01:25:43] then we end up being
+[01:25:44] wrong and there was a
+[01:25:45] backdoor, like that user would feel
+[01:25:46] pretty, pretty furious.
+[01:25:47] Now, I, I
+[01:25:48] guess I'm just trying to
+[01:25:49] understand- Which, just to be clear- ... why
+[01:25:50] not include them ... the, the
+[01:25:51] NSA paranoia
+[01:25:52] is addressed with this
+[01:25:53] design. Because they can
+[01:25:54] include SECP-
+[01:25:55] Yeah ... in all their... So,
+[01:25:56] so I guess what I'm saying is
+[01:25:57] why not...
+[01:25:58] So the only
+[01:25:59] option I don't see on
+[01:26:00] this list is shrinks
+[01:26:01] plus SECP.
+[01:26:02] Yeah, and the, the
+[01:26:03] rationale is
+[01:26:04] future-proofing
+[01:26:05] cryptography. So
+[01:26:06] if, if you
+[01:26:07] assign a-
+[01:26:08] Then why have people- ...
+[01:26:09] reasonable- Yeah ...
+[01:26:10] priority or
+[01:26:11] probability
+[01:26:12] that
+[01:26:13] 256-bit
+[01:26:14] keys
+[01:26:15] have been weakened-
+[01:26:16] Mm-hmm ... which again, if we go
+[01:26:17] back to our original
+[01:26:18] motivation- Yeah ...
+[01:26:19] there's
+[01:26:20] reason to believe they've been
+[01:26:21] weakened. Mm-hmm.
+[01:26:22] And if you assign a
+[01:26:23] pretty good probability
+[01:26:24] to that, and it
+[01:26:25] also applies to
+[01:26:26] the K curve-
+[01:26:27] Mm-hmm
+[01:26:28] then you
+[01:26:29] w- you would
+[01:26:30] want the production of
+[01:26:31] a larger key.
+[01:26:32] Mm-hmm. Right?
+[01:26:33] So
+[01:26:34] it, it,
+[01:26:35] and anyway, and so
+[01:26:36] that's why
+[01:26:37] 521 is in
+[01:26:38] there. Mm-hmm. And then if you have
+[01:26:39] NSA
+[01:26:40] paranoia, that's why
+[01:26:41] you also include-
+[01:26:42] Yeah, I- ... the K1 curve.
+[01:26:43] Okay. And I'm curious to hear
+[01:26:44] your, your, your opinion, D. You've
+[01:26:45] been awfully quiet, but like I
+[01:26:46] see- Misha put in there, "The
+[01:26:47] average Bitcoiner wants clarity
+[01:26:48] that their funds are safe
+[01:26:49] urgently." I agree,
+[01:26:50] and I think a lot of people are
+[01:26:51] worried about sort of like the
+[01:26:52] short-term
+[01:26:53] stuff. But
+[01:26:54] I would argue that's not
+[01:26:55] really,
+[01:26:56] um, that
+[01:26:57] is
+[01:26:58] ultimately
+[01:27:00] The
+[01:27:02] products that they
+[01:27:03] choose, and custodians are
+[01:27:04] gonna make those
+[01:27:05] decisions for them,
+[01:27:06] if they
+[01:27:07] are not
+[01:27:08] up to a point to
+[01:27:09] be sort of
+[01:27:10] evaluating all of them them-
+[01:27:11] themselves, then they're probably better
+[01:27:12] off evaluating a
+[01:27:13] custodian, is my guess.
+[01:27:14] Uh, if they
+[01:27:15] are, then they're probably
+[01:27:16] involved in these debates, and
+[01:27:17] that's fine.
+[01:27:18] I just am
+[01:27:19] always very
+[01:27:20] cautious
+[01:27:21] of moving in a
+[01:27:22] way that
+[01:27:23] restricts the choice of
+[01:27:24] someone I disagree with.
+[01:27:25] That's all. But, uh, I, yeah,
+[01:27:26] Max, I think one
+[01:27:27] thing that I'd, I'd
+[01:27:28] sort of say to
+[01:27:29] endorse the
+[01:27:30] proposal more than
+[01:27:31] more complexity
+[01:27:32] is
+[01:27:33] did you, did you know
+[01:27:34] what
+[01:27:35] P521 was
+[01:27:36] last week when we did
+[01:27:37] the show? No.
+[01:27:38] So, so you're accepting
+[01:27:39] some amount of
+[01:27:40] paternalism that somebody out
+[01:27:41] there has done the
+[01:27:42] research and has
+[01:27:43] made a good
+[01:27:44] decis- that
+[01:27:45] P521 is probably
+[01:27:46] something we should consider. Well,
+[01:27:47] I, I, I- Right, how'd you know about
+[01:27:48] P521
+[01:27:49] before that meeting? Well, to, to,
+[01:27:50] no, well, I mean,
+[01:27:51] to a degree, but to
+[01:27:52] be clear, there's
+[01:27:53] also the option
+[01:27:54] that I could just use
+[01:27:55] shrinks, which is
+[01:27:56] more what I'm interested in,
+[01:27:57] uh,
+[01:27:58] or the
+[01:27:59] option that I just leave
+[01:28:00] it as is and don't do
+[01:28:01] anything. But,
+[01:28:02] but even, even that
+[01:28:03] requires...
+[01:28:04] Like, I, I couldn't
+[01:28:05] tell you much about shrinks. I
+[01:28:06] would guess that
+[01:28:07] you're kind of in the same boat.
+[01:28:08] So, like, you're
+[01:28:09] accepting that somebody else has
+[01:28:10] done a bunch of work, and
+[01:28:11] you're sort of trusting
+[01:28:12] that
+[01:28:13] amount of work, and you can
+[01:28:14] call it paternalism or
+[01:28:15] not. But I think
+[01:28:16] ultimately it's, like, a set of
+[01:28:17] ingredients that can be
+[01:28:18] mixed and matched in
+[01:28:19] different ways. And
+[01:28:20] I don't know, I,
+[01:28:21] I- Well, I- It
+[01:28:22] seems kind of
+[01:28:23] reasonable to
+[01:28:24] me as, as it's
+[01:28:25] laid out. But I, but I
+[01:28:26] haven't done much
+[01:28:27] research on any of shrinks or
+[01:28:28] P521 whatsoever. Well, I,
+[01:28:29] I think to Steve's
+[01:28:30] point, we're, we're, we're
+[01:28:31] maybe talking past each other a
+[01:28:32] little bit because, I mean,
+[01:28:33] one, I, I actually
+[01:28:34] did go pretty deep
+[01:28:35] on ECC, like,
+[01:28:36] a long time ago. Fair. Yeah. So
+[01:28:37] it's been, it's been a minute.
+[01:28:38] Um,
+[01:28:39] two, yeah, of course, I
+[01:28:40] mean, I'm not a cryptographer,
+[01:28:41] so I'm always trusting
+[01:28:42] to some degree. Yeah.
+[01:28:43] Although, I think people
+[01:28:44] that are maybe skeptical would
+[01:28:45] say that, like,
+[01:28:46] sort of, like, time in
+[01:28:47] the real world and, like,
+[01:28:48] existence, that, that's-
+[01:28:49] Yeah, yeah ... what they're going off
+[01:28:50] of. Um,
+[01:28:51] the reason I say shrinks,
+[01:28:52] even though you're right, I'm not
+[01:28:53] familiar with all the
+[01:28:54] specifics, is I
+[01:28:55] am, I am
+[01:28:56] personally very skeptical that
+[01:28:57] ECC holds at
+[01:28:58] all. And so
+[01:28:59] I think hash-based
+[01:29:00] is much more likely to
+[01:29:01] hold because there's no
+[01:29:02] structure. Um,
+[01:29:03] but you're right, I mean, I, I'll have to
+[01:29:04] go and do my own homework.
+[01:29:05] But honestly, what I,
+[01:29:06] what I will end up
+[01:29:07] doing, kind of Deneesh's
+[01:29:08] point, is I will
+[01:29:09] more than likely end up
+[01:29:10] trusting custodians,
+[01:29:11] and I already
+[01:29:12] have my view on who the best
+[01:29:13] custodian is, and
+[01:29:14] we'll probably,
+[01:29:15] we'll probably go that route.
+[01:29:16] What, what I'm saying
+[01:29:17] is,
+[01:29:18] um- But, like,
+[01:29:19] is ... I, I mean, like,
+[01:29:20] Lattice is
+[01:29:21] not represented
+[01:29:22] here, right?
+[01:29:23] Like, should that- Correct ... be another
+[01:29:24] option? It just seem, it seems
+[01:29:25] like w- you know, we have to
+[01:29:26] sort of
+[01:29:27] build some sort of
+[01:29:28] consensus around
+[01:29:29] a limited set of
+[01:29:30] things that- You know, why don't- ...
+[01:29:31] people think- Why don't we, why don't
+[01:29:32] we add Lattice?
+[01:29:33] People want La- There are
+[01:29:34] definitely people who want
+[01:29:35] Lattice-based. Mm-hmm.
+[01:29:36] So why don't we add that,
+[01:29:37] too? Well- Because we, we
+[01:29:38] want freedom,
+[01:29:39] and we wanna appeal to
+[01:29:40] everyone. We wanna
+[01:29:41] increase the chance of
+[01:29:42] consensus, so let's add
+[01:29:43] Lattice too. Well,
+[01:29:44] because I think the
+[01:29:45] differences
+[01:29:46] between all these other
+[01:29:47] suggestions is
+[01:29:48] one is the status
+[01:29:49] quo.
+[01:29:50] And
+[01:29:51] like being able to
+[01:29:52] continue the status
+[01:29:53] quo as part of
+[01:29:54] your decision. Yeah. And I, I
+[01:29:55] guess what I'm saying- Yeah, it's
+[01:29:56] included Yeah, yeah. And
+[01:29:57] I- Status quo is, look on
+[01:29:58] the screen, it's
+[01:29:59] there ... a- and I,
+[01:30:00] I think this is
+[01:30:01] probably enough to get
+[01:30:02] most people over the hump. What I'm
+[01:30:03] trying to understand is
+[01:30:04] why if you don't
+[01:30:05] want P521 as
+[01:30:06] part of it, you just want
+[01:30:07] shrinks plus secp,
+[01:30:08] you're just saying that's
+[01:30:09] more complexity and for people
+[01:30:10] that really want that,
+[01:30:11] they should choose all three. I,
+[01:30:12] I really m-
+[01:30:13] my understanding right
+[01:30:14] now is it's
+[01:30:15] just more fees.
+[01:30:16] That's the drawback.
+[01:30:17] 'Cause even if you're
+[01:30:18] paranoid- I, I just don't care about that part ... even if you're
+[01:30:19] paranoid about
+[01:30:20] 521, you're
+[01:30:21] protected
+[01:30:22] with 256k1. Yeah.
+[01:30:23] I, I guess that just-
+[01:30:24] Yeah, you've got, it sort of gracefully
+[01:30:25] degrades. Assume that
+[01:30:27] P521 is like
+[01:30:28] not useful at all.
+[01:30:29] Well, it gracefully degrades, then
+[01:30:30] you've got shrinks
+[01:30:31] plus the thing that's not
+[01:30:32] useful at all, plus your
+[01:30:34] secp256k1. Yeah, so, so, so
+[01:30:35] I mean, I, I guess what I,
+[01:30:36] I would be- It sort
+[01:30:37] of gracefully degrades into what you want anyway ...
+[01:30:38] I would be really... Oh, okay. So, so to
+[01:30:39] be clear, I think that's
+[01:30:40] probably enough to get
+[01:30:41] me over the edge, 'cause
+[01:30:42] you can choose
+[01:30:43] to keep it in there.
+[01:30:44] But, but I guess I
+[01:30:45] still don't understand if your
+[01:30:46] answer is fees,
+[01:30:47] why
+[01:30:48] shrinks plus secp
+[01:30:50] is, I mean, that's
+[01:30:51] certainly less than shrinks
+[01:30:52] plus
+[01:30:53] 521 plus secp.
+[01:30:55] But, but again, for
+[01:30:56] spending wallets, I
+[01:30:57] think they'll have
+[01:30:58] both leaf
+[01:30:59] version A and B,
+[01:31:00] and they'll use B
+[01:31:01] as they're
+[01:31:02] spending. They'll only
+[01:31:03] fall back to
+[01:31:04] shrinks and A
+[01:31:05] if
+[01:31:06] a quantum computer
+[01:31:07] exists,
+[01:31:08] which- Or, or, or not a
+[01:31:09] quantum computer, but just
+[01:31:10] AI is able to
+[01:31:11] do quantum computing or, or
+[01:31:12] ECC falls. Yeah.
+[01:31:13] Either ECC
+[01:31:14] completely falls
+[01:31:15] however it completely falls.
+[01:31:16] Yeah. And, and
+[01:31:17] so it's a, it's
+[01:31:18] absolutely a
+[01:31:19] fallback position.
+[01:31:20] Mm-hmm. It is not
+[01:31:21] your everyday
+[01:31:22] spending script.
+[01:31:23] So, so that, that's why.
+[01:31:24] Yeah. I
+[01:31:25] mean, I'll have to think more about
+[01:31:26] this, but like as, as
+[01:31:27] long as the people that want
+[01:31:28] to keep secp as part
+[01:31:29] of it can, I
+[01:31:30] mean, I still don't really
+[01:31:31] get a great argument
+[01:31:32] for not shrinks plus
+[01:31:33] secp, but
+[01:31:34] I mean, as long as
+[01:31:35] they can make that choice, that's fine. Yeah, but that,
+[01:31:36] but that's still supported,
+[01:31:37] right? Yeah.
+[01:31:38] No, it's, uh, this is the
+[01:31:39] debate I've been trying to go back and
+[01:31:40] forth. There's shrinks
+[01:31:41] plus
+[01:31:42] P521 plus secp,
+[01:31:44] and I guess if you- He
+[01:31:45] wants to save
+[01:31:46] fees
+[01:31:47] Are you saying he
+[01:31:48] doesn't want to save fees, but
+[01:31:49] then he, he ha- he can't
+[01:31:50] explain why he
+[01:31:51] wants that option?
+[01:31:52] Well, no, I- Other than he's read
+[01:31:53] on Twitter or Stacker
+[01:31:54] News that people have asked for
+[01:31:55] it. No, I, I
+[01:31:56] actually- But I guess the only- ... haven't even read that on
+[01:31:57] Stacker
+[01:31:58] News or Twitter ... the only logical reason I'm aware of
+[01:31:59] is
+[01:32:00] save fees, which
+[01:32:01] is legitimate
+[01:32:02] point,
+[01:32:03] or a
+[01:32:04] philosophical view
+[01:32:05] of approach two,
+[01:32:06] which is, "Hey,
+[01:32:07] I'm a wallet
+[01:32:08] developer.
+[01:32:09] Give me a l- uh,
+[01:32:10] a, a
+[01:32:11] bag of ingredients
+[01:32:12] to create my own recipe."
+[01:32:13] Well, I, I s- That's a, that's a
+[01:32:14] philos- Okay. I mean, it's a
+[01:32:15] valid philosophy,
+[01:32:16] but- So s- so I, I
+[01:32:17] guess I would just be clear, and I
+[01:32:18] don't feel super strongly. I'm
+[01:32:19] actually not going off Twitter or
+[01:32:20] Stacker News. This is all
+[01:32:21] literally first
+[01:32:22] principles lag. Okay. Those are the only two
+[01:32:23] reasons I can think of.
+[01:32:24] Well, no, the reason,
+[01:32:25] this is why I pushed you so hard
+[01:32:26] on this, and, and I,
+[01:32:27] maybe it's right, maybe
+[01:32:28] it's wrong, I'm still forming my
+[01:32:29] opinion. But,
+[01:32:30] um,
+[01:32:31] if you say adding
+[01:32:32] any additional complexity,
+[01:32:33] like maybe
+[01:32:34] your argument is,
+[01:32:35] I think
+[01:32:36] P-521 has an issue in
+[01:32:37] it, and
+[01:32:38] I don't want the
+[01:32:39] additional complexity and
+[01:32:40] risks that having
+[01:32:41] three signature types
+[01:32:42] versus only
+[01:32:43] shrinks,
+[01:32:44] plus the old
+[01:32:45] tried and true one does.
+[01:32:46] Like maybe you say
+[01:32:47] option shrinks
+[01:32:48] plus
+[01:32:49] P-521 plus
+[01:32:50] SecP
+[01:32:51] opens a new attack
+[01:32:52] vector that
+[01:32:53] shrinks plus
+[01:32:54] SecP does not. Right.
+[01:32:55] That, that would be the argument.
+[01:32:56] Okay. But I don't care about fees. My, my
+[01:32:57] counter to that though
+[01:32:58] is like, uh, let's
+[01:32:59] assume
+[01:33:00] this is what
+[01:33:01] gets adopted. Yeah.
+[01:33:02] Even if an
+[01:33:03] individual,
+[01:33:04] um, doesn't
+[01:33:05] want to accept the risk
+[01:33:06] of shrinks or
+[01:33:07] 521- Mm-hmm
+[01:33:08] um, like let's, let's
+[01:33:09] say, I mean, there's, you know,
+[01:33:10] someone who just stick with,
+[01:33:11] doesn't move their coins.
+[01:33:12] They just stick with the
+[01:33:13] cur- current
+[01:33:14] cryptography. If
+[01:33:15] the,
+[01:33:16] like the
+[01:33:17] expectation is
+[01:33:18] that the vast
+[01:33:19] majority of coins are
+[01:33:20] going to migrate- Totally ...
+[01:33:21] and accept
+[01:33:22] the premise
+[01:33:23] that shrinks and
+[01:33:24] 521 are
+[01:33:25] sound. Yeah.
+[01:33:26] So even if you
+[01:33:27] don't accept that, even
+[01:33:28] if you don't move,
+[01:33:29] the whole
+[01:33:30] system has. So
+[01:33:31] you, by
+[01:33:32] indirectly, you're
+[01:33:33] dependent on their
+[01:33:34] soundness. So
+[01:33:35] anyone concerned
+[01:33:36] about the soundness
+[01:33:37] of shrinks or
+[01:33:38] 521
+[01:33:39] needs to
+[01:33:40] immediately
+[01:33:41] either,
+[01:33:42] uh, manually
+[01:33:43] scrutinize
+[01:33:44] the software
+[01:33:45] and specifications
+[01:33:46] and cryptography,
+[01:33:47] or point your
+[01:33:48] AI tokens at it-
+[01:33:49] Yeah, agree with that and give
+[01:33:50] feedback,
+[01:33:51] 'cause that's the,
+[01:33:52] the, to help us
+[01:33:53] get, gain confidence
+[01:33:54] in
+[01:33:55] those components
+[01:33:56] and the combination of those
+[01:33:57] components- Yeah ... in, in
+[01:33:58] this design or
+[01:33:59] any other various
+[01:34:00] designs that are being
+[01:34:01] seriously considered. Sure, sure, sure.
+[01:34:02] And I think, and I think that's a
+[01:34:03] good- I, I love that ... I think
+[01:34:04] that's a good call to
+[01:34:05] wrap, 'cause we are, we are a bit
+[01:34:06] over time,
+[01:34:07] and I think- Oh, shit.
+[01:34:08] Is it already? We have a
+[01:34:09] lot more to cover. I thought
+[01:34:10] we just got started. We, we,
+[01:34:11] hold on. Holy crap. I, I'm
+[01:34:12] going to keep going. I don't know if
+[01:34:13] you guys can. Okay. But I, we
+[01:34:14] have not talked about
+[01:34:15] Tripwire. Yeah.
+[01:34:16] That's one of the- I, I
+[01:34:17] want to hear about Tripwire. I
+[01:34:18] asked you about it in the chat, but I
+[01:34:19] do have to,
+[01:34:20] I h- I do have to
+[01:34:21] bounce, so I can
+[01:34:22] maybe listen,
+[01:34:23] listen in. All
+[01:34:24] right. Yeah, I'm, I'm
+[01:34:25] gonna keep going.
+[01:34:26] Okay. Okay. I,
+[01:34:27] I actually also, I need to go
+[01:34:28] to the bathroom really bad, so-
+[01:34:29] All right ... I'll be back too. We'll, we'll
+[01:34:30] let Steve keep ripping.
+[01:34:31] Okay. I, I actually
+[01:34:32] am shocked- Great, great session ... 21:41. All
+[01:34:33] right. Yeah, yeah. Great
+[01:34:34] session. I love that we could
+[01:34:35] learn, learn a lot about this
+[01:34:36] stuff. It's, yeah.
+[01:34:37] Disfruta, lore. Bye
+[01:34:38] bye.
+[01:34:43] Like I said, we're not
+[01:34:44] getting to
+[01:34:45] letter
+[01:34:46] five or
+[01:34:47] orbital data centers today
+[01:34:53] I guess I can talk about
+[01:34:54] Iowa State to myself,
+[01:34:56] my audience.
+[01:34:57] Actually, let me look at some
+[01:34:58] of the que- can you...
+[01:34:59] Actually, Alex, can you
+[01:35:00] scroll up to some of the que- I'll,
+[01:35:01] I'll respond to audience
+[01:35:02] stuff.
+[01:35:03] Um, let's see.
+[01:35:04] Well, Ryan e-
+[01:35:05] early on said, "Thoughts
+[01:35:06] on early consensus
+[01:35:07] forming on no
+[01:35:08] freeze?"
+[01:35:09] That's at the top there,
+[01:35:10] Alex, if you wanna highlight it.
+[01:35:11] Yeah.
+[01:35:13] Um, well, we haven't... I
+[01:35:14] mean, I
+[01:35:15] had hoped to get to
+[01:35:16] the consensus
+[01:35:17] discussion today.
+[01:35:18] We did talk about it
+[01:35:19] last week a little
+[01:35:20] bit.
+[01:35:21] Um,
+[01:35:22] my
+[01:35:24] TLDR for that,
+[01:35:25] that question,
+[01:35:27] um,
+[01:35:28] I really think
+[01:35:29] it boils
+[01:35:30] down
+[01:35:31] to
+[01:35:32] what
+[01:35:33] self-custody,
+[01:35:34] uh,
+[01:35:36] investors
+[01:35:37] think.
+[01:35:38] And if
+[01:35:40] self-custody investors
+[01:35:41] feel very
+[01:35:42] strongly on the
+[01:35:43] issue and are very
+[01:35:44] strong
+[01:35:45] against
+[01:35:46] a fork
+[01:35:47] to freeze
+[01:35:48] coins and are willing to
+[01:35:49] put their money where their
+[01:35:50] mouth is,
+[01:35:51] I think
+[01:35:52] that will be
+[01:35:53] extremely
+[01:35:54] material in the
+[01:35:55] outcome and would
+[01:35:56] prevent a
+[01:35:57] freezing fork
+[01:35:58] from winning
+[01:36:00] Whereas
+[01:36:01] if,
+[01:36:02] uh, that does not
+[01:36:03] occur,
+[01:36:04] either,
+[01:36:05] um, you know,
+[01:36:06] self-custody
+[01:36:07] Bitcoin
+[01:36:08] wants the
+[01:36:09] freeze,
+[01:36:10] um, or
+[01:36:11] doesn't feel strongly enough
+[01:36:12] about it to put their
+[01:36:13] money where their mouth is,
+[01:36:15] then I can see
+[01:36:17] momentum from
+[01:36:18] institutions
+[01:36:19] and
+[01:36:20] pro-freeze
+[01:36:21] camps to
+[01:36:22] push a fork
+[01:36:23] through.
+[01:36:24] That's my
+[01:36:25] TLDR on that.
+[01:36:26] I'm answering audience
+[01:36:27] questions. Beautiful. I love
+[01:36:28] it. But,
+[01:36:29] um, all right. Empty bladder,
+[01:36:30] full mind. Welcome back,
+[01:36:31] Max. Well, we've- ...
+[01:36:32] we've never, we've never
+[01:36:33] dropped one of
+[01:36:34] our, uh,
+[01:36:35] friends and colleagues- Well, to,
+[01:36:36] to be honest- ... and kept going, but we're
+[01:36:37] doing it today ... I, I actually
+[01:36:38] thought we were, like,
+[01:36:39] 45 minutes in, so. Oh,
+[01:36:40] no, I knew we were
+[01:36:41] way behind. That's why- I, I
+[01:36:42] could tell my- I knew- My
+[01:36:43] bladder knew that we were-
+[01:36:44] We're, yeah, we're not
+[01:36:45] covering- ... we
+[01:36:46] were done with ... uh, SpaceX
+[01:36:47] or
+[01:36:49] letters or whatever, but- Well,
+[01:36:50] the, the letter had a good
+[01:36:51] caveat, which-
+[01:36:52] Um, but
+[01:36:53] let's- To, to be continued ... at least
+[01:36:54] cover
+[01:36:55] a couple more
+[01:36:56] things.
+[01:36:57] Um, one is the
+[01:36:58] tripwire. Yes.
+[01:36:59] So I know we've
+[01:37:00] been showing
+[01:37:01] this, uh...
+[01:37:02] Actually, well,
+[01:37:03] let, let's show it a little bit
+[01:37:04] more- ...
+[01:37:05] Alex.
+[01:37:06] In case you haven't had
+[01:37:07] enough.
+[01:37:08] Um, well, just to
+[01:37:09] point out, if
+[01:37:10] you look
+[01:37:11] at leaf,
+[01:37:12] uh, another
+[01:37:13] controversial
+[01:37:14] aspect of this design
+[01:37:15] proposal is
+[01:37:16] tripwire.
+[01:37:17] If you look at leaf
+[01:37:18] version B on the
+[01:37:19] right side, at the
+[01:37:20] bottom of that box it
+[01:37:21] says,
+[01:37:22] "May b- be
+[01:37:23] disabled in the future."
+[01:37:24] Mm. Tripwire on
+[01:37:25] a P521
+[01:37:26] numpoint.
+[01:37:28] Whereas leaf version
+[01:37:29] A on the left
+[01:37:30] side,
+[01:37:31] unaffected by the
+[01:37:32] tripwire.
+[01:37:33] Okay? So
+[01:37:34] what is the
+[01:37:35] tripwire? This is a
+[01:37:36] concept I, I
+[01:37:37] literally had not heard of
+[01:37:38] until Monday. Mm.
+[01:37:39] I'm sure most people in
+[01:37:40] Bitcoin
+[01:37:41] hadn't. But you've heard of a
+[01:37:42] tripwire.
+[01:37:43] Well, yeah, but, um, not
+[01:37:44] in the context of-
+[01:37:45] Understood, yeah a
+[01:37:46] proposal for changing
+[01:37:47] Bitcoin. Yeah.
+[01:37:48] Okay. And I don't think, you know,
+[01:37:49] most people had.
+[01:37:50] So anytime
+[01:37:51] there's a
+[01:37:53] change, especially one
+[01:37:54] you've not heard of before,
+[01:37:55] what's your natural reaction?
+[01:37:56] Like, don't like it.
+[01:37:57] Slow down. Or at least,
+[01:37:58] like, let me learn about it. But,
+[01:37:59] like- No ...
+[01:38:00] no, and then
+[01:38:01] maybe, like, let me learn
+[01:38:02] about it. And then, and then
+[01:38:03] maybe.
+[01:38:04] Um- Ask your
+[01:38:05] AI ... so
+[01:38:07] especially one
+[01:38:08] that
+[01:38:09] can
+[01:38:10] literally dis-
+[01:38:11] disable- Mm-hmm ...
+[01:38:12] your ability
+[01:38:13] to spend. Mm. That
+[01:38:14] sounds crazy,
+[01:38:15] scary
+[01:38:17] Antithetical to Bitcoin
+[01:38:18] sounds that way.
+[01:38:19] But let's,
+[01:38:20] let's describe what it
+[01:38:21] is
+[01:38:22] and the
+[01:38:23] rationale for
+[01:38:24] including such a thing in the
+[01:38:25] proposal.
+[01:38:26] Um, what it
+[01:38:27] is,
+[01:38:28] is that
+[01:38:29] if
+[01:38:30] the, uh,
+[01:38:32] 521 curve is
+[01:38:33] weakened or
+[01:38:34] broken- Mm-hmm
+[01:38:35] to a
+[01:38:36] point
+[01:38:37] where, so the num's
+[01:38:38] point,
+[01:38:39] that stands for
+[01:38:40] num- uh, nothing
+[01:38:41] up my sleeve.
+[01:38:42] And it's a
+[01:38:43] particular key that's
+[01:38:44] provable
+[01:38:45] that there's
+[01:38:46] no,
+[01:38:47] uh, private key
+[01:38:48] that you can use to
+[01:38:49] spend. Mm-hmm.
+[01:38:50] And so,
+[01:38:52] un- unless you
+[01:38:53] crack
+[01:38:54] the
+[01:38:55] cryptography. Yep.
+[01:38:56] So
+[01:38:57] what, they would change
+[01:38:58] the code to
+[01:38:59] detect in
+[01:39:00] every block
+[01:39:01] mined, in every
+[01:39:02] transaction- Mm-hmm
+[01:39:03] did s- they,
+[01:39:04] they would
+[01:39:05] intentionally create this
+[01:39:06] honeypot.
+[01:39:07] Mm-hmm. Num's point
+[01:39:08] for 521,
+[01:39:09] and th- just put it
+[01:39:10] out there. Like, if,
+[01:39:11] and then- Anyone, yeah ... a- and
+[01:39:12] anyone can actually spend, uh,
+[01:39:13] send Bitcoin to it
+[01:39:14] if you want to- Right ...
+[01:39:15] to create a honeypot.
+[01:39:16] Right. But even if it's
+[01:39:17] no money- Yeah ...
+[01:39:18] if a
+[01:39:20] benevolent actor- Just
+[01:39:21] wants to prove wanted
+[01:39:22] to prove it,
+[01:39:23] to signal to the
+[01:39:24] world, to signal to the
+[01:39:25] Bitcoin network-
+[01:39:26] Yep ... that
+[01:39:27] 521 has
+[01:39:28] been broken. Mm-hmm.
+[01:39:29] They could spend
+[01:39:30] that point, and it
+[01:39:31] would be
+[01:39:32] irrefutable proof
+[01:39:33] that,
+[01:39:34] um, it, it's
+[01:39:35] been broken. Now, you
+[01:39:36] don't know
+[01:39:37] a- at what
+[01:39:38] cost. Right. Did the, did they
+[01:39:39] spend a billion
+[01:39:40] dollars on a computer and
+[01:39:41] algorithm to break it,
+[01:39:42] or was it a penny, or
+[01:39:43] you have no idea. Right. But it
+[01:39:44] somehow was broken. It was broken,
+[01:39:45] yep. Right? That's what
+[01:39:46] that is. So
+[01:39:47] if you, if
+[01:39:48] we add this to
+[01:39:49] Bitcoin,
+[01:39:50] what this proposal
+[01:39:51] says is if
+[01:39:52] someone trips that
+[01:39:53] wire- Mm-hmm ...
+[01:39:55] everyone's leaf
+[01:39:56] version Bs
+[01:39:57] would be
+[01:39:58] immediately disabled.
+[01:39:59] Mm-hmm.
+[01:40:01] And, you know,
+[01:40:02] protecting
+[01:40:03] you in the sense that if,
+[01:40:04] if, uh,
+[01:40:05] bad actors also
+[01:40:06] have it- Mm like a
+[01:40:07] bad actor is not gonna trip
+[01:40:08] this wire. Right. '
+[01:40:09] Cause th- they want to keep
+[01:40:10] stealing or doing
+[01:40:11] nefarious things.
+[01:40:12] Mm-hmm. It would need to
+[01:40:13] be a neutral
+[01:40:14] party or a good
+[01:40:15] actor to trip it, but if
+[01:40:16] they do trip it, then the bad
+[01:40:17] actors could no longer
+[01:40:18] steal. But
+[01:40:19] the rationale for this
+[01:40:20] is actually not
+[01:40:21] security.
+[01:40:22] It's, the
+[01:40:23] rationale is
+[01:40:24] incentives.
+[01:40:25] It is to create an
+[01:40:26] incentive for
+[01:40:27] people to
+[01:40:28] include
+[01:40:29] Leaf version
+[01:40:30] A- Yeah ...
+[01:40:31] in their outputs. Yep.
+[01:40:32] Because we've
+[01:40:33] been talking this whole time
+[01:40:34] about, like, yeah,
+[01:40:35] spending wallets are probably gonna
+[01:40:36] have A and B,
+[01:40:37] cold storage
+[01:40:38] probably A,
+[01:40:39] but there's
+[01:40:40] nothing in the
+[01:40:41] protocol that can
+[01:40:42] enforce a wallet
+[01:40:43] to
+[01:40:44] include
+[01:40:45] A and B-
+[01:40:46] Right to include
+[01:40:47] this fallback
+[01:40:48] plan. Mm-hmm.
+[01:40:49] But you can create an
+[01:40:50] incentive to do so-
+[01:40:51] Yeah ... if you say,
+[01:40:52] "Hey, B is
+[01:40:53] going to be disabled
+[01:40:54] if this happens in the
+[01:40:55] future, even if it's
+[01:40:56] low probability." Yep.
+[01:40:57] So
+[01:40:58] you're totally
+[01:40:59] insane if you develop a
+[01:41:00] wallet that doesn't have
+[01:41:01] A as a fallback
+[01:41:02] plan- Yep ... in
+[01:41:03] your users. So
+[01:41:04] it creates an
+[01:41:05] incentive system to do
+[01:41:06] that,
+[01:41:07] um, and so
+[01:41:08] the, I think the, the
+[01:41:09] interesting debate and
+[01:41:10] discussion we- And sorry- Yeah it,
+[01:41:11] it, what happens if they
+[01:41:12] trip wire? So
+[01:41:13] literally all of
+[01:41:14] B, uh,
+[01:41:15] future, like you can no
+[01:41:16] longer spend. Invalid.
+[01:41:17] But, but what if
+[01:41:18] you- Consensus invalid at that point ...
+[01:41:19] what if you have it
+[01:41:20] stored at just,
+[01:41:21] like, P521?
+[01:41:23] Well, if you, if
+[01:41:24] you only
+[01:41:25] store leaf version
+[01:41:26] B- Mm-hmm ... then you would
+[01:41:27] be screwed. That, that- So what
+[01:41:28] would happen in that world?
+[01:41:29] You would, you would
+[01:41:30] lose your money. That,
+[01:41:31] that's why- Who, who would get your
+[01:41:32] money? No one.
+[01:41:33] It's just
+[01:41:34] burned. Permanently burned.
+[01:41:35] Mm. So it's permanently burned,
+[01:41:36] which is why, so that's
+[01:41:37] the incentive, right?
+[01:41:38] Mm. Meaning the incentive for
+[01:41:39] a wallet is you
+[01:41:40] should never
+[01:41:41] create an,
+[01:41:42] uh, an output
+[01:41:43] that only has leaf
+[01:41:44] version B. Mm.
+[01:41:45] Because you'd be
+[01:41:46] subjecting your
+[01:41:47] users to
+[01:41:48] that possible
+[01:41:49] outcome, even if it's
+[01:41:50] a 1%
+[01:41:51] probability- Yeah ... that
+[01:41:52] that ever trips.
+[01:41:53] Um,
+[01:41:54] that would be
+[01:41:55] irresponsible for a
+[01:41:56] wallet developer.
+[01:41:57] So
+[01:41:58] this creates an incentive
+[01:41:59] system. So I
+[01:42:00] think the interesting debate
+[01:42:01] here is, do
+[01:42:02] we need this
+[01:42:03] mechanism to
+[01:42:04] align incentives,
+[01:42:05] or do we just
+[01:42:06] trust wallet
+[01:42:07] developers to
+[01:42:08] include leaf
+[01:42:09] version A
+[01:42:10] as a,
+[01:42:11] 'cause we trust wallet
+[01:42:12] developers to be
+[01:42:13] responsible? And I think that's
+[01:42:14] an interesting
+[01:42:15] discussion and debate that needs to be
+[01:42:16] had. Yeah, I mean,
+[01:42:17] uh, that, that is
+[01:42:18] interesting.
+[01:42:19] Um, I, I
+[01:42:20] mean, I'd have to think more
+[01:42:21] about it, but again,
+[01:42:22] my... I, I
+[01:42:23] guess the thing that I
+[01:42:24] just keep defaulting
+[01:42:25] to is,
+[01:42:26] um, I don't think you have to
+[01:42:27] trust. I think
+[01:42:28] the r-
+[01:42:29] reality is
+[01:42:30] Bitcoin, if it's gonna
+[01:42:31] survive in the long run,
+[01:42:32] is gonna survive
+[01:42:33] because it's
+[01:42:34] a f- because it's
+[01:42:35] free, because it's
+[01:42:36] uncensorable, because it's neutral.
+[01:42:37] And I
+[01:42:38] understand there's always, like,
+[01:42:39] some,
+[01:42:40] um, nudges
+[01:42:41] and, and things that
+[01:42:42] are implicit in
+[01:42:43] any decision you
+[01:42:44] make, but
+[01:42:45] I,
+[01:42:46] I, I don't think it's
+[01:42:47] kind of
+[01:42:48] on, on us
+[01:42:49] to, um,
+[01:42:50] to
+[01:42:51] hope or trust that
+[01:42:52] the developers
+[01:42:53] are, or, like, wallet
+[01:42:54] developers are
+[01:42:55] responsible. I think it's more,
+[01:42:56] like, there will be good ones
+[01:42:57] and there will be bad ones. It's
+[01:42:58] kind of just like the crypto
+[01:42:59] markets. A lot of people
+[01:43:00] unfortunately lost a lot of their
+[01:43:01] money gambling in
+[01:43:02] crypto and, like, it's
+[01:43:03] unfortunate, but, like,
+[01:43:04] it's more
+[01:43:05] important in my mind, in
+[01:43:06] the long run, that this
+[01:43:07] never slips
+[01:43:08] any, any,
+[01:43:09] uh, slippery slope.
+[01:43:10] 'Cause like I said, if, if,
+[01:43:11] if we want any paternalism,
+[01:43:12] there's a great chain for you called
+[01:43:13] Ethereum. Now,
+[01:43:14] I am not saying that that's
+[01:43:15] particularly paternalistic and- I, I just wanna
+[01:43:16] interject really quick. Yeah. I
+[01:43:17] mean, I agree. This is
+[01:43:18] a really good discussion to
+[01:43:19] have. Yeah. So I'm not saying, "Oh,
+[01:43:20] you're wrong," I mean.
+[01:43:21] Um, it,
+[01:43:22] but the, I, I...
+[01:43:23] This
+[01:43:24] claim of
+[01:43:25] paternalism, it, it's not,
+[01:43:26] like, black and
+[01:43:27] white. It's not yes or no.
+[01:43:28] Mm. It's not like
+[01:43:29] this design- I
+[01:43:30] agree, yeah ... is not
+[01:43:31] paternalistic and, or, like,
+[01:43:32] this bucket,
+[01:43:33] these
+[01:43:34] designs in this bucket are
+[01:43:35] paternalistic, and
+[01:43:36] these aren't. They're all
+[01:43:37] paternalistic.
+[01:43:38] Yeah. It's just a d- d-
+[01:43:39] Degree ... to what degree, right?
+[01:43:40] Of course. I agree.
+[01:43:41] So, so that's why that
+[01:43:42] it's tricky language,
+[01:43:43] but I mean, it's still, it's very
+[01:43:44] valid discussion
+[01:43:45] and debate that we should be
+[01:43:46] having where the
+[01:43:47] line should be drawn, but
+[01:43:48] it's not just two
+[01:43:49] clear buckets.
+[01:43:50] And, I mean, this is interesting
+[01:43:51] from Vinnie. The
+[01:43:52] tripwire is why you would want the
+[01:43:53] existing curve
+[01:43:54] included. This way, if the new
+[01:43:55] one trips, you can
+[01:43:56] fall back to
+[01:43:57] one that was actually good
+[01:43:58] all along.
+[01:43:59] I'm not sure I fully
+[01:44:00] understand that.
+[01:44:01] So
+[01:44:02] he's saying
+[01:44:03] if the tripwire
+[01:44:04] trips,
+[01:44:05] you wanna make sure
+[01:44:06] that you have-
+[01:44:07] Well, I, I
+[01:44:08] think my interpretation
+[01:44:09] is let's say you
+[01:44:10] have Li
+[01:44:11] version B and you've
+[01:44:12] locked your coins up
+[01:44:13] into the second
+[01:44:14] option there,
+[01:44:15] 521 and
+[01:44:16] 256k1. Oh, yeah.
+[01:44:17] And let's
+[01:44:18] say that, uh, the
+[01:44:19] 521 numswaint
+[01:44:20] trips. Yeah.
+[01:44:21] You,
+[01:44:22] um ... Well,
+[01:44:23] actually no.
+[01:44:24] Then you couldn't spend.
+[01:44:25] Right. Um, i-
+[01:44:26] I th- I think what he's
+[01:44:27] saying,
+[01:44:28] um,
+[01:44:29] and this diagram
+[01:44:30] doesn't say it, so I don't know
+[01:44:31] if it's in the proposal,
+[01:44:32] but let's assume Li
+[01:44:33] version B also has
+[01:44:34] a tripwire
+[01:44:35] for
+[01:44:36] 256k1. Mm-hmm.
+[01:44:39] Yeah,
+[01:44:40] actually I don't understand what he's saying.
+[01:44:41] Be- because,
+[01:44:42] um,
+[01:44:43] 521 and 256 are
+[01:44:44] the only, it acts as a
+[01:44:45] two of two, so if the
+[01:44:46] tripwire falls for
+[01:44:47] either of those curves, you
+[01:44:48] couldn't use it to spend
+[01:44:49] anymore. Well, so, so to be
+[01:44:50] clear, I think may- maybe
+[01:44:51] what he's getting at is what if
+[01:44:52] P521
+[01:44:53] trips but Secp
+[01:44:54] does not trip?
+[01:44:56] Well, it's a
+[01:44:57] two... Then you
+[01:44:58] couldn't spend.
+[01:44:59] I mean,
+[01:45:00] that, that seems like a problem though.
+[01:45:03] Um,
+[01:45:04] well, as defined
+[01:45:05] on this page, there
+[01:45:06] is no, there's
+[01:45:07] only the
+[01:45:08] 521,
+[01:45:09] uh,
+[01:45:10] tripwire.
+[01:45:11] I mean, it's, it,
+[01:45:12] it's not a problem
+[01:45:13] in that,
+[01:45:14] um-
+[01:45:15] Yeah ... you know, y-
+[01:45:16] your, if
+[01:45:17] 521
+[01:45:18] falls, then
+[01:45:19] you fall back
+[01:45:20] to shrinks and
+[01:45:21] hash-based signatures- Yeah,
+[01:45:22] w- ... which is
+[01:45:23] probably- And you could still- what you
+[01:45:24] want ... spend with that, no?
+[01:45:25] It's just like it's a more-
+[01:45:26] Yeah ... expensive signature. Yeah.
+[01:45:27] Yeah. Great. I mean- So I,
+[01:45:28] I'm, I'm not exactly
+[01:45:29] understanding, um, David's point. Yeah, I,
+[01:45:30] I, I have to think more about this. And
+[01:45:31] to be clear, I want to call out,
+[01:45:32] Nisha made a comment as
+[01:45:33] well, "In my opinion,
+[01:45:34] any change should
+[01:45:35] include PQ
+[01:45:36] cryptography," uh, we'll,
+[01:45:37] we'll use yours. What's your phrase
+[01:45:38] again? Post...
+[01:45:40] FPC. FPC
+[01:45:41] cryptography, otherwise quantum
+[01:45:42] folk will drown, and I feel like
+[01:45:43] I, I hear you on
+[01:45:44] that, and to be clear, I'm,
+[01:45:45] I would never not
+[01:45:46] advocate... Everything I've been
+[01:45:47] advocating for,
+[01:45:48] uh,
+[01:45:49] has some version
+[01:45:50] of PRC in
+[01:45:51] there. Um-
+[01:45:52] A- as has everyone else. Yeah.
+[01:45:53] I've actually, I've
+[01:45:54] literally seen no
+[01:45:55] feedback saying we
+[01:45:56] don't want shrinks-
+[01:45:57] Yeah, great or that we don't
+[01:45:58] want PQ. Yeah, and I want to be
+[01:45:59] clear, like my
+[01:46:00] personal bias
+[01:46:01] in all of this is, like, I
+[01:46:02] would love to move to
+[01:46:03] shrinks,
+[01:46:04] for sure. I,
+[01:46:05] again, I
+[01:46:06] just in general
+[01:46:07] am
+[01:46:08] more
+[01:46:09] cautious than most that
+[01:46:10] i-
+[01:46:11] paternalism, I know that's
+[01:46:12] a, a,
+[01:46:13] a, a, a scale,
+[01:46:14] but is a slippery
+[01:46:15] slope, and the more
+[01:46:16] we can let people make
+[01:46:17] their own decisions, and
+[01:46:18] if they're wrong,
+[01:46:19] which I clearly think
+[01:46:20] just relying on Secp
+[01:46:21] key
+[01:46:22] very soon is
+[01:46:23] probably gonna be wrong,
+[01:46:24] you know, great. But,
+[01:46:25] but I could be wrong too, and,
+[01:46:26] and I think it's important to
+[01:46:27] recognize we're, we're never
+[01:46:28] 100% certain.
+[01:46:29] So you give people the
+[01:46:30] tools and then let the
+[01:46:31] market market. That's my,
+[01:46:32] my take. Yeah.
+[01:46:34] So maybe we
+[01:46:35] wrap there. I, I said I
+[01:46:36] wanted to have, like, consensus, but
+[01:46:37] that can be next week.
+[01:46:38] That can be in- Yeah. I mean, we're, we're-
+[01:46:39] We're already... We're gonna be
+[01:46:40] talking about- To be honest ... we're gonna be talking
+[01:46:41] about consensus for
+[01:46:42] months, right? Sure. 'Cause we're
+[01:46:43] not gonna get... We're not
+[01:46:44] gonna activate
+[01:46:45] next week. Yep.
+[01:46:46] So- Well, although- ...
+[01:46:47] we can, we can save that for another day ...
+[01:46:48] although I, I do think,
+[01:46:49] for me, one of the biggest
+[01:46:50] time, one of the biggest
+[01:46:51] new things that came out of
+[01:46:52] this discussion today which I
+[01:46:53] didn't realize is
+[01:46:54] Google saying migrate
+[01:46:55] by March.
+[01:46:56] And actually- To me, that's
+[01:46:57] pretty, like, hair on
+[01:46:58] fire, like- Actually, I need- ... it needs to
+[01:46:59] happen now ... but th- they're doing
+[01:47:00] something in one week.
+[01:47:01] Yeah.
+[01:47:02] Which m- I mean,
+[01:47:03] so some- someone told
+[01:47:04] me that they, there's
+[01:47:05] some action they can, in a week.
+[01:47:06] I, I need to, like, follow up on that.
+[01:47:07] Yeah. I- That's even
+[01:47:08] more urgent. I know I
+[01:47:09] spent most of this episode
+[01:47:10] defending the right of,
+[01:47:11] like, people to, to
+[01:47:12] not act, but, like, to be
+[01:47:13] clear,
+[01:47:14] personally, I see this and I'm like,
+[01:47:15] "Yeah, it's, it's,
+[01:47:16] it seems time to act
+[01:47:17] yesterday," so.
+[01:47:19] All righty. All right, on that
+[01:47:20] note. Thanks
+[01:47:21] everyone for listening in, and-
+[01:47:22] Until next time ... love all, love all the
+[01:47:23] comments. Sorry we didn't get to all
+[01:47:24] of them, but- Yeah,
+[01:47:25] thanks for being so engaged. Yeah. It's cool.
+[01:47:26] Until next time.
+[01:47:30] Bye.

@@ -6,6 +6,7 @@ const test = require("node:test");
 
 const ROOT = path.join(__dirname, "..");
 const INGESTED_VIDEO_IDS = [
+  "8KvBj8y1gjI",
   "SV4f6N3eBqM",
   "yjn_jgOkP48",
   "-0Kg1BQXDNE",
@@ -58,7 +59,7 @@ test("source files, curated timestamps, and generated search coverage validate",
   const result = validation();
   assert.equal(result.ok, true);
   assert.deepEqual(result.errors, []);
-  assert.equal(result.stats.catalog_videos, 210);
+  assert.equal(result.stats.catalog_videos, 211);
   assert.equal(result.stats.transcripts_with_entries, result.stats.catalog_videos);
   assert.equal(result.stats.canonical_topics, 902);
   assert.ok(result.stats.video_topic_picks > result.stats.canonical_topics);
@@ -118,6 +119,26 @@ test("new videos have saved transcript, description, and topic coverage", () => 
       `${youtubeId} has no named topic coverage in public/search_chunks.json`,
     );
   }
+});
+
+test("December 11 PBJ preserves the full transcript in archive search and Ask PB", () => {
+  const youtubeId = "8KvBj8y1gjI";
+  const raw = fs.readFileSync(path.join(ROOT, "transcripts_raw", `${youtubeId}.txt`), "utf8");
+  const entries = readPublicJson("index.json").filter(entry => entry.youtube_id === youtubeId);
+  assert.equal(entries.length, 6301);
+  assert.deepEqual(entries.map(entry => `[${entry.ts}] ${entry.text}`), raw.trim().split("\n"));
+  assert.equal(entries[0].t, 2);
+  assert.equal(entries[0].text, "Doing it");
+  assert.equal(entries.find(entry => entry.ts === "00:56:08").text, "quantum computer exists that");
+  assert.equal(entries.at(-1).t, 6450);
+  assert.equal(entries.at(-1).text, "Bye.");
+
+  const passages = readPublicJson("search_chunks.json").filter(chunk =>
+    chunk.youtube_id === youtubeId && chunk.type === "transcript");
+  assert.equal(passages[0].t, entries[0].t);
+  assert.equal(passages.at(-1).end_t, entries.at(-1).t);
+  assert.ok(passages.every(passage =>
+    passage.date === "2026-12-11" && passage.url === `https://www.youtube.com/watch?v=${youtubeId}&t=${passage.t}s`));
 });
 
 test("December 4 PBJ is indexed from the opening through the sign-off", () => {

@@ -7530,3 +7530,57 @@ addTopicDefs([
     picks: [{ youtube_id: "SV4f6N3eBqM", t: 5288, label: "The hosts preview a paper on the economics and engineering of orbital data centers. They discuss how the Type II Summit, Google's Project Suncatcher, and SpaceX's plans changed their expectations for compute in space." }],
   },
 ]);
+
+// 2026-12-11 PBJ on AI, Bitcoin signature upgrades, and the proposed tripwire.
+addTopicDefs([
+  {
+    name: "AI and cryptography",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 987, label: "What evidence would justify changing Bitcoin's signatures? Steve weighs public statements from the NSA, Google, and Cloudflare and explains why he wants developers to prepare while the evidence about Bitcoin's curve remains inconclusive." }],
+  },
+  {
+    name: "Post-quantum readiness",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 2123, label: "Steve outlines three ways to approach an upgrade. Bitcoin could adopt a comprehensive design now, give wallet developers components they can combine themselves, or make a smaller change first and move coins again later." }],
+  },
+  {
+    name: "Post-quantum signatures",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 2515, label: "The hosts walk through the developers' proposed output type. A wallet can commit to several ways to spend its bitcoin and reveal only the one it uses. The diagram shows where P-521, secp256k1, and SHRINCS fit." }],
+  },
+  {
+    name: "Mesh-LLM",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 2996, label: "A listener points to research on reducing the size of SHRINCS signatures. The hosts revisit their idea of letting listeners fund shared computing power for such experiments and discuss how much review a new signature design would need." }],
+  },
+  {
+    name: "Hash-based signatures",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 3249, label: "Steve explains why the proposed output includes a spending path using SHRINCS. The hosts examine what a hash-based signature could offer cold storage and how signing time, signature size, and keeping wallet state affect its everyday use." }],
+  },
+  {
+    name: "Bitcoin migration mechanics",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 3698, label: "A viewer asks whether holders could keep using secp256k1. The hosts distinguish leaving coins in an existing output from moving them to the proposed output, then debate which signature choices the new design should offer." }],
+  },
+  {
+    name: "Migration capacity",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 4305, label: "Larger signatures consume more block space precisely when holders might be moving many coins. The hosts ask how much that should constrain wallet choices and whether smaller signatures for everyday spending would make the migration easier." }],
+  },
+  {
+    name: "Legacy coin policy",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 5703, label: "A listener asks whether a consensus is forming against freezing unmigrated coins. Steve explains why he watches holders who control their own keys and how their economic choices could affect a fork backed by institutions." }],
+  },
+  {
+    name: "Emergency quantum safeguards",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 5816, label: "Steve explains the proposed P-521 tripwire. If someone demonstrated that the curve was broken, one spending path would be disabled. Holders whose wallets included the alternative path could still spend their coins using SHRINCS." }],
+  },
+  {
+    name: "Quantum migration",
+    keywords: [],
+    picks: [{ youtube_id: "8KvBj8y1gjI", t: 6018, label: "The tripwire would give wallet developers a reason to include a fallback spending path. The hosts debate whether that incentive justifies the risk to users whose wallets only support the path that could be disabled." }],
+  },
+]);

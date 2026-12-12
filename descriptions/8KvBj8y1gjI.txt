@@ -1,0 +1,39 @@
+Steve Lee, Max Webster, and David King discuss what evidence would justify changing Bitcoin’s cryptography. They compare larger elliptic curves with hash-based SHRINCS signatures, consider how wallets could migrate, and debate a proposed tripwire that would signal if a curve had been broken.
+
+0:00 - DK's update on College Basketball
+1:19 - Reassessing bitcoin’s risks and upside in an AI world
+16:27 - What evidence justifies changing bitcoin’s cryptography?
+26:13 - Larger elliptic curves versus hash-based security
+35:23 - Three approaches to upgrading bitcoin’s cryptography
+41:55 - Inside the proposed upgrade and P521 options
+49:56 - Using AI to research stronger bitcoin cryptography
+54:09 - SHRINCS signatures as a quantum-resistant fallback
+1:01:38 - Should users retain bitcoin’s existing signature scheme?
+1:11:45 - How larger signatures could slow coin migration
+1:22:38 - Wallet flexibility versus clear security guarantees
+1:35:03 - Who could determine whether vulnerable coins get frozen?
+1:36:56 - How the tripwire detects a broken curve
+1:40:18 - Should the tripwire enforce incentives for safer wallets?
+
+SHOW NOTES:
+
+Bitcoin cryptography upgrade proposal:
+https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+
+OP_CHECKSHRINCS — hash-based signatures for post-quantum bitcoin:
+https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin
+
+Presidio Bitcoin’s Quantum Readiness Report:
+https://presidiobtc.github.io/bitcoin-quantum/
+
+NSA post-quantum advisory:
+https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+
+FOLLOW:
+Presidio Bitcoin: https://x.com/PresidioBitcoin
+Steve Lee: https://x.com/moneyball
+Max Webster: https://x.com/MaxAWebster
+David King: https://x.com/dksf
+
+LEARN MORE:
+https://www.presidiobitcoin.org/
