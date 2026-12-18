@@ -52,10 +52,10 @@ test("the checked-in topic artifact normalizes to a complete reusable dataset", 
   assert.equal(data.metadata.episode_count, diagnostics.included_episodes.length);
   assert.ok(data.metadata.episode_count > 0);
   assert.equal(data.metadata.display_episode_count, data.metadata.episode_count + 2);
-  assert.equal(data.metadata.display_episode_count, 91);
+  assert.equal(data.metadata.display_episode_count, 92);
   assert.equal(data.metadata.expected_episode_count, 81);
-  // The latest catalog has eight more measured episodes than the independent reference.
-  assert.equal(data.metadata.episode_count, 89);
+  // The latest catalog has nine more measured episodes than the independent reference.
+  assert.equal(data.metadata.episode_count, 90);
   assert.match(data.metadata.metric_name, /transcript/i);
   assert.ok(data.quarters.length > 0);
   assert.deepEqual(

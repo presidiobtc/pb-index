@@ -7584,3 +7584,87 @@ addTopicDefs([
     picks: [{ youtube_id: "8KvBj8y1gjI", t: 6018, label: "The tripwire would give wallet developers a reason to include a fallback spending path. The hosts debate whether that incentive justifies the risk to users whose wallets only support the path that could be disabled." }],
   },
 ]);
+
+// 2026-12-18 PBJ on 2027 predictions, oi-kit, and peer-to-peer inference.
+addTopicDefs([
+  {
+    name: "AI music production",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 503, label: "Cocktail Peanut's AI DJ mix brings together Strauss, Tears for Fears, and Daft Punk. The hosts ask whether copyright restrictions on commercial models will push musicians toward open models." }],
+  },
+  {
+    name: "Goose Development Kit",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 785, label: "Steve introduces Open Intelligence Kit (oi-kit), the new name for the Goose Development Kit. He shows how the same toolkit that powers Goose can run an agent in a browser using WebAssembly and Chrome's built-in model." }],
+  },
+  {
+    name: "Stratum V2",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 1068, label: "Pavlenex asked several AI agents to build a Stratum V2 bitcoin mining pool and recorded their choices. Some extended the existing SRI pool software. Others built their own pool using its libraries." }],
+  },
+  {
+    name: "Mesh-LLM",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 1255, label: "What changes when strangers can join a Mesh LLM network? The hosts discuss Spiral's work on public peer-to-peer inference, how to handle abuse, and whether Presidio Bitcoin could run a mesh with Lightning payments." }],
+  },
+  {
+    name: "Bitcoin four-year cycle",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 1719, label: "While grading PBJ's 2026 predictions, DK argues that traders would buy ahead of a predictable four-year cycle and erode the pattern. The others press him to score his separate price prediction." }],
+  },
+  {
+    name: "Post-quantum bitcoin forks",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 2327, label: "Steve predicts that Bitcoin will activate exactly one soft fork in 2027, a cryptography upgrade. He puts the window between May and August and explains which other proposed changes he expects to wait." }],
+  },
+  {
+    name: "Legacy coin policy",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 2432, label: "Steve predicts that some institutions will reconsider their support for freezing vulnerable coins. He explains why he thinks the incentives facing holders could change the debate after a cryptography upgrade." }],
+  },
+  {
+    name: "Autonomous agent commerce",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 2689, label: "Could an autonomous AI organization earn a million dollars in profit in 2027 and keep it in bitcoin? The hosts define how much help a human can provide and which computing and tool costs the business must cover." }],
+  },
+  {
+    name: "Proof of work energy reuse",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 2849, label: "The hosts consider a prediction that miners heating homes and workplaces will account for more than 1% of Bitcoin's hash rate. They ask how sales data could distinguish miners bought for heat from identical machines used elsewhere." }],
+  },
+  {
+    name: "Bitcoin price cycles",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 3105, label: "DK predicts that AI will keep competing with bitcoin for speculative capital and public attention. The hosts debate how to measure that competition and what would have to happen for bitcoin to outperform." }],
+  },
+  {
+    name: "AI security",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 3546, label: "The hosts discuss the outage at Principal Financial and ask what prolonged disruptions to retirement accounts and payment systems would mean for savers. Could those experiences change how people view bitcoin?" }],
+  },
+  {
+    name: "AI IPO wave",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 4254, label: "Could selling a startup to an AI lab become as attractive to founders as going public? The hosts discuss how a few large buyers with access to capital could change what counts as a successful exit in Silicon Valley." }],
+  },
+  {
+    name: "SpaceX",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 4634, label: "The hosts debate a prediction that SpaceX will release the world's most powerful open-weight model in 2027. They explain how a company that sells computing power could benefit from making its model widely available." }],
+  },
+  {
+    name: "Anthropic",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 5075, label: "The hosts speculate that Anthropic or another AI lab could announce a treatment for a major disease in 2027. They distinguish a research breakthrough from regulatory approval and access for patients." }],
+  },
+  {
+    name: "AI-assisted archaeology",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 5500, label: "A listener asks whether AI could find traces of ancient civilizations in satellite imagery. Max discusses Göbekli Tepe and predicts that AI will help decipher ancient scripts and the Voynich manuscript." }],
+  },
+  {
+    name: "Prediction markets",
+    keywords: [],
+    picks: [{ youtube_id: "WGDB1cvTx7g", t: 5987, label: "A listener wants to bet against the hosts' 2027 predictions. The group considers using bitcoin prediction markets to let the audience take the other side." }],
+  },
+]);

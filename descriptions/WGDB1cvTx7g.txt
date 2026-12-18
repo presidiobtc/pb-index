@@ -1,0 +1,28 @@
+The PBJ hosts revisit their 2026 predictions and make new ones for 2027, including when Bitcoin might change its cryptography and how an autonomous AI business could earn a million dollars. They introduce Open Intelligence Kit (oi-kit), compare how AI agents built Stratum V2 mining pools, and discuss using Lightning to pay for peer-to-peer inference on Mesh LLM.
+
+0:00 - Holiday banter and DK’s trip to Mexico City
+8:23 - Cocktail Peanut, AI DJing and the future of copyright
+13:05 - Introducing oi-kit, the toolkit behind Goose
+17:48 - How AI agents build Stratum V2 mining pools
+20:55 - Turning Mesh LLM into a public peer-to-peer network
+26:28 - Grading PBJ’s 2026 predictions for bitcoin and AI
+38:47 - Steve’s 2027 bitcoin predictions and the freeze debate
+44:49 - Million-dollar AI agents, bitcoin heating/home mining and Satoshi’s coins
+51:45 - How AI competes with bitcoin for capital and attention and when can bitcoin outperform?
+59:06 - Could cyberattacks and financial outages drive the next wave of bitcoin adoption?
+1:10:54 - AI labs could replace the traditional IPO
+1:17:14 - SpaceX, open-weight models and potential AI mergers
+1:24:35 - AI medical breakthroughs, regulation and the growth of medical tourism
+1:31:40 - Will AI uncover ancient civilizations and decipher lost scripts?
+1:36:49 - Predicting PBJ’s audience growth in 2027
+
+SHOW NOTES:
+- Open Intelligence Kit (oi-kit) — https://www.oi-kit.org/
+- Pavlenex’s AI mining pool comparison — https://ai-on-sv2.pava.chatgpt.site/
+- Spiral’s Public Inference as a Public Good (Mesh LLM) — https://spiralxyz.substack.com/p/public-inference-as-a-public-good
+- PBJ’s 2026 predictions — https://www.youtube.com/watch?v=Dv-1XybzsSI
+- Anthropic’s Claude Conjectures — https://www.anthropic.com/conjectures
+- Presidio Bitcoin’s Quantum Readiness Report — https://presidiobtc.github.io/bitcoin-quantum/
+- Principal Financial’s system outage — https://www.principal.com/plan-sponsor-questions
+- SpaceX’s StarMind — https://www.spacex.com/spacexai/starmind
+- John Pfeffer’s ASI investment post — https://x.com/jlppfeffer/status/2133588054141006046

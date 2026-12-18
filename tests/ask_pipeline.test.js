@@ -124,9 +124,9 @@ test("count questions distinguish catalog size, mention frequency, and entity ca
     });
     const archiveBody = JSON.parse(archiveResponse.body);
     assert.equal(archiveBody.retrieval_context.aggregate_kind, "indexed_archive_size");
-    assert.equal(archiveBody.retrieval_context.indexed_episode_count, 211);
+    assert.equal(archiveBody.retrieval_context.indexed_episode_count, 212);
     assert.equal(archiveBody.sources.length, 0);
-    assert.match(archiveBody.answer, /211 videos/);
+    assert.match(archiveBody.answer, /212 videos/);
 
     const mentionResponse = await handler({
       httpMethod: "POST",

@@ -6,6 +6,7 @@ const test = require("node:test");
 
 const ROOT = path.join(__dirname, "..");
 const INGESTED_VIDEO_IDS = [
+  "WGDB1cvTx7g",
   "8KvBj8y1gjI",
   "SV4f6N3eBqM",
   "yjn_jgOkP48",
@@ -59,7 +60,7 @@ test("source files, curated timestamps, and generated search coverage validate",
   const result = validation();
   assert.equal(result.ok, true);
   assert.deepEqual(result.errors, []);
-  assert.equal(result.stats.catalog_videos, 211);
+  assert.equal(result.stats.catalog_videos, 212);
   assert.equal(result.stats.transcripts_with_entries, result.stats.catalog_videos);
   assert.equal(result.stats.canonical_topics, 902);
   assert.ok(result.stats.video_topic_picks > result.stats.canonical_topics);
@@ -119,6 +120,27 @@ test("new videos have saved transcript, description, and topic coverage", () => 
       `${youtubeId} has no named topic coverage in public/search_chunks.json`,
     );
   }
+});
+
+test("December 18 PBJ preserves the full transcript and linked passage in both indexes", () => {
+  const youtubeId = "WGDB1cvTx7g";
+  const raw = fs.readFileSync(path.join(ROOT, "transcripts_raw", `${youtubeId}.txt`), "utf8");
+  const entries = readPublicJson("index.json").filter(entry => entry.youtube_id === youtubeId);
+  assert.equal(entries.length, 5852);
+  assert.deepEqual(entries.map(entry => `[${entry.ts}] ${entry.text}`), raw.trim().split("\n"));
+  assert.equal(entries[0].t, 0);
+  assert.equal(entries.find(entry => entry.t === 5514).text, "Damn, Sarah.");
+  assert.equal(entries.at(-1).t, 6021);
+
+  const chunks = readPublicJson("search_chunks.json").filter(chunk => chunk.youtube_id === youtubeId);
+  assert.ok(chunks.every(chunk => chunk.date === "2026-12-18" && chunk.series === "PBJ"));
+  const passages = chunks.filter(chunk => chunk.type === "transcript");
+  assert.equal(passages[0].t, entries[0].t);
+  assert.equal(passages.at(-1).end_t, entries.at(-1).t);
+  assert.ok(passages.some(chunk => chunk.t <= 5514 && chunk.end_t >= 5514 && chunk.text.includes("Damn, Sarah.")));
+  assert.ok(passages.every(chunk => chunk.url === `https://www.youtube.com/watch?v=${youtubeId}&t=${chunk.t}s`));
+  assert.ok(chunks.some(chunk => chunk.type === "topic" && chunk.t === 785 && chunk.text.includes("oi-kit")));
+  assert.ok(chunks.some(chunk => chunk.type === "topic" && chunk.t === 1255 && chunk.topics.includes("Mesh-LLM")));
 });
 
 test("December 11 PBJ preserves the full transcript in archive search and Ask PB", () => {
